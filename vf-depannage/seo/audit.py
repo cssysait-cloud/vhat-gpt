@@ -83,6 +83,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default=PROD)
     ap.add_argument("--out")
+    ap.add_argument("--communes", action="store_true", help="liste la part de contenu propre de chaque commune")
     ap.add_argument("--sim", type=float, default=0.55,
                     help="seuil de similarité (Jaccard sur 5-grammes) entre pages communes")
     args = ap.parse_args()
@@ -188,6 +189,9 @@ def main():
                    f"(`{sims[0][1]}` / `{sims[0][2]}`)")
     out.append(f"- Problèmes : **{len(issues)}**\n")
     out += [f"- {x}" for x in issues] or ["Aucun problème détecté."]
+    if args.communes:
+        out.append("\n## Contenu propre par commune\n")
+        out += [f"- `{k}` : {r:.0%}" for k, (r, n) in sorted(own.items(), key=lambda x: -x[1][0])]
     rep = "\n".join(out) + "\n"
     if args.out:
         open(args.out, "w").write(rep)

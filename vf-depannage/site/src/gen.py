@@ -7,6 +7,7 @@ VF = os.path.abspath(os.path.join(HERE, '..'))  # dossier site/
 sys.path.insert(0, HERE)
 from parts import mark, icon, ph, chat, ARROW, dotmap, slug, COMMUNES, ICON
 from communes import C
+from local import LOCAL
 import content as K
 
 PREVIEW = '--preview' in sys.argv
@@ -412,6 +413,13 @@ def commune_page(c):
     rows = ''.join(f'<a href="{u}"><span class="ic">{icon(k)}</span><span><h3>{t} {a_c(c)}</h3><p>{d}</p></span>{ARROW}</a>' for k, t, u, d, s in K.SERVICES)
     loc = K.commune_local(c, C[c])
     vl = ''.join(f'<li><a href="{url(v)}">{v}</a></li>' for v in vois)
+    detail = ''
+    if c in LOCAL:
+        nb = lambda s: s.replace(' :', '&nbsp;:').replace(' ?', '&nbsp;?').replace(' !', '&nbsp;!').replace(' ;', '&nbsp;;').replace('« ', '«&nbsp;').replace(' »', '&nbsp;»')
+        items = ''.join(f'<div><h3 class="h3">{nb(t)}</h3><p class="muted" style="margin-top:10px">{nb(x)}</p></div>' for t, x in LOCAL[c])
+        detail = f'''<section class="wrap sec" aria-labelledby="t-detail"><p class="eyebrow">{c.upper()} EN DÉTAIL</p><h2 class="h2 split" id="t-detail" style="margin-bottom:32px">Ce qu’il faut savoir avant d’appeler.</h2>
+<div class="detail" data-stagger>{items}</div></section>
+'''
     faq = K.commune_faq(c, C[c])
     body = f'''{inner_hero(cr, f'{c.upper()} · {cp} · VAL-DE-MARNE', f'Dépannage auto {a_c(c)}', lead, fig)}
 <section class="wrap sec" aria-labelledby="t-svc"><div class="two">
@@ -421,7 +429,7 @@ def commune_page(c):
 {statement(K.commune_statement(c, C[c]), 'SUR PLACE')}
 <section class="wrap sec" aria-labelledby="t-local"><p class="eyebrow">CONNAÎTRE LE TERRAIN</p><h2 class="h2 split" id="t-local" style="margin-bottom:32px">{c}, côté route.</h2>
 <div class="local" data-stagger>{loc}</div></section>
-<section class="wrap sec light" aria-labelledby="t-voisines"><p class="eyebrow">AUTOUR {K._de(c).upper()}</p><h2 class="h2 split" id="t-voisines" style="margin-bottom:24px">Communes proches.</h2><ul class="chips" data-stagger>{vl}<li><a href="/depannage-94/" class="is-base">Toutes les communes →</a></li></ul></section>
+{detail}<section class="wrap sec light" aria-labelledby="t-voisines"><p class="eyebrow">AUTOUR {K._de(c).upper()}</p><h2 class="h2 split" id="t-voisines" style="margin-bottom:24px">Communes proches.</h2><ul class="chips" data-stagger>{vl}<li><a href="/depannage-94/" class="is-base">Toutes les communes →</a></li></ul></section>
 {safety()}
 {faq_block(faq, f'Questions sur {c}.', 't-faq')}'''
     title = f'Dépannage auto {a_c(c)} ({cp}) | VF Dépannage'

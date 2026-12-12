@@ -13,7 +13,8 @@ Par ordre d'impact. Cocher au fur et à mesure.
 - [ ] **Photos réelles** : camion, plateau chargé, interventions dans plusieurs communes (sans plaques lisibles ni visages). Une dizaine pour commencer, nommées par service et par ville.
 - [ ] **Avis** : envoyer le lien d'avis Google après chaque intervention, par SMS ou WhatsApp. Objectif : un avis par semaine, avec la ville et le service cités naturellement.
 - [ ] **Citations** avec exactement le même nom et le même numéro (07 43 77 19 99) : Bing Places, Apple Business Connect, PagesJaunes, Waze, Mappy, Facebook.
-- [ ] Le texte des 12 communes prioritaires : 3 ou 4 phrases vraies par commune (interventions typiques, axes, parkings, garages partenaires). L'agent les met en forme.
+- [x] Contenu local des communes prioritaires : rédigé à partir de sources publiques pour 11 communes sur 12 (Thiais à faire par l'agent).
+- [ ] Pour aller plus loin, ajouter des preuves réelles par commune : une photo d'intervention et une phrase sur un cas vécu (sans nom ni plaque).
 
 ## Ensuite (un chantier par mois)
 - [ ] CCI du Val-de-Marne, annuaires municipaux, partenariats garages (lien réciproque honnête).
