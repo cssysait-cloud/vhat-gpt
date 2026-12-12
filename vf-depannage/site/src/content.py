@@ -20,7 +20,7 @@ def cards():
     import home
     out = []
     for i, s in enumerate(home.CARDS()):
-        s = s.replace('/_blob/19ab32fd4be74b19e7f04387eb9e901a', '/img/arrimage-640.jpg').replace('arrimage-640.jpg" alt=""', 'arrimage-640.jpg" alt="' + ALT['arrimage'] + '"').replace(' width="1536" height="1024"', ' width="640" height="427" loading="lazy"')
+        s = s.replace('/_blob/19ab32fd4be74b19e7f04387eb9e901a', '/img/sangle-arrimage-voiture-plateau-640.jpg').replace('sangle-arrimage-voiture-plateau-640.jpg" alt=""', 'sangle-arrimage-voiture-plateau-640.jpg" alt="' + ALT['arrimage'] + '"').replace(' width="1536" height="1024"', ' width="640" height="427" loading="lazy"')
         s = re.sub(r'^<div style="', f'<div class="card" style="--d:{[0, 140, 280, 420][i]};', s, count=1)
         out.append(s)
     return out

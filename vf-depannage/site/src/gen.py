@@ -29,14 +29,21 @@ NE = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="curren
 
 # ---------------------------------------------------------------- images
 IMGS = {'camion': 'camion-rue', 'arrimage': 'arrimage', 'batterie': 'batterie', 'pneu': 'pneu', 'panne': 'panne', 'remorquage': 'remorquage'}
+# noms de fichiers publiés : descriptifs, en minuscules, séparés par des tirets (lus par Google Images)
+FN = {'camion': 'depanneuse-plateau-val-de-marne', 'arrimage': 'sangle-arrimage-voiture-plateau',
+      'batterie': 'depannage-batterie-a-plat', 'pneu': 'pneu-creve-changement-roue',
+      'panne': 'voiture-en-panne-depannage', 'remorquage': 'remorquage-voiture-plateau'}
+WIDTHS = (640, 960, 1280)
 def build_images():
     os.makedirs(DIST + 'img', exist_ok=True)
     for k, f in IMGS.items():
         im = Image.open(os.path.join(VF, 'img-src', f + '.jpg')).convert('RGB')
-        for w in (640, 1280):
+        n = FN[k]
+        for w in WIDTHS:
             r = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
-            r.save(f'{DIST}img/{k}-{w}.webp', 'WEBP', quality=78, method=6)
-            if w == 640: r.save(f'{DIST}img/{k}-{w}.jpg', 'JPEG', quality=80, optimize=True, progressive=True)  # repli navigateurs sans WebP
+            r.save(f'{DIST}img/{n}-{w}.avif', 'AVIF', quality=52, speed=4)
+            r.save(f'{DIST}img/{n}-{w}.webp', 'WEBP', quality=72, method=6)
+            if w == 640: r.save(f'{DIST}img/{n}-{w}.jpg', 'JPEG', quality=78, optimize=True, progressive=True)  # repli très vieux navigateurs
     im = Image.open(os.path.join(VF, 'img-src', 'camion-rue.jpg')).convert('RGB')
     w, h = im.size; nh = round(w * 630 / 1200); top = (h - nh) // 2
     im.crop((0, top, w, top + nh)).resize((1200, 630), Image.LANCZOS).save(DIST + 'img/partage.jpg', 'JPEG', quality=82)
@@ -44,8 +51,11 @@ def build_images():
 def pic(k, alt, sizes='100vw', lazy=True, cls='', pos=None, prio=False):
     st = f' style="object-position:{pos}"' if pos else ''
     ld = ' loading="lazy" decoding="async"' if lazy else (' fetchpriority="high"' if prio else '')
-    return (f'<picture><source type="image/webp" srcset="/img/{k}-640.webp 640w, /img/{k}-1280.webp 1280w" sizes="{sizes}">'
-            f'<img src="/img/{k}-640.jpg" width="1280" height="853" alt="{esc(alt)}"{ld}{st}{(" class=" + chr(34) + cls + chr(34)) if cls else ""}></picture>')
+    n = FN[k]
+    ss = lambda ext: ', '.join(f'/img/{n}-{w}.{ext} {w}w' for w in WIDTHS)
+    return (f'<picture><source type="image/avif" srcset="{ss("avif")}" sizes="{sizes}">'
+            f'<source type="image/webp" srcset="{ss("webp")}" sizes="{sizes}">'
+            f'<img src="/img/{n}-640.jpg" width="1280" height="853" alt="{esc(alt)}"{ld}{st}{(" class=" + chr(34) + cls + chr(34)) if cls else ""}></picture>')
 
 # ---------------------------------------------------------------- éléments communs
 def seal(n=150):
@@ -457,6 +467,7 @@ def htaccess():
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404.html
+AddType image/avif .avif
 
 <IfModule mod_rewrite.c>
   RewriteEngine On
@@ -477,7 +488,7 @@ ErrorDocument 404 /404.html
   <FilesMatch "\\.(css|js)$">
     Header set Cache-Control "public, max-age=2592000"
   </FilesMatch>
-  <FilesMatch "\\.(webp|jpg|svg|woff2)$">
+  <FilesMatch "\\.(avif|webp|jpg|svg|woff2)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
 </IfModule>
