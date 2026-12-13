@@ -1,5 +1,7 @@
 # Playbook SEO — VF Dépannage (vfdepannage.fr)
 
+> **État vérifié après bascule, 13 décembre 2026.** La fiche Google de VF Dépannage existe et est validée : la conserver, ne pas créer de doublon. Le nouveau site est en ligne ; le sitemap a été envoyé à Google et dix demandes individuelles sont acceptées. IndexNow a retourné 202, pas une confirmation d’indexation. L’export Hostinger et deux résolveurs ne contenaient pas les deux TXT Google annoncés avant la bascule ; aucun TXT n’a été changé. Search Console reste accessible. Pour l’exécution, priorité à la [checklist post-lancement](CHECKLIST-POST-LANCEMENT.md) et au [journal](JOURNAL.md).
+
 Ce document est la référence de l'agent `seo-vf-depannage`. Il résume comment Google classe réellement un dépanneur local en 2026, et ce qu'on fait (ou pas) pour monter dans les résultats.
 
 Sources :
@@ -31,16 +33,16 @@ Sources :
 
 ## 2. Google Search Console : mode d'emploi
 
-La propriété **Domaine** `vfdepannage.fr` est déjà validée par DNS : deux enregistrements TXT `google-site-verification` sont en place. Il ne faut jamais les supprimer. La balise `<meta name="google-site-verification">` de l'ancien site est aussi reprise dans le nouveau.
+La propriété **Domaine** `vfdepannage.fr` est accessible avec le compte Google VF. Ne jamais modifier les enregistrements de validation ni déduire leur présence du seul accès à la propriété. La balise `<meta name="google-site-verification">` de l’ancien site est reprise dans la livraison.
 
-**Le jour de la mise en ligne :**
+**Soumissions effectuées le jour de la mise en ligne ; ne pas relancer à l’identique :**
 1. Sitemaps : soumettre `https://vfdepannage.fr/sitemap.xml`.
 2. Inspection de l'URL : demander l'indexation de 10 pages au maximum (le quota est d'environ 10 par jour). Ordre :
    - `/` ;
    - `/remorquage/`, `/depannage-batterie/`, `/pneu-creve/`, `/panne-voiture/` ;
    - `/depannage-94/` ;
    - les 4 communes prioritaires (section 6).
-3. Le lendemain, le reste des communes prioritaires.
+3. Vérifier la lecture et les pages réellement indexées avant de décider si des demandes supplémentaires seraient utiles.
 
 **Chaque semaine :**
 - **Performances → Requêtes.** Repérer les requêtes en **position 5 à 20 avec des impressions** : ce sont les gains les plus rapides. Il faut alors renforcer la page qui se positionne (titre, H2, paragraphe qui répond, liens internes vers elle).
@@ -58,10 +60,9 @@ La propriété **Domaine** `vfdepannage.fr` est déjà validée par DNS : deux e
 
 Pour « dépannage voiture Créteil », Google affiche d'abord 3 fiches sur une carte, avant les résultats web. Trois facteurs comptent : **pertinence, distance et notoriété**.
 
-**La fiche Google Business Profile (n'existe pas encore : à créer)**
+**La fiche Google Business Profile (déjà validée : à optimiser sans doublon)**
 - **Catégorie principale** identique à celle des concurrents qui sont dans le top 3. Vérifier avec les extensions GMB Everywhere ou GMB Spy. Probablement « Service de dépannage automobile » ; « Service de remorquage » en secondaire.
-- **Établissement de zone** (sans adresse publique) avec environ 5 zones au départ : Ablon-sur-Seine, Villeneuve-le-Roi, Orly, Choisy-le-Roi, Vitry-sur-Seine. On élargit ensuite.
-  - Un établissement sans adresse publique part avec un désavantage. Les avis et les liens locaux compensent.
+- **Établissement hybride ou de zone** selon l’accueil réel et la signalétique. Confirmer le rôle d’Ablon et d’Orly, puis conserver uniquement les zones réellement couvertes. Ne pas traiter les horaires d’intervention comme horaires d’accueil.
 - **Nom** = le nom réel de l'entreprise, sans mots-clés ajoutés (risque de suspension).
 - **Services** : prendre ceux que Google propose, puis créer des « produits » qui portent les mêmes noms (batterie, pneu crevé, panne, remorquage).
 - **Horaires 24h/24** seulement si quelqu'un décroche vraiment la nuit. Un appel sans réponse se paie en avis négatifs.
