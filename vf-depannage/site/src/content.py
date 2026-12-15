@@ -171,6 +171,8 @@ def commune_local(c, d):
         fast = [a for a in axes if a.split()[0] in ('A4', 'A6', 'A86', 'A106', 'N104') or a.startswith('boulevard périphérique')]
         tags = ''.join(f'<li>{x}</li>' for x in axes)
         rule = ('Sur les autoroutes et voies rapides (' + _list(sorted(set(a.split(' (')[0] for a in fast))) + '), seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence. Dès la sortie, on prend le relais.') if fast else 'Sur ces axes très circulés, arrêtez-vous dans une rue adjacente ou sur un parking si la voiture roule encore&nbsp;: le chargement est plus sûr.'
+        if c == 'Orly':
+            rule = 'Suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.'
         cards.append(f'<div class="panel"><p class="eyebrow">AXES</p><h3 class="h3">Les grands axes.</h3><ul class="tags" style="margin:14px 0 16px">{tags}</ul><p class="muted">{rule}</p></div>')
     if tr:
         tags = ''.join(f'<li>{x}</li>' for x in tr)
@@ -185,7 +187,7 @@ def _tip(c, d):
     if c in ('Rungis',):
         return ('Marché international&nbsp;: accès réglementé.', 'Dans l’enceinte du MIN, l’accès est contrôlé&nbsp;: indiquez votre pavillon ou votre porte d’entrée, on organise l’intervention en conséquence.')
     if c in ('Orly',):
-        return ('Près de l’aéroport.', 'Les abords des terminaux ont des règles d’arrêt strictes&nbsp;: si la voiture roule encore, rejoignez une rue ou un parking du centre-ville d’Orly avant d’appeler.')
+        return ('Près de l’aéroport.', 'Dans un parking officiel ou au dépose-minute de Paris-Orly, utilisez l’interphone du parking&nbsp;: l’<a href="https://www.extime.com/fr/paris/parking/assistance-parking">assistance Paris Aéroport</a> est joignable 24 h/24 et 7 j/7, notamment pour une batterie à plat. Dans un parking privé, contactez son gestionnaire et vérifiez les conditions d’accès. Hors de l’enceinte de l’aéroport, si le véhicule est déjà en sécurité, appelez VF Dépannage en précisant l’emplacement et l’accès.')
     if 'seine' in txt or 'marne' in txt or 'quai' in txt or 'confluent' in txt:
         return ('Sur les quais et bords de l’eau.', 'Les quais sont souvent étroits et très fréquentés&nbsp;: indiquez le côté de la rue et un numéro proche, on prévoit où positionner le plateau.')
     if 'bois' in txt or 'forêt' in txt:
@@ -200,7 +202,9 @@ def commune_faq(c, d):
     cp, sec, vois, axes, tr, rep = d
     items = [(f'Intervenez-vous {_a(c)}&nbsp;?', f'Oui. {c} ({cp}) fait partie de notre zone d’intervention dans le Val-de-Marne' + (', et c’est notre base.' if c == 'Ablon-sur-Seine' else f', secteur {sec.lower()}. Le délai vous est annoncé à l’appel.'))]
     fast = [a for a in axes if a.split()[0] in ('A4', 'A6', 'A86', 'A106')]
-    if fast:
+    if c == 'Orly':
+        items.append(('Je suis en panne sur l’A106 près d’Orly.', 'Mettez-vous à l’abri si vous pouvez le faire sans danger et suivez la signalisation. Utilisez une borne d’urgence si elle est accessible sans risque. Si vous êtes déjà arrêté en sécurité sur une voie locale hors de l’aéroport, vous pouvez appeler VF Dépannage.'))
+    elif fast:
         items.append((f'Je suis en panne sur l’{fast[0].split()[0]} près {_de(c)}.', f'Sur l’{fast[0].split()[0]}, seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence ou le numéro d’urgence de l’exploitant. Si vous avez pu sortir et vous arrêter dans {c}, appelez-nous.'))
     if vois:
         items.append((f'Et dans les communes autour {_de(c)}&nbsp;?', f'Oui&nbsp;: {_list(vois)} font aussi partie de notre zone. Toutes les communes du Val-de-Marne sont couvertes.'))
