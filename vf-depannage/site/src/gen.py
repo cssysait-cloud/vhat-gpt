@@ -187,7 +187,8 @@ def services_grid(suffix='', exclude=None, heading=True, commune=None):
 </a></li>''')
     return f'<ul class="svc" data-stagger>{"".join(li)}</ul>'
 
-def safety():
+def safety(orly=False):
+    route_advice = 'Suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.' if orly else 'Sur autoroute ou voie rapide, utilisez une borne d’urgence&nbsp;: seul un dépanneur agréé peut y intervenir.'
     return f'''<section class="wrap sec" aria-labelledby="t-secu"><div class="safety" data-reveal>
 <div>
 <p class="eyebrow eyebrow--amber">AVANT D’APPELER</p>
@@ -195,7 +196,7 @@ def safety():
 <ol>
 <li><span>01</span>Allumez vos feux de détresse.</li>
 <li><span>02</span>Mettez-vous à l’abri, derrière la glissière ou sur le trottoir, si vous pouvez le faire sans danger.</li>
-<li><span>03</span>Sur autoroute ou voie rapide, utilisez une borne d’urgence&nbsp;: seul un dépanneur agréé peut y intervenir.</li>
+<li><span>03</span>{route_advice}</li>
 </ol>
 </div>
 <a class="n112" href="tel:112"><b>112</b><span>En cas de danger immédiat.</span></a>
@@ -430,7 +431,7 @@ def commune_page(c):
 <section class="wrap sec" aria-labelledby="t-local"><p class="eyebrow">CONNAÎTRE LE TERRAIN</p><h2 class="h2 split" id="t-local" style="margin-bottom:32px">{c}, côté route.</h2>
 <div class="local" data-stagger>{loc}</div></section>
 {detail}<section class="wrap sec light" aria-labelledby="t-voisines"><p class="eyebrow">AUTOUR {K._de(c).upper()}</p><h2 class="h2 split" id="t-voisines" style="margin-bottom:24px">Communes proches.</h2><ul class="chips" data-stagger>{vl}<li><a href="/depannage-94/" class="is-base">Toutes les communes →</a></li></ul></section>
-{safety()}
+{safety(orly=c == 'Orly')}
 {faq_block(faq, f'Questions sur {c}.', 't-faq')}'''
     title = f'Dépannage auto {a_c(c)} ({cp}) | VF Dépannage'
     if len(title) > 62: title = f'Dépannage {a_c(c)} ({cp}) | VF Dépannage'
