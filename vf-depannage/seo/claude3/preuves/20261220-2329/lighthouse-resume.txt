@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;j=json.load(open('preuves/20261220-2329/lh-accueil.json'));a=j['audits'];print('/',{k:round(v['score']*100) for k,v in j['categories'].items()},'LCP',a['largest-contentful-paint']['displayValue'],'CLS',a['cumulative-layout-shift']['displayValue'],'TBT',a['total-blocking-time']['displayValue'])
+                                                                                                                ~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;j=json.load(open('preuves/20261220-2329/lh-depannage-orly.json'));a=j['audits'];print('/depannage-orly/',{k:round(v['score']*100) for k,v in j['categories'].items()},'LCP',a['largest-contentful-paint']['displayValue'],'CLS',a['cumulative-layout-shift']['displayValue'],'TBT',a['total-blocking-time']['displayValue'])
+                                                                                                                                      ~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;j=json.load(open('preuves/20261220-2329/lh-remorquage.json'));a=j['audits'];print('/remorquage/',{k:round(v['score']*100) for k,v in j['categories'].items()},'LCP',a['largest-contentful-paint']['displayValue'],'CLS',a['cumulative-layout-shift']['displayValue'],'TBT',a['total-blocking-time']['displayValue'])
+                                                                                                                              ~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+    import json,sys;j=json.load(open('preuves/20261220-2329/lh-depannage-creteil.json'));a=j['audits'];print('/depannage-creteil/',{k:round(v['score']*100) for k,v in j['categories'].items()},'LCP',a['largest-contentful-paint']['displayValue'],'CLS',a['cumulative-layout-shift']['displayValue'],'TBT',a['total-blocking-time']['displayValue'])
+                                                                                                                                            ~~~~~~~~~~^~~~
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
