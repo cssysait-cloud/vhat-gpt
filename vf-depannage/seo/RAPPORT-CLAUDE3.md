@@ -35,7 +35,7 @@ Remarques non bloquantes (déjà présentes avant la PR, à traiter éventuellem
 - l'introduction dit « vers la proximité de l'aéroport », une tournure maladroite. On pourrait écrire « près de l'aéroport (hors enceinte) » ;
 - le lien Extime n'a pas d'attribut `rel`. Ce n'est pas nécessaire sans `target="_blank"`.
 
-**Aucune correction poussée** : la branche `claude3/vf-1-orly-revue` n'a pas été créée, car rien ne le justifiait.
+**Aucune correction poussée** : la branche `claude3/vf-1-orly-revue` n'a pas été créée, car rien ne le justifiait. Verdict publié en commentaire de la PR #1 : https://github.com/cssysait-cloud/vhat-gpt/pull/1#issuecomment-7896870702
 **Condition de déploiement** : déployer **uniquement** `depannage-orly/index.html` (voir §0).
 
 ## 2. VF-2 — Appel et WhatsApp sur téléphone
@@ -47,7 +47,24 @@ Essai à blanc sur le dossier `livraison/` servi en local (pas la production) :
 - /contact/ contient un lien WhatsApp prérempli au **texte générique** (« Bonjour VF Dépannage, J'ai besoin d'aide : Batterie à plat… Où : …. Véhicule : Voiture. »), sans donnée personnelle ;
 - **iPhone 13, accueil : ni le bouton Appeler ni WhatsApp n'est visible sans défilement** dans la version du dépôt. Les autres pages et Android sont bons. À confirmer sur la production (l'accueil y diffère).
 
-Résultat sur la production : **en attente du second passage** (le premier a reçu des 429).
+Résultat sur la production : vérification mobile reprise par le pilote (consigne du 21/12). Le passage lent côté agent est en cours.
+
+**Correctif préparé** : branche `claude3/vf-2-cta-mobile`, commit `592c32f` (base : `dot/vf-orly-assistance-parking`).
+- `site.css`, sous 820 px seulement : photo du héros `clamp(230px, 40svh, 430px)` au lieu de 430 px.
+- `site.js` : la barre fixe Appeler/WhatsApp s'affiche tant que le bouton d'appel du héros n'est pas entièrement à l'écran.
+- Mesures Playwright sur le rendu du dépôt :
+
+| Écran | Avant | Après |
+|---|---|---|
+| iPhone SE 320×568 | rien de visible | barre affichée dès le chargement |
+| iPhone 13 390×664 | Appeler coupé, WhatsApp invisible | les deux visibles |
+| Pixel 7 | WhatsApp en limite | les deux visibles |
+| Bureau 1280 | — | inchangé |
+
+- 18 combinaisons sur 18 (iPhone, Android, bureau × 6 pages) avec Appeler et WhatsApp visibles sans défilement. Aucune erreur JS. Seule erreur console : GTM, bloqué par le proxy de test.
+- Captures avant/après (390 px, 1280 px, iPhone SE) : `vf-depannage/seo/claude3/captures/vf-2/`.
+- Aucun texte, lien, GTM, bandeau cookies ni ligne `dataLayer` modifié.
+- **À livrer seulement après la resynchronisation** : l'empreinte `site.css?v=` change dans les 57 pages, donc le lot doit être rebasé sur `claude3/vf-resync-prod`.
 
 ## 3. VF-3 — Cohérence des données locales
 
@@ -73,12 +90,22 @@ Résultat sur la production : **en attente du second passage** (le premier a re�
 
 ## 5. VF-5 — Backlinks et citations : brouillons prêts
 
-Branche `claude3/vf-5-backlinks`, fichier `vf-depannage/seo/backlinks/BROUILLONS.md` (commit `6292aab`). **Rien envoyé.**
+Branche `claude3/vf-5-backlinks`, fichier `vf-depannage/seo/backlinks/BROUILLONS.md` (commit `6292aab`). PR brouillon **#2**. **Rien envoyé.** Gel des citations jusqu'à la réponse du propriétaire (consigne du pilote, 21/12).
 - Mentions sans lien : aucune trouvée (deux recherches web, résultat non exhaustif).
 - Anciens liens cassés : aucun lien entrant tiers identifié (Search Console : 0 lien externe au 13/12).
 - Brouillons : annuaire d'Orly, annuaire d'Ablon (conditionnel), contrôle PagesJaunes, garage partenaire, CCI 94. Tous dépendent de la décision sur le lieu et le nom affichés.
 
-## 6. Décisions nécessaires
+## 5 bis. Resynchronisation production (décision 1 = option a, pilote 21/12)
+
+Branche prévue : `claude3/vf-resync-prod`. Copie lecture seule des 57 URL et de robots.txt, sitemap, llms.txt, 404, site.css et site.js (script `outils/copie_prod.py`, une requête toutes les 3 s). Exécution en cours sur la session d'exécution, après le passage lent.
+
+Si le CDN bloque encore, **il faudra que le pilote fournisse les HTML de production.**
+
+## 6. Décisions (état au 21/12)
+
+Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
+
+Rappel des options initiales :
 
 1. **Écart dépôt / production (bloquant pour tout déploiement non ciblé).**
    - Options : (a) réintégrer dans `gen.py` et `livraison/` les modifications du 15/12 (accueil Paris/IDF, /panne-voiture/), à partir de la copie de production, sur une branche dédiée ; (b) continuer en déploiement fichier par fichier.
