@@ -1,0 +1,24 @@
+Pages du sitemap : 57 ; lues : 57 ; absentes de la copie : []
+Orphelines (aucun lien interne entrant) : aucune
+Pages à 1 seul lien entrant : []
+title : doublons aucun ; vides aucun ; longueur min/médiane/max 27/54/62
+  title trop longs : aucun
+description : doublons aucun ; vides aucun ; longueur min/médiane/max 83/141/160
+  description trop longs : aucun
+H1 : doublons aucun ; vides aucun ; longueur min/médiane/max 13/32/52
+
+Pages de zones : 47. Phrases identiques (≥ 40 caractères) présentes sur au moins la moitié d’entre elles : 11
+  47/47 · Voyant allumé, bruit anormal, voiture qui cale : dépannage sur place quand c’est possible.
+  47/47 · Un repère connu nous fait gagner du temps : nom de rue, commerce, arrêt de bus ou station.
+  47/47 · Pas de roue de secours, écrou bloqué ou véhicule immobilisé : on évalue avec vous la prise en charge.
+  47/47 · On aimerait mesurer la fréquentation du site (Google Analytics) pour l’améliorer. Aucune publicité, aucune revente.
+  47/47 · Mettez-vous à l’abri, derrière la glissière ou sur le trottoir, si vous pouvez le faire sans danger.
+  47/47 · Le véhicule ne peut plus rouler : transport vers votre garage ou la destination convenue.
+  47/47 · La voiture ne démarre plus. Une assistance au démarrage suffit souvent pour reprendre la route.
+  47/47 · Chaque intervention commence par un appel : on fait le point, puis on vous annonce la solution, le délai et le tarif.
+  46/47 · Sur autoroute ou voie rapide, utilisez une borne d’urgence : seul un dépanneur agréé peut y intervenir.
+  46/47 · , les accès et les endroits où l’on peut charger un véhicule.
+  33/47 · Pratique si vous devez laisser le véhicule et repartir en attendant le remorquage : précisez-le à l’appel, on convient de la remise des clés
+
+Texte propre (phrases présentes sur cette seule page) — 8 plus faibles : [(38, '/depannage-cachan/'), (38, '/depannage-saint-mande/'), (39, '/depannage-vincennes/'), (41, '/depannage-perigny/'), (42, '/depannage-santeny/'), (43, '/depannage-boissy-saint-leger/'), (43, '/depannage-valenton/'), (44, '/depannage-alfortville/')]
+Médiane : 47 % ; max : (71, '/depannage-orly/')
