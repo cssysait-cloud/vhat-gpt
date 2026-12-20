@@ -5,8 +5,6 @@
 
 LOCAL = {
 'Ablon-sur-Seine': [
-    ("Notre base est ici.",
-     "Le camion part d’Ablon-sur-Seine. Quand vous appelez depuis la commune, on connaît déjà les rues, les sens de circulation et les endroits où un plateau peut se placer sans bloquer la voie."),
     ("Côté gare ou côté Seine ?",
      "Ablon est desservie par la gare d’Ablon sur la ligne C du RER, et longe la Seine jusqu’à l’écluse d’Ablon, à hauteur de la Saussaie des Gobelins. Dites-nous de quel côté vous êtes : centre-ville autour de la gare, ou bords de Seine."),
     ("Par où on arrive.",

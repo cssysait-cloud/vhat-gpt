@@ -228,7 +228,7 @@ def footer():
 <div class="wrap ftr__in">
 <div class="ftr__brand">
 <a class="brand" href="/">{mark(44, bg="#FFB21E", fg="#0B1626", beacon=None)}<span>VF Dépannage</span></a>
-<address>Dépannage et remorquage auto, utilitaire et moto.<br>Base&nbsp;: Ablon-sur-Seine (94480), Val-de-Marne.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
+<address>Dépannage et remorquage auto, utilitaire et moto.<br>13 rue du 11 Novembre 1918,&nbsp;94310 Orly.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
 </div>
 <div class="ftr__col"><h2>Services</h2><ul>{svc}</ul></div>
 <div class="ftr__col"><h2>Infos</h2><ul>{info}</ul></div>
@@ -252,9 +252,9 @@ def page(path, title, desc, body, ld=None, cur=''):
 
 ORG = {"@context": "https://schema.org", "@type": "AutomotiveBusiness", "@id": SITE + "/#entreprise", "name": "VF Dépannage",
        "url": SITE + "/", "telephone": TEL, "image": SITE + "/img/partage.jpg", "logo": SITE + "/favicon.svg",
-       "description": "Dépannage et remorquage auto, utilitaire et moto dans le Val-de-Marne, depuis Ablon-sur-Seine.",
-       "address": {"@type": "PostalAddress", "addressLocality": "Ablon-sur-Seine", "postalCode": "94480", "addressRegion": "Île-de-France", "addressCountry": "FR"},
-       "areaServed": [{"@type": "AdministrativeArea", "name": "Val-de-Marne"}] + [{"@type": "City", "name": c} for c in COMMUNES],
+       "description": "Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé.",
+       "address": {"@type": "PostalAddress", "streetAddress": "13 rue du 11 Novembre 1918", "addressLocality": "Orly", "postalCode": "94310", "addressRegion": "Île-de-France", "addressCountry": "FR"},
+       "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
        "sameAs": [WA]}
 def ld_service(name, area, path):
     return {"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Dépannage et remorquage automobile",
@@ -264,13 +264,13 @@ def ld_service(name, area, path):
 def home():
     tiles = ''.join(f'<li><a href="{u}"><span><span class="ic">{icon(k, 19)}</span>{NE}</span><span>{s}</span></a></li>' for k, t, u, d, s in K.SERVICES)
     cards = K.cards()
-    chips = ''.join(f'<li><a href="{url(c)}" class="is-base">{c} <small>BASE</small></a></li>' if c == 'Ablon-sur-Seine' else f'<li><a href="{url(c)}">{c}</a></li>' for c in COMMUNES)
+    chips = ''.join(f'<li><a href="{url(c)}" class="is-base">{c} <small>ADRESSE</small></a></li>' if c == 'Orly' else f'<li><a href="{url(c)}">{c}</a></li>' for c in COMMUNES)
     find = esc(json.dumps([[c, url(c), C[c][0]] for c in COMMUNES], ensure_ascii=False))
     body = f'''<section class="hero" aria-labelledby="titre">
 <div class="hero__media">{pic("camion", "Dépanneuse plateau transportant une voiture dans une rue du Val-de-Marne, gyrophare allumé", "100vw", lazy=False, prio=True)}</div>
 <div class="wrap hero__grid">
 <div class="hero__text">
-<p class="badge"><i></i><span class="dk">DÉPANNAGE · REMORQUAGE · </span>BASE ABLON-SUR-SEINE (94)</p>
+<p class="badge"><i></i><span class="dk">DÉPANNAGE · REMORQUAGE · </span>ORLY (94) · ÎLE-DE-FRANCE</p>
 <h1 class="hero__title split" id="titre">Dépannage auto à Paris et en <span class="amber">Île-de-France</span></h1>
 <p class="hero__lead lead">Batterie à plat, pneu crevé ou véhicule immobilisé&nbsp;? Nous nous déplaçons dans tout Paris et toute l’Île-de-France, 24&nbsp;h/24 et 7&nbsp;j/7. La solution, le délai et le tarif sont annoncés avant toute intervention.</p>
 {ctas()}
@@ -300,7 +300,7 @@ def home():
 <section class="wrap sec" aria-labelledby="t-base">
 <div class="band" data-reveal="clip">
 <div class="band__img" data-speed="0.08">{pic("remorquage", "Voiture chargée sur le plateau d’une dépanneuse, de nuit, dans une rue d’Île-de-France", "(max-width: 1320px) 100vw, 1240px", pos="50% 60%")}</div>
-<div class="band__txt"><p class="eyebrow eyebrow--amber">NOTRE BASE</p><h2 id="t-base">Ablon-sur-Seine, notre base. Tout le 94, notre terrain.</h2></div>
+<div class="band__txt"><p class="eyebrow eyebrow--amber">NOTRE ZONE</p><h2 id="t-base">Installés à Orly. Paris et toute l’Île-de-France, notre terrain.</h2></div>
 </div>
 </section>
 <div class="sec">{road()}{marquee(COMMUNES[:24])}{marquee(COMMUNES[24:], direction='right')}</div>
@@ -319,17 +319,15 @@ def home():
 <p class="depts" aria-label="Départements couverts"><b>94</b><span>75</span><span>77</span><span>78</span><span>91</span><span>92</span><span>93</span><span>95</span></p>
 <p style="margin-top:28px"><a class="link" href="/depannage-94/">Voir les communes du Val-de-Marne {ARROW}</a></p>
 </div>
-<div class="zone__map" data-reveal><svg viewBox="0 0 240 120" role="img" aria-label="Carte schématique du Val-de-Marne, base à Ablon-sur-Seine">{dotmap()}</svg></div>
+<div class="zone__map" data-reveal><svg viewBox="0 0 240 120" role="img" aria-label="Carte schématique du Val-de-Marne">{dotmap()}</svg></div>
 </div>
 <div class="wrap sec--b"><details class="communes" data-desk-open><summary>Voir les 47 communes<i aria-hidden="true">+</i></summary><ul class="chips" aria-label="Communes du Val-de-Marne">{chips}</ul></details></div>
 </section>
 {safety()}
 {faq_block(K.FAQ_HOME)}'''
-    # Accueil Paris / Île-de-France en ligne depuis le 15/12 : zone servie propre à l'accueil.
-    org_home = dict(ORG, areaServed=[{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}])
     page('/', 'Dépannage auto 24h/24 à Paris et en Île-de-France | VF',
          'Dépannage et remorquage 24 h/24, 7 j/7 à Paris et dans toute l’Île-de-France. VF Dépannage se déplace sur le lieu de votre panne.',
-         body, [org_home, ld_faq(K.FAQ_HOME)])
+         body, [ORG, ld_faq(K.FAQ_HOME)])
 
 def inner_hero(cr, eyebrow, h1, lead, fig, extra=''):
     return f'''<section class="hero phero" aria-labelledby="titre">
@@ -393,24 +391,23 @@ def zone_page():
     find = esc(json.dumps([[c, url(c), C[c][0]] for c in COMMUNES], ensure_ascii=False))
     fig = f'<div class="phero__fig" style="aspect-ratio:2/1;background:rgba(243,240,233,.05)" data-reveal><svg viewBox="0 0 240 120" role="img" aria-label="Carte schématique du Val-de-Marne">{dotmap()}</svg></div>'
     extra = f'''<form class="find" role="search" aria-label="Vérifier ma commune" data-find="{find}" style="margin-top:28px" data-reveal><label for="commune">Votre commune ou code postal</label><div class="find__row"><input id="commune" type="text" placeholder="Ex. Sucy-en-Brie"><button class="btn btn--amber" type="submit">Vérifier</button></div><p class="find__msg" aria-live="polite"></p></form>'''
-    body = f'''{inner_hero(cr, 'VAL-DE-MARNE · 94', 'Dépannage dans les 47 communes du 94.', 'Notre base est à Ablon-sur-Seine. Nous intervenons dans tout le Val-de-Marne, et dans les huit départements d’Île-de-France selon disponibilité. Le délai dépend de votre commune&nbsp;: il vous est annoncé à l’appel.', fig, extra)}
+    body = f'''{inner_hero(cr, 'VAL-DE-MARNE · 94', 'Dépannage dans les 47 communes du 94.', 'Nous sommes installés à Orly. Nous intervenons dans tout le Val-de-Marne, à Paris et dans toute l’Île-de-France, 24&nbsp;h/24 et 7&nbsp;j/7. Le délai dépend de votre commune&nbsp;: il vous est annoncé à l’appel.', fig, extra)}
 <div class="sec">{road()}</div>
 <section class="wrap sec" aria-labelledby="t-secteurs"><div class="head"><div><p class="eyebrow">PAR SECTEUR</p><h2 class="h2 split" id="t-secteurs">Trouvez votre commune.</h2></div><p data-reveal>Chaque commune a sa page&nbsp;: quartiers, axes, repères et conseils pour nous retrouver facilement.</p></div><div class="sectors">{secs}</div></section>
 <section class="wrap sec" aria-labelledby="t-idf"><div class="two">
-<div><p class="eyebrow">AU-DELÀ DU 94</p><h2 class="h2 split" id="t-idf">Île-de-France, selon disponibilité.</h2></div>
+<div><p class="eyebrow">AU-DELÀ DU 94</p><h2 class="h2 split" id="t-idf">Paris et toute l’Île-de-France.</h2></div>
 <div class="prose" data-reveal><p>Paris (75), Seine-et-Marne (77), Yvelines (78), Essonne (91), Hauts-de-Seine (92), Seine-Saint-Denis (93) et Val-d’Oise (95)&nbsp;: appelez-nous, on vous dit tout de suite si l’on peut venir, dans quel délai et à quel tarif.</p><p>Un remorquage depuis le Val-de-Marne vers un garage d’un autre département est possible&nbsp;: précisez la destination à l’appel.</p><p class="depts" style="color:var(--gris)"><b>94</b><span>75</span><span>77</span><span>78</span><span>91</span><span>92</span><span>93</span><span>95</span></p></div>
 </div></section>
 {safety()}
 {faq_block(K.FAQ_ZONE, hid='t-faq')}'''
     page('/depannage-94/', 'Dépannage 94 : 47 communes du Val-de-Marne | VF Dépannage',
-         'Toutes les communes du Val-de-Marne où VF Dépannage intervient, depuis sa base d’Ablon-sur-Seine, et l’Île-de-France selon disponibilité.',
+         'Toutes les communes du Val-de-Marne où VF Dépannage intervient depuis Orly, ainsi que Paris et toute l’Île-de-France, 24 h/24 et 7 j/7.',
          body, [ld_crumbs(cr), ld_faq(K.FAQ_ZONE)], cur='zone')
 
 def commune_page(c):
     cp, sec, vois, axes, tr, rep = C[c]
     cr = [('Accueil', '/'), ('Dépannage 94', '/depannage-94/'), (c, None)]
-    base = c == 'Ablon-sur-Seine'
-    facts = [('Code postal', '94100 · 94210' if c.startswith('Saint-Maur') else cp), ('Secteur', sec + ' du Val-de-Marne'), ('Base', 'Ablon-sur-Seine' + (' · ici' if base else '')), ('Véhicules', 'Voiture, utilitaire, moto'), ('Délai et tarif', 'Annoncés à l’appel')]
+    facts = [('Code postal', '94100 · 94210' if c.startswith('Saint-Maur') else cp), ('Secteur', sec + ' du Val-de-Marne'), ('Adresse', 'Orly' + (' · ici' if c == 'Orly' else '')), ('Véhicules', 'Voiture, utilitaire, moto'), ('Délai et tarif', 'Annoncés à l’appel')]
     fig = f'<div class="facts" data-reveal><p class="eyebrow" style="color:var(--gris)">{c.upper()} EN BREF</p><dl>{"".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in facts)}</dl></div>'
     lead = K.commune_lead(c, C[c])
     rows = ''.join(f'<a href="{u}"><span class="ic">{icon(k)}</span><span><h3>{t} {a_c(c)}</h3><p>{d}</p></span>{ARROW}</a>' for k, t, u, d, s in K.SERVICES)
@@ -466,7 +463,7 @@ def contact_page():
 <section class="wrap sec sec--b" aria-labelledby="t-contact"><div class="two">
 <div><p class="eyebrow">PAR TÉLÉPHONE</p><h2 class="h2" id="t-contact"><a href="tel:{TEL}" style="text-decoration:none">{TEL_H}</a></h2>
 <ul class="ticks" style="margin-top:28px;max-width:460px" data-stagger><li>{TICK}<span><strong>Votre position</strong>&nbsp;: adresse, repère, ou partage de position sur WhatsApp.</span></li><li>{TICK}<span><strong>Votre véhicule</strong>&nbsp;: modèle, boîte auto ou manuelle, électrique ou hybride.</span></li><li>{TICK}<span><strong>Ce qui se passe</strong>&nbsp;: voyants, bruits, ce que fait la voiture.</span></li></ul>
-<p class="muted" style="margin-top:24px;max-width:460px" data-reveal>Base à Ablon-sur-Seine (94480). Intervention dans les 47 communes du Val-de-Marne, et en Île-de-France selon disponibilité.</p></div>
+<p class="muted" style="margin-top:24px;max-width:460px" data-reveal>13 rue du 11 Novembre 1918, 94310 Orly. Interventions à Paris et dans toute l’Île-de-France, 24&nbsp;h/24 et 7&nbsp;j/7, là où se trouve le véhicule.</p></div>
 {builder}
 </div></section>
 {safety()}'''
@@ -526,12 +523,13 @@ def llms_txt():
     com = ', '.join(f'[{c}]({SITE}{url(c)})' for c in COMMUNES)
     return f"""# VF Dépannage
 
-> Dépannage et remorquage de voitures, utilitaires et motos dans le Val-de-Marne (94). Base à Ablon-sur-Seine (94480). Intervention dans les 47 communes du département, et en Île-de-France selon disponibilité. Le délai et le tarif sont annoncés au téléphone, avant toute intervention.
+> Dépannage et remorquage de voitures, utilitaires et motos à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé. Adresse : 13 rue du 11 Novembre 1918, 94310 Orly. Le délai et le tarif sont annoncés au téléphone, avant toute intervention.
 
 ## Contact
 
 - Téléphone : 07 43 77 19 99 (appel ou WhatsApp : https://wa.me/33743771999)
-- Base : Ablon-sur-Seine (94480), Val-de-Marne
+- Adresse : 13 rue du 11 Novembre 1918, 94310 Orly (Val-de-Marne)
+- Interventions : Paris et toute l’Île-de-France, 24 h/24 et 7 j/7
 - Pas de garage ouvert au public : l’intervention se fait là où se trouve le véhicule.
 - Sur autoroute et voie rapide, seul un dépanneur agréé peut intervenir : utiliser une borne d’urgence.
 
@@ -557,7 +555,7 @@ def legal_page():
     HOST = HOST_PREVIEW if PREVIEW else HOST_PROD
     body = f'''<section class="hero phero" aria-labelledby="titre"><div class="wrap phero__grid"><div class="phero__text">{crumbs(cr)}<h1 class="phero__title split" id="titre">Mentions légales.</h1></div></div></section>
 <section class="wrap sec sec--b legal">
-<h2>Éditeur du site</h2><p>VF Dépannage — forme juridique&nbsp;: {T}. SIRET&nbsp;: {T}. Adresse du siège&nbsp;: {T}, 94480 Ablon-sur-Seine. Téléphone&nbsp;: {TEL_H}. Responsable de la publication&nbsp;: {T}.</p>
+<h2>Éditeur du site</h2><p>VF Dépannage — forme juridique&nbsp;: {T}. SIRET&nbsp;: {T}. Adresse du siège&nbsp;: {T}. Adresse de l’établissement&nbsp;: 13&nbsp;rue du 11&nbsp;Novembre 1918, 94310&nbsp;Orly. Téléphone&nbsp;: {TEL_H}. Responsable de la publication&nbsp;: {T}.</p>
 <h2>Hébergement</h2><p>{HOST}</p>
 <h2>Données personnelles</h2><p>Ce site ne comporte aucun formulaire qui enregistre vos données et ne dépose aucun cookie publicitaire. Lorsque vous nous appelez ou nous écrivez sur WhatsApp, les informations que vous nous donnez (position, véhicule, description de la panne) servent uniquement à organiser l’intervention.</p><p>Vous pouvez demander l’accès, la rectification ou la suppression de ces informations en nous contactant au {TEL_H}. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
 <h2 id="cookies">Cookies et mesure d’audience</h2><p>Avec votre accord, le site utilise Google Tag Manager et Google Analytics pour mesurer sa fréquentation (pages vues, provenance des visites, clics sur «&nbsp;Appeler&nbsp;» et «&nbsp;WhatsApp&nbsp;»). Sans accord, aucun cookie de mesure n’est déposé. Votre choix est conservé sur votre appareil et peut être modifié à tout moment avec le lien «&nbsp;Cookies&nbsp;» en bas de page. Aucun cookie publicitaire n’est utilisé.</p>

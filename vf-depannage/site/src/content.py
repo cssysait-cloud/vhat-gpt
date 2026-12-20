@@ -161,15 +161,11 @@ def _de(c):
 
 def commune_lead(c, d):
     cp, sec, vois, axes, tr, rep = d
-    if c == 'Ablon-sur-Seine':
-        return 'Ablon-sur-Seine, c’est notre base. Batterie, pneu crevé, panne ou remorquage&nbsp;: on fait le point avec vous, et la solution, le délai et le tarif sont annoncés avant toute intervention.'
     r = f' Que vous soyez vers {rep[0]} ou ailleurs dans la commune,' if rep else ''
     return f'Batterie à plat, pneu crevé, panne ou remorquage {_a(c)} ({cp}).{r} on fait le point avec vous, et la solution, le délai et le tarif sont annoncés avant toute intervention.'.replace(', on', ', on').replace('. on', '. On')
 
 def commune_statement(c, d):
     cp, sec, vois, axes, tr, rep = d
-    if c == 'Ablon-sur-Seine':
-        return 'Ici, on est <mark>chez nous</mark>. Ablon-sur-Seine est notre base&nbsp;: c’est d’ici que partent nos interventions dans tout le <mark>Val-de-Marne</mark>.'
     if vois:
         return f'{c}, {_list(vois[:3])}&nbsp;: dans le secteur <mark>{sec.lower()}</mark> du Val-de-Marne, on connaît les <mark>rues</mark>, les accès et les endroits où l’on peut charger un véhicule.'
     return f'{c}, dans le secteur <mark>{sec.lower()}</mark> du Val-de-Marne&nbsp;: on connaît les <mark>rues</mark> et les accès.'
@@ -213,7 +209,7 @@ def _tip(c, d):
 
 def commune_faq(c, d):
     cp, sec, vois, axes, tr, rep = d
-    items = [(f'Intervenez-vous {_a(c)}&nbsp;?', f'Oui. {c} ({cp}) fait partie de notre zone d’intervention dans le Val-de-Marne' + (', et c’est notre base.' if c == 'Ablon-sur-Seine' else f', secteur {sec.lower()}. Le délai vous est annoncé à l’appel.'))]
+    items = [(f'Intervenez-vous {_a(c)}&nbsp;?', f'Oui. {c} ({cp}) fait partie de notre zone d’intervention dans le Val-de-Marne' + (', et c’est là que nous sommes installés.' if c == 'Orly' else f', secteur {sec.lower()}. Le délai vous est annoncé à l’appel.'))]
     fast = [a for a in axes if a.split()[0] in ('A4', 'A6', 'A86', 'A106')]
     if c == 'Orly':
         items.append(('Je suis en panne sur l’A106 près d’Orly.', 'Mettez-vous à l’abri si vous pouvez le faire sans danger et suivez la signalisation. Utilisez une borne d’urgence si elle est accessible sans risque. Si vous êtes déjà arrêté en sécurité sur une voie locale hors de l’aéroport, vous pouvez appeler VF Dépannage.'))
@@ -226,8 +222,8 @@ def commune_faq(c, d):
 
 # Ce qui fait varier le tarif (aucun chiffre tant que le client ne les a pas validés)
 PRIX = {
-  "batterie": ["La distance entre Ablon-sur-Seine et l’endroit où se trouve la voiture.", "L’accès&nbsp;: rue, parking aérien, parking souterrain (hauteur), cour fermée.", "Le résultat&nbsp;: un simple démarrage, ou un remorquage si la voiture ne repart pas.", "Le moment de l’appel&nbsp;: en journée, le soir ou le week-end."],
+  "batterie": ["La distance jusqu’à l’endroit où se trouve la voiture.", "L’accès&nbsp;: rue, parking aérien, parking souterrain (hauteur), cour fermée.", "Le résultat&nbsp;: un simple démarrage, ou un remorquage si la voiture ne repart pas.", "Le moment de l’appel&nbsp;: en journée, le soir ou le week-end."],
   "pneu": ["La présence d’une roue de secours ou d’une galette en état.", "Un écrou antivol sans sa clé, ou des écrous grippés.", "L’endroit&nbsp;: bord de route, parking, accès difficile.", "Le besoin d’un transport si la roue ne peut pas être changée sur place."],
-  "panne": ["Ce qui se passe&nbsp;: une intervention rapide sur place ou un passage en atelier.", "Le type de véhicule&nbsp;: voiture, utilitaire, moto, électrique ou hybride.", "La distance depuis Ablon-sur-Seine.", "Le moment de l’appel&nbsp;: en journée, le soir ou le week-end."],
+  "panne": ["Ce qui se passe&nbsp;: une intervention rapide sur place ou un passage en atelier.", "Le type de véhicule&nbsp;: voiture, utilitaire, moto, électrique ou hybride.", "La distance jusqu’au véhicule.", "Le moment de l’appel&nbsp;: en journée, le soir ou le week-end."],
   "remorquage": ["La distance jusqu’au garage ou à la destination choisie.", "Le véhicule&nbsp;: gabarit, poids, roues bloquées, boîte automatique.", "L’accès&nbsp;: parking souterrain, rue étroite, véhicule accidenté.", "Le moment de l’appel&nbsp;: en journée, le soir ou le week-end."],
 }
