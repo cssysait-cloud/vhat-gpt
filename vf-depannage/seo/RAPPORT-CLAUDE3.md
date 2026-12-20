@@ -66,6 +66,39 @@ Résultat sur la production : vérification mobile reprise par le pilote (consig
 - Aucun texte, lien, GTM, bandeau cookies ni ligne `dataLayer` modifié.
 - **À livrer seulement après la resynchronisation** : l'empreinte `site.css?v=` change dans les 57 pages, donc le lot doit être rebasé sur `claude3/vf-resync-prod`.
 
+### VF-2 bis — Bandeau cookies sur téléphone (constat du pilote en production, 21/12)
+
+Problème vérifié par le pilote : au premier chargement, le bandeau couvre « Appeler » et WhatsApp jusqu'au choix du visiteur. Le même problème est reproduit sur le rendu du dépôt.
+
+Correctif : commit `2210ab5` sur `claude3/vf-2-cta-mobile`. Une seule règle `@media (max-width:820px)` dans `site.css` : bandeau compact ancré **en haut, sous l'en-tête**, au lieu d'en bas.
+
+Inchangés : texte, lien « En savoir plus », ordre et style respectif des boutons Refuser/Accepter, `site.js`, Consent Mode, GTM. Le bureau garde le bandeau en bas à droite.
+
+| Premier chargement, sans cookie | Bandeau (y) | Appeler | WhatsApp |
+|---|---|---|---|
+| Avant, 375×812 | 567–728 | 636–708, **recouvert** | 718–770 |
+| Avant, 390×844 | 599–760 | **recouvert** | **recouvert** |
+| Après, 375×812 | 80–213 | 559–631, cliquable | 641–693, cliquable |
+| Après, 390×844 | 80–213 | 567–639, cliquable | 649–701, cliquable |
+
+« Cliquable » signifie que `elementFromPoint` au centre du bouton renvoie bien le lien. Les captures `bandeau-avant/apres-*.png` sont dans `captures/vf-2/`.
+
+**Clavier.** Le Tab atteint Appeler (4ᵉ arrêt) et WhatsApp (5ᵉ) **avant** le bandeau (Refuser au 51ᵉ). Ordre identique avant et après : le bandeau est en fin de document et je ne l'ai pas déplacé. C'est justifié ainsi :
+- le bandeau est non modal et ne bloque rien ;
+- en situation d'urgence, l'action Appeler doit venir d'abord ;
+- le choix reste accessible au clavier et via le lien « Cookies » du pied de page.
+
+Déplacer le bandeau en tête du document ferait passer le choix de consentement avant l'appel d'urgence, ce que je ne recommande pas.
+
+**Fonctionnement du bandeau, vérifié avant et après :**
+- Refuser → `vf-consent=denied`, `gtag('consent','update',{analytics_storage:'denied'})`, bandeau masqué et non réaffiché au rechargement ;
+- Accepter → `granted`, même comportement.
+
+**Fichier à déployer seul** (sans attendre la resynchronisation) : `site.css` de production + cette règle. Le script `outils/patch_bandeau.py` l'applique au fichier de production et s'arrête si la règle d'origine n'y figure pas exactement une fois. Le fichier final sera produit dès réception de la copie de production.
+
+Le HTML de production garde `site.css?v=<ancienne empreinte>`. Après purge du CDN, les nouveaux visiteurs reçoivent le correctif. Les visiteurs qui ont un ancien `site.css` en cache ont en principe déjà fait leur choix, donc le bandeau ne s'affiche plus pour eux.
+
+
 ## 3. VF-3 — Cohérence des données locales
 
 - **Fiche Google (vue publique, lecture seule)** : nom affiché **« VFdepannage »**, adresse **13 rue du 11 Novembre 1918, 94310 Orly**, catégorie « Service de remorquage », note 5 sur **1 avis**.
