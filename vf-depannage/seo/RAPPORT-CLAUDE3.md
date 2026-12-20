@@ -1,0 +1,110 @@
+# Rapport Claude 3 — agent VF-SEO
+
+Pilote : « Claude 3 ». Agent : VF-SEO. Rapport commencé le 20/12/2026 (heure de Paris : nuit du 20 au 21).
+Branche du rapport et des preuves : `claude3/vf-preuves`.
+
+## 0. État des lieux avant toute modification
+
+| Élément | Constat (vérifié) |
+|---|---|
+| PR ouvertes | Une seule : **#1** `dot/vf-orly-assistance-parking` → `dot/vf-seo-compat-20261213`, « Dot : corriger le guide de panne à Orly ». 4 commits, 4 fichiers. |
+| Autres branches | `dot/vf-seo-compat-20261213` (base de la PR #1). `claude/determined-galileo-pg2k7d` : **pas de multilingue**, ce sont trois commits de docs du 13/12, déjà inclus dans la branche de Dot. `claude/blissful-bell-j5x58a` : projet « studio-vitrine », sans rapport avec VF. Aucune branche `claude3/mesure-vf` sur le dépôt à cette heure. |
+| Multilingue | Aucune branche ne le prévoit, et /en/ et /ar/ renvoient 404 en production (vérifié). **Je n'y ai pas touché.** |
+| Production | https://vfdepannage.fr : `http://` → 301 `https://` ; `https://www` → 301 domaine nu ; `/index.html` → 301 `/` ; `/en/`, `/ar/` et une URL inventée → 404 ; robots.txt 200 (last-modified 13/12) ; sitemap 200, 57 URL, sans `lastmod`. |
+| Accès réseau | La session de l'agent ne pouvait pas joindre vfdepannage.fr. J'ai créé un environnement personnel « vhat-gpt (VF Dépannage SEO) » limité au site, à WhatsApp et aux annuaires publics, puis une session d'exécution qui y lance les scripts. Premier passage : le CDN Hostinger a répondu **429** (trop de requêtes, 8 en parallèle). Les scripts ont été ralentis (1 requête toutes les 2,5 s) et le passage relancé. |
+| Écart dépôt / production (important) | Les SHA-256 de production consignés au journal le 15/12 (accueil `ab4a6e30…`, /panne-voiture/ `e1d43dac…`) **ne correspondent pas** aux fichiers du dépôt (accueil `861015…`, panne-voiture `5122fb…`). Le H1 du dépôt dit encore « Dépannage auto dans le Val-de-Marne », alors que la production annonce Paris et l'Île-de-France. Les modifications du 15/12 ont été faites directement en production et **ne sont pas dans `gen.py` ni dans `livraison/`**. |
+
+**Conséquence** : redéployer le dossier `livraison/site/` entier, ou régénérer avec `gen.py`, **ferait régresser l'accueil et /panne-voiture/**. Toute mise en ligne doit se faire fichier par fichier tant que la production n'a pas été réintégrée dans le générateur (voir Décisions).
+
+## 1. VF-1 — Relecture de la PR #1 (Orly) : **prête à relire**
+
+Relecture du diff `67b2249..e897c50`, puis régénération de la page.
+
+| Point | Résultat |
+|---|---|
+| Générateur = fichier livré | `python3 gen.py` reproduit à l'identique `livraison/site/depannage-orly/index.html` (diff vide). |
+| Aéroport | Aucune promesse d'intervention dans l'enceinte. Le texte est : parking officiel ou dépose-minute → interphone Paris Aéroport ; parking privé → gestionnaire ; **hors de l'enceinte**, véhicule en sécurité → VF. |
+| Fait tiers vérifié | La page Extime (`/fr/paris/parking/assistance-parking`, HTTP 200, récupérée le 20/12) dit : « Une assistance 24h/24 et 7j/7 », « parkings officiels et déposes-minutes de Paris-Charles de Gaulle et Paris-Orly », « bornes d'interphonie », « Batterie à plat ou véhicule introuvable ». La phrase de la PR est **exacte**. |
+| A106 | L'affirmation générique « seul un dépanneur agréé peut intervenir » est retirée pour Orly (carte Axes, bloc Sécurité, FAQ). Elle est remplacée par une consigne prudente : se mettre à l'abri, suivre la signalisation, borne d'urgence si elle est accessible sans risque. Aucun agrément revendiqué. |
+| Canonical / robots | `https://vfdepannage.fr/depannage-orly/` ; `index, follow`. |
+| Appel / WhatsApp | 7 × `tel:+33743771999`, 7 × `https://wa.me/33743771999` (sans message prérempli), 1 × `tel:112`. Inchangés. |
+| FAQ | 4 questions, identiques entre la FAQ visible et le JSON-LD `FAQPage`. |
+| Cohérence | Aucun prix, délai, avis ni horaire inventé. « Délai et tarif annoncés à l'appel » est conservé. |
+
+Remarques non bloquantes (déjà présentes avant la PR, à traiter éventuellement plus tard) :
+- l'introduction dit « vers la proximité de l'aéroport », une tournure maladroite. On pourrait écrire « près de l'aéroport (hors enceinte) » ;
+- le lien Extime n'a pas d'attribut `rel`. Ce n'est pas nécessaire sans `target="_blank"`.
+
+**Aucune correction poussée** : la branche `claude3/vf-1-orly-revue` n'a pas été créée, car rien ne le justifiait.
+**Condition de déploiement** : déployer **uniquement** `depannage-orly/index.html` (voir §0).
+
+## 2. VF-2 — Appel et WhatsApp sur téléphone
+
+Script : `vf-depannage/seo/claude3/outils/mobile.js`. Playwright en émulation iPhone 13, Pixel 7 et bureau 1280 px, sur 6 pages. Lecture seule : aucun clic, navigation vers WhatsApp bloquée, aucun formulaire soumis.
+
+Essai à blanc sur le dossier `livraison/` servi en local (pas la production) :
+- `tel:+33743771999` et `https://wa.me/33743771999` présents sur toutes les pages ;
+- /contact/ contient un lien WhatsApp prérempli au **texte générique** (« Bonjour VF Dépannage, J'ai besoin d'aide : Batterie à plat… Où : …. Véhicule : Voiture. »), sans donnée personnelle ;
+- **iPhone 13, accueil : ni le bouton Appeler ni WhatsApp n'est visible sans défilement** dans la version du dépôt. Les autres pages et Android sont bons. À confirmer sur la production (l'accueil y diffère).
+
+Résultat sur la production : **en attente du second passage** (le premier a reçu des 429).
+
+## 3. VF-3 — Cohérence des données locales
+
+- **Fiche Google (vue publique, lecture seule)** : nom affiché **« VFdepannage »**, adresse **13 rue du 11 Novembre 1918, 94310 Orly**, catégorie « Service de remorquage », note 5 sur **1 avis**.
+  - Écart avec le NAP figé : **nom** (« VFdepannage » contre « VF Dépannage ») et **lieu** (Orly sur Google, alors que le site indique « Base : Ablon-sur-Seine (94480) »).
+  - **Aucune modification faite.** Proposition au pilote ci-dessous.
+- PagesJaunes : fiche existante (pros/65686013) selon le journal. Lecture publique dans le second passage.
+- Apple Plans, Waze, Bing Places : non vérifiés à ce stade. Ces services ne donnent pas de vue publique lisible par un robot sans recherche interactive ; à faire à la main ou par le client. Aucune fiche créée.
+- JSON-LD : en attente du second passage. Le premier passage confirme les types `AutomotiveBusiness`, `Service`, `FAQPage` et `BreadcrumbList`, et que les seuls liens téléphone et WhatsApp sont `tel:+33743771999`, `tel:112` et `https://wa.me/33743771999`.
+
+## 4. VF-4 — SEO technique
+
+- Redirections : correctes. Une seule chaîne à deux sauts : `http://www.vfdepannage.fr/` → `https://www.vfdepannage.fr/` → `https://vfdepannage.fr/`. Le premier saut vient de l'HTTPS forcé de Hostinger, qui passe avant le `.htaccess` : ce n'est pas une correction de code sûre. Impact faible.
+- 404 réelle et /en/, /ar/ en 404 : conforme.
+- Sitemap : 57 URL, aucun `lastmod`. C'est conforme à la règle « pas de date sans vraie modification ».
+- PageSpeed Insights (Lighthouse côté Google, 20/12) sur l'accueil :
+  - mobile labo : LCP 2,2 s, CLS 0, TBT 6 ms, FCP 1,2 s ;
+  - terrain : LCP « rapide », CLS « rapide », FCP « moyen » ;
+  - bureau : LCP 0,39 s.
+  - Pistes signalées : « Redirects » et 69 Ko de JavaScript inutilisé, probablement GTM. **Hors périmètre**, je n'y touche pas.
+- Lighthouse en local : le serveur renvoie **403** au navigateur headless de Lighthouse (refus du robot). Remplacé par PageSpeed Insights.
+- Crawl complet (canonicals, noindex, liens cassés, JSON-LD par page) : en attente du second passage.
+
+## 5. VF-5 — Backlinks et citations : brouillons prêts
+
+Branche `claude3/vf-5-backlinks`, fichier `vf-depannage/seo/backlinks/BROUILLONS.md` (commit `6292aab`). **Rien envoyé.**
+- Mentions sans lien : aucune trouvée (deux recherches web, résultat non exhaustif).
+- Anciens liens cassés : aucun lien entrant tiers identifié (Search Console : 0 lien externe au 13/12).
+- Brouillons : annuaire d'Orly, annuaire d'Ablon (conditionnel), contrôle PagesJaunes, garage partenaire, CCI 94. Tous dépendent de la décision sur le lieu et le nom affichés.
+
+## 6. Décisions nécessaires
+
+1. **Écart dépôt / production (bloquant pour tout déploiement non ciblé).**
+   - Options : (a) réintégrer dans `gen.py` et `livraison/` les modifications du 15/12 (accueil Paris/IDF, /panne-voiture/), à partir de la copie de production, sur une branche dédiée ; (b) continuer en déploiement fichier par fichier.
+   - **Recommandation : (a)**, avec (b) pour la PR #1 en attendant.
+2. **Nom et lieu sur la fiche Google.**
+   - Options : (a) demander au client de corriger le nom de la fiche en « VF Dépannage » (nom réel, sans mot-clé) ; (b) aligner le site sur « VFdepannage ».
+   - Pour le lieu, le client doit dire si l'adresse d'Orly est un accueil réel (signalétique et horaires) et ce qu'est Ablon (base ou siège).
+   - **Recommandation : (a)**, une seule modification de fiche à la fois. Pas de nouvelle citation avant la réponse sur le lieu.
+
+## 7. Déploiement préparé (non exécuté)
+
+PR #1, après relecture et feu vert du pilote : uniquement `vf-depannage/livraison/site/depannage-orly/index.html` vers `public_html/depannage-orly/index.html` (Gestionnaire de fichiers Hostinger, ou API fichiers), puis purge du CDN.
+
+Sauvegarde avant déploiement :
+```
+curl -s https://vfdepannage.fr/depannage-orly/ -o sauvegarde-depannage-orly-$(date +%Y%m%d).html && sha256sum sauvegarde-depannage-orly-*.html
+```
+
+Retour arrière : renvoyer ce fichier de sauvegarde au même emplacement, puis purger le CDN.
+
+Contrôles après déploiement :
+```
+curl -s -o /dev/null -w '%{http_code}\n' https://vfdepannage.fr/depannage-orly/      # 200
+curl -s https://vfdepannage.fr/depannage-orly/ | grep -o 'assistance-parking' | wc -l  # 1
+curl -s https://vfdepannage.fr/depannage-orly/ | grep -o '<link rel="canonical"[^>]*>'  # domaine nu
+curl -s https://vfdepannage.fr/depannage-orly/ | grep -o 'tel:+33743771999' | wc -l    # 7
+curl -s https://vfdepannage.fr/ | sha256sum            # inchangé (accueil non touché)
+```
+Pas de nouvelle soumission Google ni IndexNow en masse. Au plus `python3 vf-depannage/seo/indexnow.py /depannage-orly/` pour cette seule URL.
