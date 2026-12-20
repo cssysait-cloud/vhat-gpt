@@ -108,7 +108,42 @@ Le HTML de production garde `site.css?v=<ancienne empreinte>`. Après purge du C
 - Apple Plans, Waze, Bing Places : non vérifiés à ce stade. Ces services ne donnent pas de vue publique lisible par un robot sans recherche interactive ; à faire à la main ou par le client. Aucune fiche créée.
 - JSON-LD : en attente du second passage. Le premier passage confirme les types `AutomotiveBusiness`, `Service`, `FAQPage` et `BreadcrumbList`, et que les seuls liens téléphone et WhatsApp sont `tel:+33743771999`, `tel:112` et `https://wa.me/33743771999`.
 
+### VF-3 — Alignement NAP sur la fiche Google (décision du propriétaire, 21/12)
+
+Branche `claude3/vf-3-nap`, commit `f6f8212`. Liste de chaque phrase modifiée (24 remplacements) : `vf-depannage/seo/claude3/NAP-MODIFICATIONS.md`.
+
+- **JSON-LD `AutomotiveBusiness`** :
+  - adresse 13 rue du 11 Novembre 1918, 94310 Orly ;
+  - `areaServed` Paris + Île-de-France ;
+  - téléphone `+33743771999` inchangé ;
+  - aucun horaire.
+- **Textes** : héros « ORLY (94) · ÎLE-DE-FRANCE », pied de page, bandeau de l'accueil, page 94, faits clés des communes (« Adresse : Orly »), contact, llms.txt, mentions légales (adresse de l'établissement).
+- **Retiré** : les mentions « base Ablon-sur-Seine », « le camion part d'Ablon », « chez nous ». Aucune page Orly créée.
+- **Nom du site** : « VF Dépannage », inchangé. La fiche Google s'écrit « VFdepannage » : signalé, rien de touché.
+- **Contrôles sur le rendu du dépôt** :
+  - `audit.py` : 57 URL, aucune erreur technique nouvelle. Restent les faiblesses de contenu propre des communes, déjà connues avant ce lot ;
+  - `check.js` : 57 liens, aucun manquant ;
+  - aucune mention « base Ablon » restante.
+- **À confirmer par le propriétaire** :
+  - l'adresse du siège légal (je n'ai pas supposé qu'elle est à Orly) ;
+  - si l'adresse d'Orly accueille du public (llms.txt dit « pas de garage ouvert au public »).
+- **Fichiers finaux à déployer un par un** : en attente de la copie de production. Ce lot touche l'accueil, que la production a modifié le 15/12.
+
 ## 4. VF-4 — SEO technique
+
+**Ajouts demandés par le pilote le 21/12 :**
+- **robots.txt de production** : `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `PerplexityBot` et les autres robots de réponse sont **autorisés** (`Allow: /`). Les robots d'entraînement (`GPTBot`, `ClaudeBot`, `Bytespider`…) sont refusés. Le sitemap est déclaré.
+- **Analyse des 57 pages** (`outils/analyse_pages.py`, rendu du dépôt ; à refaire sur la copie de production) :
+  - 0 page orpheline ;
+  - 0 doublon de title, description ou H1 ;
+  - title de 62 caractères au plus, description de 160 au plus.
+- **Textes répétés entre pages de zones** :
+  - 11 phrases de gabarit présentes sur au moins la moitié des 47 pages ;
+  - dont « seul un dépanneur agréé peut y intervenir » sur 46 pages ;
+  - texte propre : 47 % en médiane, minimum 38 % (Cachan, Saint-Mandé).
+  - Détail : `analyses/pages-depot-20261221.txt`.
+- **Panel IA** : 30 requêtes (4 vues dans la Search Console, 26 formulations, volume non mesuré). Le protocole de relevé est prêt, **aucune mesure faite et aucun score** : `PANEL-IA.md`.
+
 
 - Redirections : correctes. Une seule chaîne à deux sauts : `http://www.vfdepannage.fr/` → `https://www.vfdepannage.fr/` → `https://vfdepannage.fr/`. Le premier saut vient de l'HTTPS forcé de Hostinger, qui passe avant le `.htaccess` : ce n'est pas une correction de code sûre. Impact faible.
 - 404 réelle et /en/, /ar/ en 404 : conforme.
