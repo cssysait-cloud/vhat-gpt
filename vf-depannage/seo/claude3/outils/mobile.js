@@ -24,7 +24,12 @@ const PROFILES = {
       page.on('console', m => { if (m.type() === 'error') consoleErr.push(m.text()); });
       page.on('pageerror', e => pageErr.push(String(e)));
       page.on('requestfailed', r => failed.push(r.url() + ' ' + (r.failure() || {}).errorText));
-      const resp = await page.goto(BASE + p, { waitUntil: 'networkidle' });
+      let resp;
+      for (let i = 0; i < 5; i++) {
+        await new Promise(r => setTimeout(r, 4000 + 15000 * i));
+        resp = await page.goto(BASE + p, { waitUntil: 'networkidle' });
+        if (resp && resp.status() !== 429) break;
+      }
       await page.waitForTimeout(800);
       const vh = page.viewportSize().height;
       const links = await page.$$eval('a[href^="tel:"], a[href*="wa.me"], a[href*="whatsapp"]', (as, vh) => as.map(a => {

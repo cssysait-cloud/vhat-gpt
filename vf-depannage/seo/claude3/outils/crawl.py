@@ -12,7 +12,17 @@ class NoRedir(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, *a, **k): return None
 opener = urllib.request.build_opener(NoRedir)
 
+import time
+DELAY=float(os.environ.get('DELAY','2.5'))
 def get(url, method='GET', follow=False):
+    for i in range(5):
+        time.sleep(DELAY)
+        r = _get(url, method, follow)
+        if r[0] != 429: return r
+        time.sleep(15 * (i + 1))
+    return r
+
+def _get(url, method='GET', follow=False):
     req = urllib.request.Request(url, method=method, headers={'User-Agent': UA})
     try:
         r = (urllib.request.urlopen if follow else opener.open)(req, timeout=20)
@@ -73,19 +83,19 @@ def page(u):
     d['links'] = sorted(l for l in links if l.startswith('http'))
     return d
 
-with ThreadPoolExecutor(8) as ex:
+with ThreadPoolExecutor(1) as ex:
     pages = list(ex.map(page, locs))
 res['pages'] = pages
 
 # Liens (internes et sortants) : statut
-all_links = sorted(set(l for p in pages for l in p['links']))
+all_links = sorted(set(l for p in pages for l in p['links']) - set(locs))
 def chk(l):
     if l.startswith(BASE):
         s, h, _ = get(l, 'HEAD'); return l, s, h.get('Location')
     s, h, _ = get(l, 'HEAD', follow=True)
     if s in (0, 403, 405): s2, h2, _ = get(l, 'GET', follow=True); return l, s2, f'HEAD={s}'
     return l, s, None
-with ThreadPoolExecutor(8) as ex:
+with ThreadPoolExecutor(1) as ex:
     res['links'] = [dict(zip(('url', 'status', 'note'), x)) for x in ex.map(chk, all_links)]
 
 json.dump(res, open(f'{OUT}/crawl.json', 'w'), ensure_ascii=False, indent=1)
