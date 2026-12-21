@@ -17,7 +17,20 @@ Affirmation absolue, non vérifiée pour les axes non concédés du 94 (A86, A4,
 | local.py (2 autres communes) | Sur l’autoroute, utilisez une borne d’appel d’urgence : seul un dépanneur agréé peut y intervenir. / Sur l’autoroute, seul un dépanneur agréé peut intervenir : utilisez une borne d’appel d’urgence. | Sur l’autoroute, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. (les deux) |
 | home.py (gabarit non rendu actuellement) | idem bloc sécurité ; FAQ « Non. Sur autoroute, seul un dépanneur agréé… » | idem bloc sécurité ; FAQ alignée sur la FAQ générale (« …et sur les voies rapides concédées… ») |
 
-**Conservé** : la FAQ générale « Intervenez-vous sur l’autoroute ? — Non. Sur autoroute et sur les voies rapides concédées, seul un dépanneur agréé peut intervenir… » (rendue sur `/`, `/faq/`, `/depannage-94/`). Elle est limitée aux voies concédées, où le dépannage relève des dépanneurs agréés par l’exploitant. **À confirmer par le propriétaire ou RV-1** ; si besoin, même formulation prudente.
+**FAQ générale « Intervenez-vous sur l’autoroute ? »** (`/`, `/faq/`, `/depannage-94/`) : reformulée sur décision du pilote (21/12, 01h50), avec une source.
+
+- Avant : « Non. Sur autoroute et sur les voies rapides concédées, seul un dépanneur agréé peut intervenir : utilisez une borne d’urgence ou contactez l’exploitant. En cas de danger immédiat, appelez le 112. »
+- Après : « Non. Sur les autoroutes concédées, l’intervention est réservée aux dépanneurs agréés : utilisez une borne d’appel d’urgence, ou le 112 en cas de danger. Une fois sorti et en sécurité, appelez-nous. »
+- VF ne revendique aucun agrément : la phrase décrit une règle, pas une qualité de l’entreprise.
+
+**Sources** (consultées le 21/12/2026) :
+- **DGCCRF**, ministère de l’Économie, fiche « Véhicules : que faire en cas de panne sur autoroute ? », écrite le 16/01/2026 : « Seules sont habilitées à intervenir, sur les autoroutes ou routes express, les entreprises agréées. » — https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vehicules-que-faire-en-cas-de-panne-sur-autoroute
+- **Justice.fr**, ministère de la Justice, fiche « Dépannage sur autoroute : règles et tarifs » : « Sur une autoroute concédée, seule une entreprise de dépannage agréée est autorisée à intervenir. Vous devez prévenir l’exploitant de l’autoroute qui contactera le dépanneur agréé. » — https://www.justice.fr/fiche/depannage-autoroute-regles-tarifs
+- **Service-public.gouv.fr**, fiche F11056 « Dépannage sur autoroute : quelles sont les règles et les tarifs ? » — https://www.service-public.gouv.fr/particuliers/vosdroits/F11056
+
+**Limite de la vérification.** Ces citations ont été relevées dans les extraits du moteur de recherche, pages et dates comprises. Le proxy de cette session bloque l’ouverture directe de ces sites (ENOTFOUND). Il faut les ouvrir dans un navigateur avant l’envoi du lot C.
+
+La fiche DGCCRF parle aussi des « routes express ». La FAQ s’en tient volontairement aux « autoroutes concédées », comme la fiche Justice.fr.
 
 ## Réserve 4 — « vers la proximité de l’aéroport »
 
@@ -33,7 +46,7 @@ content.py `commune_lead` : « Que vous soyez vers la proximité de … » devie
 - `python3 gen.py` : OK, 57 URL.
 - `audit.py` : 57 pages, 35 avertissements, tous « contenu propre faible », déjà présents avant le lot. Aucune nouvelle erreur.
 - `check.js` : 57 liens, aucun manquant. Seule erreur console : GTM bloqué par le proxy de la session.
-- `grep -r "seul un dépanneur agréé" dist` : 3 fichiers, uniquement la FAQ « concédées » conservée.
+- `grep -r "seul un dépanneur agréé" dist` : 0 fichier. La FAQ reformulée (« réservée aux dépanneurs agréés ») figure sur `/`, `/faq/` et `/depannage-94/`.
 - Fichiers rendus modifiés par rapport à la branche de base : **55**. Liste :
 
 ```

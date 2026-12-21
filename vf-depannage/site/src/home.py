@@ -217,7 +217,7 @@ def securite():
 
 FAQ=[("Quels types de dépannage proposez-vous&nbsp;?","Dépannage sur place, remorquage, assistance batterie et démarrage, pneu crevé ou véhicule immobilisé. Pour les voitures, les utilitaires et les motos, dans tout le Val-de-Marne."),
 ("Le délai et le tarif sont-ils annoncés à l’avance&nbsp;?","Oui. Ils dépendent de votre commune et de la nature de la panne, et vous sont annoncés lors de la prise de contact, une fois la situation évaluée, avant toute intervention."),
-("Intervenez-vous sur l’autoroute&nbsp;?","Non. Sur autoroute et sur les voies rapides concédées, seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence ou contactez l’exploitant. En cas de danger immédiat, appelez le 112."),
+("Intervenez-vous sur l’autoroute&nbsp;?","Non. Sur les autoroutes concédées, l’intervention est réservée aux dépanneurs agréés&nbsp;: utilisez une borne d’appel d’urgence, ou le 112 en cas de danger. Une fois sorti et en sécurité, appelez-nous."),
 ("Comment demander un devis&nbsp;?","Appelez le 07 43 77 19 99, ou décrivez votre situation sur WhatsApp&nbsp;: vous vérifiez le message avant de l’envoyer, puis nous revenons vers vous avec la solution, le délai et le tarif."),
 ("Dépannez-vous les motos et les utilitaires&nbsp;?","Oui&nbsp;: voitures, utilitaires et motos, dépannés sur place ou remorqués selon la situation.")]
 
