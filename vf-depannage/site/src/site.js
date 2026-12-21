@@ -165,7 +165,9 @@
   seals.forEach((s) => { s.el.addEventListener('pointerenter', () => { s.hover = true; kick(); }); s.el.addEventListener('pointerleave', () => { s.hover = false; }); });
   const mq = $$('.marquee__track').map((t) => { t.appendChild(t.firstElementChild.cloneNode(true)); t.appendChild(t.firstElementChild.cloneNode(true)); return { t, w: 0, x: 0, top: 0, h: 0, dir: t.dataset.dir === 'right' ? 1 : -1 }; });
   const fits = $$('[data-fit]');
-  let heroH = 1, docMax = 1;
+  let heroH = 1, docMax = 1, callEnd = 0;
+  // Bouton d’appel du héros : tant qu’il n’est pas entièrement à l’écran (petits téléphones), la barre Appeler/WhatsApp reste affichée.
+  const heroCall = hero ? $('.call', hero) : null;
   const absTop = (el) => el.getBoundingClientRect().top + scrollY;
 
   function fit() {
@@ -183,7 +185,7 @@
     parallax.forEach(set); slides.forEach(set); trucks.forEach(set); statements.forEach((s) => { s.top = absTop(s.el); s.h = s.el.offsetHeight; });
     mq.forEach((m) => { m.w = m.t.firstElementChild.offsetWidth; m.top = absTop(m.t); m.h = m.t.offsetHeight; });
     if (vw <= 900) slides.forEach((s) => { s.el.style.transform = ''; });
-    heroH = hero ? hero.offsetHeight : 600; docMax = Math.max(1, doc.scrollHeight - vh); kick();
+    heroH = hero ? hero.offsetHeight : 600; callEnd = heroCall && heroCall.offsetHeight ? absTop(heroCall) + heroCall.offsetHeight : 0; docMax = Math.max(1, doc.scrollHeight - vh); kick();
   }
 
   let running = false, lastY = scrollY, vel = 0, lastT = 0;
@@ -196,7 +198,7 @@
       header.classList.toggle('is-scrolled', y > 30);
       if (dy > 4 && y > 360) header.classList.add('is-hidden'); else if (dy < -4 || y < 120) header.classList.remove('is-hidden');
     }
-    if (bar) bar.classList.toggle('is-visible', y > heroH * 0.75 && y < docMax - 60);
+    if (bar) bar.classList.toggle('is-visible', (y > heroH * 0.75 || y + vh < callEnd) && y < docMax - 60);
     let busy = false;
     if (!reduce) {
       parallax.forEach((p) => { const top = p.top - y; if (!visible(top, p.h, 200)) return; const c = top + p.h / 2 - vh / 2; p.el.style.transform = `translate3d(0,${(c * p.speed).toFixed(1)}px,0)`; });
