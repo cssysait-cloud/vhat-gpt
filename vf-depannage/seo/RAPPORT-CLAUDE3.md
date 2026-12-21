@@ -169,6 +169,25 @@ Branche prévue : `claude3/vf-resync-prod`. Copie lecture seule des 57 URL et de
 
 Si le CDN bloque encore, **il faudra que le pilote fournisse les HTML de production.**
 
+## 5 bis (suite). Passage lent sur la production — 21/12, preuves `preuves/20261220-2342/`
+
+- **56 URL sur 57 en 200**. `/depannage-94/` a répondu 429 (limite de débit) : à relire.
+- Aucun noindex ; canonicals conformes.
+- Liens téléphone et WhatsApp : seulement `tel:+33743771999`, `tel:112` et `wa.me/33743771999`. Aucun autre numéro.
+- Aucun lien cassé, aucun lien interne redirigé. Pas de hreflang.
+- **JSON-LD de production** : `AutomotiveBusiness` avec adresse **Ablon-sur-Seine 94480**, sans horaires ni note. Cela confirme le besoin du lot VF-3.
+- **Parcours mobile de production** :
+  - Appeler et WhatsApp sont visibles sans défilement sur Android et sur bureau, pour les 6 pages ;
+  - **iPhone 13 (390×664), accueil** : Appeler à y 619–691 (coupé), WhatsApp à 701–753 (hors écran). Le correctif `592c32f` répond à ce cas ;
+  - le relevé ne tient pas compte du bandeau cookies.
+- **Erreurs console** : uniquement des ressources bloquées par le proxy de test, à savoir l'appel Google Ads `pagead2.googlesyndication.com/ccm/collect?tid=AW-18586817423&en=page_view`, plus 4 réponses 429. Aucune erreur JavaScript (`pageErr=0` partout).
+  - **Pour l'équipe Mesure** : une balise Google Ads `AW-18586817423` envoie un `page_view` à chaque page. Elle a été vue sans consentement donné, probablement en mode Consent Mode avancé (ping sans cookie). Hors de mon périmètre : je n'y ai pas touché.
+- **Écart dépôt / production, mesuré** (SHA-256 de production comparés à `livraison/` de la branche de Dot) :
+  - 53 pages identiques ;
+  - différentes : `/` (`ab4a6e30…`, celle du journal du 15/12), `/panne-voiture/` (`e1d43dac…`, idem) et `/depannage-orly/` (= version `67b2249`, PR #1 non déployée, normal) ;
+  - `/depannage-94/` non lue.
+  - **La resynchronisation porte donc sur 2 pages.**
+
 ## 5 ter. Accès Search Console via OpenSEO (signalé le 21/12 par la session VM-SEO)
 
 Selon ce message, un compte OpenSEO distinct relie la propriété `sc-domain:vfdepannage.fr` (projet « Default », réglé sur États-Unis/en). Vérifié depuis cette session : **le connecteur OpenSEO attaché ici est un autre compte**, qui ne voit que les projets « Scalys Pass » et « Volt Market ». Je ne peux donc pas lire la Search Console de VF par ce biais. Rien n'a été modifié, et le marché du projet n'a pas été changé : c'est au pilote ou au propriétaire de régler France/fr.
