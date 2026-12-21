@@ -239,6 +239,21 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
 - **FAQ autoroute :** reformulée et sourcée (commit 643eb06). Sources : DGCCRF (texte écrit le 16/01/2026), Justice.fr et service-public F11056, relevées dans les extraits du moteur de recherche. L’ouverture directe de ces sites est bloquée par le proxy de cette session : les ouvrir dans un navigateur avant d’envoyer le lot C.
 - **Lots C et D régénérés :** C passe à 56 fichiers (`/faq/` ajouté), D reste à 60.
 
+**Verdicts RV-1, vague 2 (pilote, 21/12 à 01h55), traités :**
+- **VF-2, validé avec réserves.**
+  - `__pycache__` retiré et ajouté au `.gitignore` : c347d01 (vf-2), dbea238 (vf-preuves).
+  - Note sur le cache : `site.css` est mis en cache 30 jours. Le lot A (même URL) ne touche donc pas tout de suite les visiteurs déjà venus. Le lot D, qui change l'empreinte (`?v=3a38a2b9`), est nécessaire pour eux.
+- **VF-3, refusé sur f6f8212.**
+  - Lot B reconstruit depuis 8b6cab9, rebasé sur la resync.
+  - `lot-b-vf3-nap/PREUVE.md` : sur les 59 fichiers, 0 écart de title, de H1 ou de CSS par rapport à la production. Le titre et le H1 de l'accueil sont ceux servis.
+  - `DIFF.md` : diff segment par segment. Seules les lignes NAP changent, plus le retrait de « selon disponibilité ».
+  - « selon disponibilité » est retiré de /depannage-94/, /faq/ et /remorquage/. L'accueil n'en contenait déjà plus.
+  - Lot B à soumettre de nouveau à RV-1.
+- **VF-5, validé avec réserves.** Brouillons mis à jour (3a39bd7) : 3.1 avec l'adresse d'Orly, 3.2 sans objet, phrase 3.4 marquée à confirmer. Rien n'est envoyé.
+- **FAQ autoroute.** Source principale : service-public F11056, vérifiée par le pilote (5893bae).
+- **Ouvert pour le propriétaire :** le nom (« VF Dépannage » / « VFdepannage ») et la phrase de llms.txt « Pas de garage ouvert au public ».
+- **Déploiement :** `claude3/vf-deploiement` 035f1bc.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
