@@ -13,8 +13,8 @@ Responsable de la préparation : VF-SEO (Claude3). **Rien n'a été envoyé.** L
 | **0** | PR #1 Orly (validée avec réserves par RV-1) | 1 | `claude3/vf-resync-prod` 381b3a9 | — |
 | **A** | VF-2 : bandeau cookies compact en haut sur téléphone. Seul le `site.css` de production est corrigé, à la même URL `?v=41f09e53`. | 1 | production + `outils/patch_bandeau.py` | — (indépendant) |
 | **B** | VF-3 : NAP (adresse Orly dans le pied de page et le JSON-LD, zone Paris + Île-de-France, badge du héros, llms.txt, mentions légales) | 59 | `claude3/vf-3-nap` 69598a9 | 0 |
-| **C** | Réserves RV-1 3 et 4 (« seul un dépanneur agréé », « près de l'aéroport ») | 55 | `claude3/vf-1-reserves` 107bfa7 | B |
-| **D** | VF-2 complet : héros raccourci (svh) et barre d'appel tant que le bouton du héros n'est pas visible. Nouveau `site.css` / `site.js` (`?v=3a38a2b9`), donc toutes les pages changent. | 60 | fusion de `claude3/vf-1-reserves` 107bfa7 et `claude3/vf-2-cta-mobile` a9b9ca3 | C ; remplace A |
+| **C** | Réserves RV-1 3 et 4 (« seul un dépanneur agréé » retiré, FAQ autoroute reformulée et sourcée, « près de l’aéroport ») | 55 | `claude3/vf-1-reserves` 643eb06 | B |
+| **D** | VF-2 complet : héros raccourci (svh) et barre d'appel tant que le bouton du héros n'est pas visible. Nouveau `site.css` / `site.js` (`?v=3a38a2b9`), donc toutes les pages changent. | 60 | fusion de `claude3/vf-1-reserves` 643eb06 et `claude3/vf-2-cta-mobile` a9b9ca3 | C ; remplace A |
 
 **Envoi minimal conseillé :**
 - **A tout de suite.** Le bandeau masque Appeler et WhatsApp en production. Un seul fichier, aucune page HTML touchée.
@@ -54,6 +54,7 @@ curl -s -H "$H" $U/ | grep -c '"addressLocality": "Ablon-sur-Seine"'            
 curl -s -H "$H" $U/llms.txt | grep -c 'Orly'                                                # ≥ 1
 # Lot C
 curl -s -H "$H" $U/depannage-rungis/ | grep -c 'seul un dépanneur agréé'                    # 0
+curl -s -H "$H" $U/faq/ | grep -c 'réservée aux dépanneurs agréés'                            # ≥ 1
 curl -s -H "$H" $U/depannage-orly/ | grep -c 'près de l’aéroport, hors de son enceinte'     # 1
 # Lot D
 curl -s -H "$H" $U/ | grep -c 'site.css?v=3a38a2b9'                                         # 1

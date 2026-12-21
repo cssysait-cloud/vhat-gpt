@@ -1,12 +1,12 @@
 # Lot C — Réserves RV-1 3 et 4 (après lot B)
 
-55 fichier(s). Source : `fichiers/` (même arborescence que `public_html/`).
+56 fichier(s). Source : `fichiers/` (même arborescence que `public_html/`).
 
 | # | public_html | URL | SHA-256 attendu après envoi | SHA avant ce lot | SHA production copié le 21/12 |
 |---|---|---|---|---|---|
-| 1 | `public_html/index.html` | / | `8e759f6be804786a62170bc5a934ad015c68b78dc3cdfaea710ed1407784353d` | `4f1989fbe3968d6ffc7b12b5da0c1ff8bb63dd3e8749a29d34a6670bc5c33dfd` | `ab4a6e30c7f3f3ab92634d4b0bf8b71f0b2a368bcccdcc33eb6cc0da67940937` |
+| 1 | `public_html/index.html` | / | `2761adb5dee4a4fd3709b546e28f8a389026f05c58d1ded4b004b91aa846dee8` | `4f1989fbe3968d6ffc7b12b5da0c1ff8bb63dd3e8749a29d34a6670bc5c33dfd` | `ab4a6e30c7f3f3ab92634d4b0bf8b71f0b2a368bcccdcc33eb6cc0da67940937` |
 | 2 | `public_html/contact/index.html` | /contact/ | `1e0c3f3a5ea12a1d719cd5faba184d6f31dc1223cb6a2a12e6b15298f90a0f38` | `ed750bab304209491c65658a2c096cd602ad90e40674ee7242850c02790b393f` | `af406a86de58edf16b28f2706066f42ba32eea8b226144feb9aa09b521eaabe1` |
-| 3 | `public_html/depannage-94/index.html` | /depannage-94/ | `bf573200e6251c017b8c26e1add3898a9cf307d970ba3ac4e3470453ccfb93bf` | `249e364f3cf1e4676e6062f2bc7578775ca08470122b28947554fb689c526ace` | `07b67e243a94d5f2555e2ff9c78c1f680bfc2085401293725f20c468302eb43d` |
+| 3 | `public_html/depannage-94/index.html` | /depannage-94/ | `ee7e4b15c19002480422bc7268fbf1c1d0726942708f58c4da1882371e76d0c7` | `249e364f3cf1e4676e6062f2bc7578775ca08470122b28947554fb689c526ace` | `07b67e243a94d5f2555e2ff9c78c1f680bfc2085401293725f20c468302eb43d` |
 | 4 | `public_html/depannage-ablon-sur-seine/index.html` | /depannage-ablon-sur-seine/ | `207ac12326254c68371b27a140b81990ed6384f38bd56ec97a1a4cbb341f6856` | `d1ea6b0241d8720ad7a936b6969af8f824a7d37d6b34ace5ddb3cf33720395b2` | `0ffc7e9c223f47df9c30dc0cfe6ae9933b2cc15404f3c0b7fa8d8a77178833e9` |
 | 5 | `public_html/depannage-alfortville/index.html` | /depannage-alfortville/ | `7c42e8718f5afcbb8e27258217671ddccf341cd94fe7d9686d144b885d2494fd` | `af7568c8fef62172f45685da3779a9d42ef7d52974fdffdcf9fae6391bbf915a` | `eea7f455c42fa0d8ebf718a88983df6ccd8c6796a61efc0ab1bef84709633f83` |
 | 6 | `public_html/depannage-arcueil/index.html` | /depannage-arcueil/ | `338d78535b9670e32f84e39bcf7e8b2c4341e3f5907abd91f272bd74aae19862` | `4e484789ae64c462a615cac564d95734a24be20f2590ba30509ddc3a3e555b25` | `69c4d29933809f4d743df129b287d8036fd1feea4fc2e47510ee36e45fe72711` |
@@ -55,10 +55,11 @@
 | 49 | `public_html/depannage-villiers-sur-marne/index.html` | /depannage-villiers-sur-marne/ | `c0c0a18ac2ae8f2007dfc6679aab89a601f9c6f60881167d309bdb64699e8913` | `373d189bb270cbbd5258923b5d131250ac7b06240fcb4f5edb6c872a0d0055db` | `cd24b7371233c4b27750c4d337c6736ee85f8ad640b36620fc11eb4b172b9bed` |
 | 50 | `public_html/depannage-vincennes/index.html` | /depannage-vincennes/ | `510dedc61e4351965164f5f97dca4fd83f98b2520fa9c9b0ad3e6a9833c86ef6` | `9d609cfd04596e1483bae2640a31b50cfc6d7eeba5b1353e22f4d0b6336fabbd` | `94b138dbb925dd1bde2285700f2e8662f935dcfe5035097eb23b64663f11afa1` |
 | 51 | `public_html/depannage-vitry-sur-seine/index.html` | /depannage-vitry-sur-seine/ | `c4d1d9490ba758111bbe9a8a44825c815afcd14a92447bde07e05e5f8f6f1854` | `d9fdae07f1ffbf5129307e01b4efaff4ce4b9e898c47376a3ed10e227c445770` | `8c1a245d8e7d3648f7368b2d470d2b728f962e5ef1e6202d38067fae6f12da7e` |
-| 52 | `public_html/llms.txt` | /llms.txt | `0138023cabe04bdea4ac375a8b55c73c3ece232d80998e65474df133bcddce0a` | `f2b931de632eccf88b9eff80eef5f5beb0dd4d5d81117efc8d0514cb875a2aac` | `c9c711b2e99f7ee6ced7d78bcbc846e89f1e3dca050b8d0684cc4d92312a3d3d` |
-| 53 | `public_html/panne-voiture/index.html` | /panne-voiture/ | `cc0bd785386e2eef1a29ede11d61711b3c47022c5fb9534e4a8ada7188a122a7` | `4d6485ab3261e1c8303f3b7fef6e9c577676044cff2bd735896253a4dc73f325` | `e1d43dacc37502c3bdee196a0d63005c10dbade793ee5e7b855a60bfde0e4708` |
-| 54 | `public_html/pneu-creve/index.html` | /pneu-creve/ | `f983487a4cf22b9a474976b52dc4fc7dea7b9e5f1e8d048b4157fe6280772b7c` | `95f357004dedbf111c9a8e8045977ff879ed85ed850b3f7577e3447451870d00` | `db82dd6ff5f169609f757631ea7bed9c5159758aab78f39604d66f902d0599e3` |
-| 55 | `public_html/remorquage/index.html` | /remorquage/ | `30f819265db77461531e83f1b19ca944dd338f461f9cb225e298e15e137f33ad` | `1efc128a3c3dda8c08592b81f971d7bef0045c3b0639d0332a56f754ad63b496` | `cf1fea23aaace7abe2d809a48662a6fafe4944c64ccc30758f73a5374b074d8d` |
+| 52 | `public_html/faq/index.html` | /faq/ | `fb1d93ed872875ee5016ad68b68102db59621815d7797a33a47759482ff629ba` | `b343ef79f593eec4282d790b7083f8a31edbc650db135aa1576200e46f0f9c02` | `129ef09331fe39adf76d0ccd8f89411b96209694b552d99551a47ff940824628` |
+| 53 | `public_html/llms.txt` | /llms.txt | `0138023cabe04bdea4ac375a8b55c73c3ece232d80998e65474df133bcddce0a` | `f2b931de632eccf88b9eff80eef5f5beb0dd4d5d81117efc8d0514cb875a2aac` | `c9c711b2e99f7ee6ced7d78bcbc846e89f1e3dca050b8d0684cc4d92312a3d3d` |
+| 54 | `public_html/panne-voiture/index.html` | /panne-voiture/ | `cc0bd785386e2eef1a29ede11d61711b3c47022c5fb9534e4a8ada7188a122a7` | `4d6485ab3261e1c8303f3b7fef6e9c577676044cff2bd735896253a4dc73f325` | `e1d43dacc37502c3bdee196a0d63005c10dbade793ee5e7b855a60bfde0e4708` |
+| 55 | `public_html/pneu-creve/index.html` | /pneu-creve/ | `f983487a4cf22b9a474976b52dc4fc7dea7b9e5f1e8d048b4157fe6280772b7c` | `95f357004dedbf111c9a8e8045977ff879ed85ed850b3f7577e3447451870d00` | `db82dd6ff5f169609f757631ea7bed9c5159758aab78f39604d66f902d0599e3` |
+| 56 | `public_html/remorquage/index.html` | /remorquage/ | `30f819265db77461531e83f1b19ca944dd338f461f9cb225e298e15e137f33ad` | `1efc128a3c3dda8c08592b81f971d7bef0045c3b0639d0332a56f754ad63b496` | `cf1fea23aaace7abe2d809a48662a6fafe4944c64ccc30758f73a5374b074d8d` |
 
 ## Contrôle après envoi (SHA servi = SHA attendu)
 
@@ -69,9 +70,9 @@ while read -r url attendu; do
   if [ "$servi" = "$attendu" ]; then ok=$((ok+1)); else ko=$((ko+1)); echo "ÉCART $url servi=$servi"; fi
   sleep 3   # la production renvoie 429 si on va trop vite
 done <<'LISTE'
-/ 8e759f6be804786a62170bc5a934ad015c68b78dc3cdfaea710ed1407784353d
+/ 2761adb5dee4a4fd3709b546e28f8a389026f05c58d1ded4b004b91aa846dee8
 /contact/ 1e0c3f3a5ea12a1d719cd5faba184d6f31dc1223cb6a2a12e6b15298f90a0f38
-/depannage-94/ bf573200e6251c017b8c26e1add3898a9cf307d970ba3ac4e3470453ccfb93bf
+/depannage-94/ ee7e4b15c19002480422bc7268fbf1c1d0726942708f58c4da1882371e76d0c7
 /depannage-ablon-sur-seine/ 207ac12326254c68371b27a140b81990ed6384f38bd56ec97a1a4cbb341f6856
 /depannage-alfortville/ 7c42e8718f5afcbb8e27258217671ddccf341cd94fe7d9686d144b885d2494fd
 /depannage-arcueil/ 338d78535b9670e32f84e39bcf7e8b2c4341e3f5907abd91f272bd74aae19862
@@ -120,6 +121,7 @@ done <<'LISTE'
 /depannage-villiers-sur-marne/ c0c0a18ac2ae8f2007dfc6679aab89a601f9c6f60881167d309bdb64699e8913
 /depannage-vincennes/ 510dedc61e4351965164f5f97dca4fd83f98b2520fa9c9b0ad3e6a9833c86ef6
 /depannage-vitry-sur-seine/ c4d1d9490ba758111bbe9a8a44825c815afcd14a92447bde07e05e5f8f6f1854
+/faq/ fb1d93ed872875ee5016ad68b68102db59621815d7797a33a47759482ff629ba
 /llms.txt 0138023cabe04bdea4ac375a8b55c73c3ece232d80998e65474df133bcddce0a
 /panne-voiture/ cc0bd785386e2eef1a29ede11d61711b3c47022c5fb9534e4a8ada7188a122a7
 /pneu-creve/ f983487a4cf22b9a474976b52dc4fc7dea7b9e5f1e8d048b4157fe6280772b7c
