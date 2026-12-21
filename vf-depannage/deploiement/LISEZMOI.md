@@ -35,7 +35,7 @@ Chaque dossier `lot-*/` contient :
 
 | Lot | Verdict | Suite donnée |
 |---|---|---|
-| 0 | Validé | — |
+| 0 | **Validé avec réserves** | — |
 | A | **Validé avec réserves**. Peut partir seul (`site.css` bb3284c1 → 6ab49996). | `__pycache__` retiré et ignoré (c347d01). Cache : voir ci-dessous. |
 | B | **Refusé** sur f6f8212 (ancienne base). | Reconstruit depuis 8b6cab9, rebasé sur la resync. Titres et H1 inchangés, prouvé dans `PREUVE.md` et `DIFF.md`. « selon disponibilité » retiré. **À soumettre de nouveau à RV-1.** |
 | A, B, C, D | **Validés avec réserves** (vague 3, tête b59fc33). B, C et D à revérifier sur la tête actuelle. | Réserves de documentation corrigées : retour arrière par lot (`retour/`), note sur le SHA de `site.css` dans le manifeste D, 58 fichiers HTML. Lot D : Refuser et Accepter au même style, captures dans `seo/claude3/captures/vf-2-boutons/` (branche vf-2). |
