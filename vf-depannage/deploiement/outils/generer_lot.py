@@ -9,7 +9,7 @@ Usage : generer_lot.py AVANT APRES PROD SORTIE [--titre "..."]
 
 Seuls les fichiers qui diffèrent entre AVANT et APRES sont retenus. Aucun envoi n'est fait.
 """
-import hashlib, os, shutil, sys
+import hashlib, html, os, re, shutil, sys
 
 avant, apres, prod, sortie = sys.argv[1:5]
 titre = sys.argv[sys.argv.index('--titre') + 1] if '--titre' in sys.argv else os.path.basename(sortie)
@@ -63,4 +63,32 @@ with open(os.path.join(sortie, 'MANIFEST.md'), 'w', encoding='utf-8') as o:
     for rel, b, a, pr in lignes:
         o.write(f'{url_of(rel)} {b}\n')
     o.write('LISTE\necho "conformes : $ok, écarts : $ko"\n```\n')
+# Diff texte, fichier par fichier : segments de texte et attributs title/description/JSON-LD
+def segments(p):
+    if not os.path.isfile(p):
+        return []
+    t = open(p, encoding='utf-8', errors='replace').read()
+    meta = re.findall(r'<(?:title)>.*?</title>|<meta [^>]*(?:name="description"|property="og:[a-z]+")[^>]*>|<link rel="(?:stylesheet|preload)"[^>]*>|<script[^>]*>[^<]*</script>', t, re.S)
+    t2 = re.sub(r'<script[^>]*>.*?</script>|<style[^>]*>.*?</style>', ' ', t, flags=re.S)
+    txt = [html.unescape(x).strip() for x in re.split(r'<[^>]+>', t2)]
+    out = []
+    for x in meta + [y for y in txt if y]:
+        if x not in out:
+            out.append(x)
+    return out
+
+with open(os.path.join(sortie, 'DIFF.md'), 'w', encoding='utf-8') as o:
+    o.write(f'# {titre} : diff fichier par fichier\n\nPour chaque fichier : segments présents avant le lot et absents après (−), segments ajoutés (+). Texte visible, balises title/description/og, liens CSS et scripts (JSON-LD compris). Avant = état servi avant ce lot.\n')
+    for rel, b, a, pr in lignes:
+        av, ap = segments(os.path.join(avant, rel)), segments(os.path.join(apres, rel))
+        sa, sb = set(av), set(ap)
+        moins = [x for x in av if x not in sb]
+        plus = [x for x in ap if x not in sa]
+        o.write(f'\n## {url_of(rel)}\n\n')
+        if not moins and not plus:
+            o.write('(aucun segment textuel modifié : différence de balisage uniquement)\n')
+        for x in moins:
+            o.write('- − ' + x.replace('\n', ' ')[:600] + '\n')
+        for x in plus:
+            o.write('- \\+ ' + x.replace('\n', ' ')[:600] + '\n')
 print(f'{sortie} : {len(lignes)} fichier(s)')
