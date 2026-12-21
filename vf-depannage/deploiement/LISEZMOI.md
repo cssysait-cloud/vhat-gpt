@@ -1,4 +1,4 @@
-# Déploiement fichier par fichier : VF Dépannage (préparé le 21/12, **non exécuté**)
+# Déploiement fichier par fichier : VF Dépannage (préparé le 21/12, **exécuté le 21/12** vers 12 h 20 UTC par le pilote)
 
 Responsable de la préparation : VF-SEO (Claude3). **Rien n'a été envoyé.** L'envoi attend l'accès Hostinger et le feu vert du pilote ou du propriétaire.
 
