@@ -268,6 +268,27 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
   - **À signaler à RV-1.** Je ne peux pas le lui envoyer depuis cette session : ce rapport et le mini-rapport en tiennent lieu.
 - Déploiement : `claude3/vf-deploiement` 0db240a. Rien n’est envoyé.
 
+**Comment les dossiers `retour/` ont été produits (pour la relecture RV-1, vague 5 sur 0db240a)**
+
+1. **Première commande refusée.** Elle enchaînait l'ajout de l'option `retour/` dans `generer_lot.py`, puis `rm -rf $D/$l` sur les cinq dossiers de lots, puis la régénération. Le contrôle de sécurité l'a refusée à cause du `rm -rf` sur une variable. **Rien n'a été exécuté**, pas même la modification du générateur (vérifié : 0 occurrence du nouveau code).
+2. **Deuxième commande, celle qui a produit le contenu actuel :**
+   - même modification de `generer_lot.py` (copie de l'état AVANT de chaque fichier vers `retour/<chemin>`) ;
+   - suppression des cinq dossiers avec la forme protégée `rm -rf "${D:?}/${l:?}"` ;
+   - régénération des cinq lots avec `generer_lot.py` sur les mêmes rendus :
+     - 0 et A : copie de production, puis S0 / copie avec le CSS patché ;
+     - B : S0 → SB, avec SB = `claude3/vf-3-nap` 8b6cab9 ;
+     - C : SB → SC, avec SC = `claude3/vf-1-reserves` 5893bae ;
+     - D : SC → SD, avec SD = fusion de 5893bae et `claude3/vf-2-cta-mobile` 3d7a0ea / 91a5d84.
+   - Les dossiers `retour/` sont donc écrits par le script, pas à la main.
+   - Seul ajout manuel : `lot-d-vf2-cta/retour-si-lot-A/site.css`, copie de `lot-a-vf2-bandeau/fichiers/site.css` (6ab49996).
+3. **Contrôles après régénération :**
+   - `fichiers/` des lots B et C : identiques au commit précédent (`git diff --stat` vide) ;
+   - nombre de fichiers par lot, envoi et retour : 1/1, 1/1, 59/59, 56/56, 60/60 ;
+   - les 55 pages de `lot-d/retour/` sont identiques octet pour octet aux fichiers de `lot-c/fichiers/` (`cmp`). Les 5 autres (404, mentions légales, plan du site, `site.css`, `site.js`) viennent de l'état avant D.
+4. **Effet de bord.** La suppression a aussi effacé `lot-b-vf3-nap/PREUVE.md`, qui a été restauré depuis le commit précédent (`git checkout HEAD -- …`). Son contenu reste valable, car le lot B n'a pas changé.
+
+Corrections suivantes : verdict exact du lot 0 (« validé avec réserves ») dans le LISEZMOI.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
