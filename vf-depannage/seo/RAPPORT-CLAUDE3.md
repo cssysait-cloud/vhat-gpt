@@ -332,3 +332,20 @@ curl -s https://vfdepannage.fr/depannage-orly/ | grep -o 'tel:+33743771999' | wc
 curl -s https://vfdepannage.fr/ | sha256sum            # inchangé (accueil non touché)
 ```
 Pas de nouvelle soumission Google ni IndexNow en masse. Au plus `python3 vf-depannage/seo/indexnow.py /depannage-orly/` pour cette seule URL.
+
+## 6. Lot on-page et SEO local (21/12, après demande du propriétaire relayée par la supervision)
+
+**On-page — branche `claude3/vf-on-page` (7a3275e), non mise en ligne**
+- Base : lots A à D (merge 73216f4).
+- 9 pages communes ont reçu des repères sourcés (Wikipédia FR, lu le 21/12) : Bry, Villiers, Chennevières, Joinville, Le Perreux, Marolles, Mandres, Périgny, Santeny.
+- Le texte propre de ces 9 pages passe de 22–24 % à 30–36 %.
+- Leur similarité maximale passe de 45–60 % à 39–49 %.
+- Sur le site, la médiane du texte propre passe de 27 à 30 %. L'audit « contenu faible » passe de 35 à 26 avertissements.
+- Titres Chennevières et Saint-Maur ramenés à 57 et 56 caractères. Plus aucun titre ne dépasse 60 caractères.
+- Détails, sources et réserves (numéros de bus à revérifier sur IDFM) : `seo/claude3/SOURCES-COMMUNES.md`. Captures : `seo/claude3/captures/on-page/`.
+- En attente : la relecture RV-1 du pilote.
+
+**SEO local — branche `claude3/vf-local` (5b40525)**
+- PagesJaunes : le lien vers le site est déjà correct. La fiche n'est pas revendiquée.
+- Backlinks du .com : 7 liens générés automatiquement, rien à récupérer.
+- Apple Business Connect : dossier rédigé en brouillon. Le brief ne nomme aucun problème précis derrière la consigne « ne rouvre pas la récupération Apple ».
