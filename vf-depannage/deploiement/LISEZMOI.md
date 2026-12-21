@@ -2,7 +2,7 @@
 
 Responsable de la préparation : VF-SEO (Claude3). **Rien n'a été envoyé.** L'envoi attend l'accès Hostinger et le feu vert du pilote ou du propriétaire.
 
-**Point de départ : la production, pas `livraison/`.** Une copie en lecture seule a été faite le 21/12 : `seo/claude3/prod-20261221/` sur `claude3/vf-preuves`, commit 94ca123, avec un SHA-256 par fichier. Elle est sauvegardée par le tag `sauvegarde/vf-deploiement-20261221`.
+**Point de départ : la production, pas `livraison/`.** Une copie en lecture seule a été faite le 21/12 : `seo/claude3/prod-20261221/` sur `claude3/vf-preuves`, commit 94ca123, avec un SHA-256 par fichier. Elle est sauvegardée par la branche `sauvegarde/vf-deploiement-20261221` (commit 94ca123 ; le push de tag est refusé depuis cette session).
 
 `python3 gen.py`, sur `claude3/vf-resync-prod`, reproduit **63 des 64** fichiers servis à l'octet près. Le seul écart est `/depannage-orly/` : la PR #1 n'est pas encore en ligne. Détail dans `seo/claude3/RESYNC-PROD.md`.
 
@@ -69,11 +69,11 @@ curl -s -H "$H" $U/ | grep -c 'GTM-NQZMTQM5'                                    
 
 ## Retour arrière
 
-Renvoyer, pour chaque fichier du lot, la version de la copie du 21/12. Elle est dans le tag `sauvegarde/vf-deploiement-20261221`, dossier `vf-depannage/seo/claude3/prod-20261221/`, au même chemin relatif. Pour le lot A : `site.css`. Pour B, C et D : les `index.html` listés, `llms.txt` et `404.html`. Pour D, aussi `site.css` et `site.js`.
+Renvoyer, pour chaque fichier du lot, la version de la copie du 21/12. Elle est dans la branche `sauvegarde/vf-deploiement-20261221` (commit 94ca123 ; le push de tag est refusé depuis cette session), dossier `vf-depannage/seo/claude3/prod-20261221/`, au même chemin relatif. Pour le lot A : `site.css`. Pour B, C et D : les `index.html` listés, `llms.txt` et `404.html`. Pour D, aussi `site.css` et `site.js`.
 
 ```bash
-git fetch origin tag sauvegarde/vf-deploiement-20261221
-git archive sauvegarde/vf-deploiement-20261221 vf-depannage/seo/claude3/prod-20261221 | tar -x -C /tmp/retour
+git fetch origin sauvegarde/vf-deploiement-20261221
+mkdir -p /tmp/retour && git archive FETCH_HEAD vf-depannage/seo/claude3/prod-20261221 | tar -x -C /tmp/retour
 # puis envoyer /tmp/retour/vf-depannage/seo/claude3/prod-20261221/<chemin> vers public_html/<chemin>, purger le CDN
 ```
 
