@@ -206,6 +206,33 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
   - « seul un dépanneur agréé » ne reste que dans la FAQ « concédées ».
 - **Fichiers rendus modifiés :** 55. Déploiement prévu seulement après rebase sur `claude3/vf-resync-prod`, groupé avec vf-3 dans `deploiement/`.
 
+## 5 quinquies. Resync terminée et dossier `deploiement/` (21/12)
+
+**Resync (`claude3/vf-resync-prod`, 381b3a9).**
+- `gen.py` reprend l’accueil Paris/IDF et le bloc « Avant d’appeler » de `/panne-voiture/`.
+- Comparaison à la copie de production (94ca123, 64 fichiers en 200) : **63 sur 64 identiques à l’octet près**.
+- Seul écart : `/depannage-orly/`, c’est-à-dire la PR #1, non déployée. `gen.py` à 67b2249 redonne exactement le SHA servi b6935ff0.
+- Détail : `seo/claude3/RESYNC-PROD.md`.
+
+**Branches rebasées sur la resync** (mes branches, sans PR, poussées en force-with-lease) :
+- vf-3 → 69598a9. Conflit sur l’accueil : on garde le texte de production et le badge Orly.
+- réserves → 107bfa7, empilée sur vf-3.
+- vf-2 → a9b9ca3.
+
+**`deploiement/` (`claude3/vf-deploiement`, f045a9d)** : lots fichier par fichier, construits depuis la production.
+
+| Lot | Contenu | Fichiers |
+|---|---|---|
+| 0 | Orly PR #1 | 1 |
+| A | Bandeau seul, `site.css` de production patché, sha 6ab49996… | 1 |
+| B | NAP | 59 |
+| C | Réserves | 55 |
+| D | CTA complet, nouveau `?v=3a38a2b9` | 60 |
+
+- Chaque fichier a son chemin public_html, le SHA attendu, le SHA avant le lot, le SHA de production et un script curl.
+- Sauvegarde : branche `sauvegarde/vf-deploiement-20261221` (le push de tag est refusé par le proxy).
+- Rien n’est envoyé.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
