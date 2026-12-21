@@ -23,12 +23,13 @@ Affirmation absolue, non vérifiée pour les axes non concédés du 94 (A86, A4,
 - Après : « Non. Sur les autoroutes concédées, l’intervention est réservée aux dépanneurs agréés : utilisez une borne d’appel d’urgence, ou le 112 en cas de danger. Une fois sorti et en sécurité, appelez-nous. »
 - VF ne revendique aucun agrément : la phrase décrit une règle, pas une qualité de l’entreprise.
 
-**Sources** (consultées le 21/12/2026) :
-- **DGCCRF**, ministère de l’Économie, fiche « Véhicules : que faire en cas de panne sur autoroute ? », écrite le 16/01/2026 : « Seules sont habilitées à intervenir, sur les autoroutes ou routes express, les entreprises agréées. » — https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vehicules-que-faire-en-cas-de-panne-sur-autoroute
-- **Justice.fr**, ministère de la Justice, fiche « Dépannage sur autoroute : règles et tarifs » : « Sur une autoroute concédée, seule une entreprise de dépannage agréée est autorisée à intervenir. Vous devez prévenir l’exploitant de l’autoroute qui contactera le dépanneur agréé. » — https://www.justice.fr/fiche/depannage-autoroute-regles-tarifs
-- **Service-public.gouv.fr**, fiche F11056 « Dépannage sur autoroute : quelles sont les règles et les tarifs ? » — https://www.service-public.gouv.fr/particuliers/vosdroits/F11056
+**Source principale** : **Service-public.gouv.fr**, fiche F11056 « Dépannage sur autoroute : quelles sont les règles et les tarifs ? ». Elle dit : « Sur une autoroute concédée, […] seule une entreprise de dépannage agréée est autorisée à intervenir. »
+- https://www.service-public.gouv.fr/particuliers/vosdroits/F11056
+- Vérifiée par le pilote depuis le Mac le 21/12/2026 (HTTP 200, texte confirmé mot pour mot).
 
-**Limite de la vérification.** Ces citations ont été relevées dans les extraits du moteur de recherche, pages et dates comprises. Le proxy de cette session bloque l’ouverture directe de ces sites (ENOTFOUND). Il faut les ouvrir dans un navigateur avant l’envoi du lot C.
+**Sources complémentaires** (consultées le 21/12/2026) :
+- **Justice.fr**, fiche « Dépannage sur autoroute : règles et tarifs » : HTTP 200, mais le texte est rendu en JavaScript et n’a pas pu être extrait. La citation vient de l’extrait du moteur de recherche. https://www.justice.fr/fiche/depannage-autoroute-regles-tarifs
+- **DGCCRF**, fiche « Véhicules : que faire en cas de panne sur autoroute ? », écrite le 16/01/2026 : « Seules sont habilitées à intervenir, sur les autoroutes ou routes express, les entreprises agréées. » Le site renvoie 403 aux robots ; la citation vient de l’extrait du moteur de recherche. https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/vehicules-que-faire-en-cas-de-panne-sur-autoroute
 
 La fiche DGCCRF parle aussi des « routes express ». La FAQ s’en tient volontairement aux « autoroutes concédées », comme la fiche Justice.fr.
 
