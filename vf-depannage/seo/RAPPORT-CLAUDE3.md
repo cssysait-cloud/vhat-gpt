@@ -192,6 +192,20 @@ Si le CDN bloque encore, **il faudra que le pilote fournisse les HTML de product
 
 Selon ce message, un compte OpenSEO distinct relie la propriété `sc-domain:vfdepannage.fr` (projet « Default », réglé sur États-Unis/en). Vérifié depuis cette session : **le connecteur OpenSEO attaché ici est un autre compte**, qui ne voit que les projets « Scalys Pass » et « Volt Market ». Je ne peux donc pas lire la Search Console de VF par ce biais. Rien n'a été modifié, et le marché du projet n'a pas été changé : c'est au pilote ou au propriétaire de régler France/fr.
 
+## 5 quater. Lot réserves RV-1 (3 et 4) — branche `claude3/vf-1-reserves`, commit a971321
+
+Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot traite les réserves 3 et 4. Détail phrase par phrase : `seo/claude3/RESERVES-RV1.md` sur la branche.
+
+- **Réserve 3.** « seul un dépanneur agréé peut intervenir » est remplacé par la formulation prudente d’Orly : suivre la signalisation, borne d’urgence si elle est accessible sans risque, appeler une fois arrêté en sécurité. Fichiers touchés : bloc sécurité commun, carte « axes » et FAQ des communes, llms.txt, 4 communes dans local.py.
+  - **Conservé :** la FAQ générale « voies concédées » (`/`, `/faq/`, `/depannage-94/`). À confirmer.
+- **Réserve 4.** « vers la proximité de l’aéroport » devient « près de l’aéroport, hors de son enceinte ». Même défaut corrigé sur Rungis : « près du MIN de Rungis ».
+- **Contrôles (rendu local) :**
+  - gen.py OK, 57 URL ;
+  - audit.py : 35 avertissements, tous déjà présents avant le lot ;
+  - check.js : 57 liens, 0 manquant ;
+  - « seul un dépanneur agréé » ne reste que dans la FAQ « concédées ».
+- **Fichiers rendus modifiés :** 55. Déploiement prévu seulement après rebase sur `claude3/vf-resync-prod`, groupé avec vf-3 dans `deploiement/`.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
