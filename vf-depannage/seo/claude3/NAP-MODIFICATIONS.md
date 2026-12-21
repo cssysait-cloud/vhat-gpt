@@ -33,7 +33,7 @@ Décision du propriétaire, transmise par le pilote le 21/12 : la fiche Google e
 | 21 | `content.py` | Ablon-sur-Seine, c’est notre base. Batterie, pneu crevé, panne ou remorquage : on fait le point avec vous, et la solution, le délai et le tarif sont annoncés avant toute intervention. | (supprimé, texte standard des communes) |
 | 22 | `content.py` | Ici, on est chez nous. Ablon-sur-Seine est notre base : c’est d’ici que partent nos interventions dans tout le Val-de-Marne. | (supprimé, texte standard des communes) |
 | 23 | `home.py` | font-weight: 600">Ablon-sur-SeineBASE · 94 | font-weight: 600">OrlyADRESSE · 94 |
-| 24 | `gen.py` | 'Dépannage et remorquage auto, utilitaire et moto dans les 47 communes du Val-de-Marne, depuis Ablon-sur-Seine. Délai et tarif annoncés avant d’intervenir.' | 'Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7. Délai et tarif annoncés avant d’intervenir.' |
+| 24 | `gen.py` | *(sans objet après rebase)* | Ligne remplacée par la resync (`claude3/vf-resync-prod`) : l’accueil garde le titre et la description en ligne depuis le 15/12 (« Dépannage et remorquage 24 h/24, 7 j/7 à Paris et dans toute l’Île-de-France… »). Le badge du héros « ORLY (94) · ÎLE-DE-FRANCE » reste appliqué. |
 
 ## Données structurées (AutomotiveBusiness, toutes les pages qui l'incluent)
 
@@ -48,3 +48,6 @@ Décision du propriétaire, transmise par le pilote le 21/12 : la fiche Google e
 2. **Accueil du public** : llms.txt garde « Pas de garage ouvert au public : l'intervention se fait là où se trouve le véhicule ». Si l'adresse d'Orly reçoit des clients, cette phrase est à revoir. Aucun horaire d'accueil n'est publié.
 3. **Ablon-sur-Seine** : la page `/depannage-ablon-sur-seine/` reste en ligne avec le texte standard des communes. Les phrases « notre base », « le camion part d'Ablon » et « chez nous » sont retirées, car plus rien ne les confirme.
 4. La couverture « 47 communes du Val-de-Marne » reste mentionnée là où elle décrit les pages communes, et « selon disponibilité » est retiré des passages modifiés. Restent encore à aligner, hors de ce lot : la FAQ « zone » et deux phrases sur le remorquage dans `content.py`, ainsi que le compteur de l'accueil « 8 départements, selon disponibilité ».
+
+
+**Rebasé le 21/12 sur `claude3/vf-resync-prod`.** Conflit sur l’accueil, résolu ainsi : le H1, le texte d’accroche, le titre et la description restent ceux de la production. Ce lot n’apporte à l’accueil que le badge, l’adresse et la zone servie dans le JSON-LD. « selon disponibilité » a disparu du compteur de l’accueil, car la production l’avait déjà retiré.
