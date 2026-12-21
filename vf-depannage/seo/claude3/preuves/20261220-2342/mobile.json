@@ -1,0 +1,2872 @@
+[
+ {
+  "profile": "iphone",
+  "path": "/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 619,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 701,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5530,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6576,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6637,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6932,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6932,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [
+   {
+    "action": "/depannage-94/",
+    "fields": [
+     "q"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=562237397.1797810143&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~120385423~121049589~125040403~125040411&tft=1797810143498&tfd=1541&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=562237397.1797810143&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~120385423~121049589~125040403~125040411&tft=1797810143498&tfd=1541&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "iphone",
+  "path": "/depannage-orly/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 458,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 540,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5148,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6078,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6139,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6434,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6434,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=9&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=414681146.1797810150&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938469~120385423~121049589~124411062~125040403~125040411&tft=1797810150245&tfd=855&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=9&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=414681146.1797810150&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938469~120385423~121049589~124411062~125040403~125040411&tft=1797810150245&tfd=855&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "iphone",
+  "path": "/remorquage/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 421,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 503,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5811,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6761,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6822,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7117,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7117,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=1100310840.1797810157&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938468~120385423~121049589~124896446~125040403~125040411&tft=1797810157213&tfd=960&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=6&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=1100310840.1797810157&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938468~120385423~121049589~124896446~125040403~125040411&tft=1797810157213&tfd=960&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "iphone",
+  "path": "/panne-voiture/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 446,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 528,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5989,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7643,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7704,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7999,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7999,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=31954651.1797810164&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938469~119860442~120385423~121049589~125040403~125040411&tft=1797810163889&tfd=783&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=10&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=31954651.1797810164&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938469~119860442~120385423~121049589~125040403~125040411&tft=1797810163889&tfd=783&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "iphone",
+  "path": "/depannage-batterie/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 446,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 528,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6025,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7006,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7067,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7362,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7362,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=861193112.1797810171&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~120385422~121049589~125040403~125040411&tft=1797810170653&tfd=870&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=861193112.1797810171&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~120385422~121049589~125040403~125040411&tft=1797810170653&tfd=870&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "iphone",
+  "path": "/contact/",
+  "status": 200,
+  "viewportH": 664,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 612,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 704,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 421,
+    "h": 72,
+    "w": 350
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 503,
+    "h": 52,
+    "w": 350
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 1006,
+    "h": 45,
+    "w": 222
+   },
+   {
+    "href": "https://wa.me/33743771999?text=Bonjour%20VF%20D%C3%A9pannage%2C%0AJ%E2%80%99ai%20besoin%20d%E2%80%99aide%20%3A%20Batterie%20%C3%A0%20plat%2C%20la%20voiture%20ne%20d%C3%A9marre%20plus.%0AO%C3%B9%20%3A%20%E2%80%A6.%0AV%C3%A9hicule%20%3A%20Voiture.",
+    "text": "Ouvrir dans WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 2243,
+    "h": 58,
+    "w": 302
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3073,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3399,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3461,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3755,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3755,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 696,
+    "h": 52,
+    "w": 173
+   }
+  ],
+  "forms": [
+   {
+    "action": null,
+    "fields": [
+     "nom",
+     "besoin",
+     "lieu",
+     "vehicule",
+     "details"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=1506632411.1797810178&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~119860442~120385423~121049589~121284208~125040403~125040411&tft=1797810177658&tfd=1114&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=13&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=1506632411.1797810178&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~119860442~120385423~121049589~121284208~125040403~125040411&tft=1797810177658&tfd=1114&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 619,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 701,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5486,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6532,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6593,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6861,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6861,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [
+   {
+    "action": "/depannage-94/",
+    "fields": [
+     "q"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=1905236544.1797810184&navt=n&npa=1&_tu=CA&gtm=45He6cg1h1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385422~121049589~125040403~125040411&tft=1797810183577&tfd=915&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=1905236544.1797810184&navt=n&npa=1&_tu=CA&gtm=45He6cg1h1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385422~121049589~125040403~125040411&tft=1797810183577&tfd=915&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/depannage-orly/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 432,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 514,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5008,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5937,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5998,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6266,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6266,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=18&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=755675976.1797810190&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~119404696~120385423~121049589~125040403~125040411&tft=1797810189990&tfd=781&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=18&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=755675976.1797810190&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~119404696~120385423~121049589~125040403~125040411&tft=1797810189990&tfd=781&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/remorquage/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 421,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 503,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5690,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6640,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6701,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6969,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6969,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=0&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=1498316292.1797810197&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~119404696~120385422~121049589~124896444~125040403~125040411&tft=1797810196863&tfd=855&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=0&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=1498316292.1797810197&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~119404696~120385422~121049589~124896444~125040403~125040411&tft=1797810196863&tfd=855&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/panne-voiture/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 446,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 528,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5884,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7489,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7551,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7818,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7818,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=692856302.1797810204&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385422~121049589~125040403~125040411&tft=1797810203566&tfd=801&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=3&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=692856302.1797810204&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938465~115938469~120385422~121049589~125040403~125040411&tft=1797810203566&tfd=801&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/depannage-batterie/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 446,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 528,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5927,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6908,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6970,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7237,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 7237,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "Failed to load resource: the server responded with a status of 429 (Too Many Requests)",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=2001703506.1797810381&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~121284210~125040403~125040411&tft=1797810380648&tfd=1427&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&tid=AW-18586817423&en=source_update&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=2001703506.1797810381&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~121284210~125040403~125040411&tft=1797810380653&tfd=1432&gap.sumav=4&gap.promptav=4&gap.embav=0&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=2001703506.1797810381&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~121284210~125040403~125040411&tft=1797810380648&tfd=1427&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=15&frm=0&apvc=1&tid=AW-18586817423&en=source_update&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=2001703506.1797810381&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~121284210~125040403~125040411&tft=1797810380653&tfd=1432&gap.sumav=4&gap.promptav=4&gap.embav=0&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "android",
+  "path": "/contact/",
+  "status": 200,
+  "viewportH": 839,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 667,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 759,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant\n07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 421,
+    "h": 72,
+    "w": 372
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 503,
+    "h": 52,
+    "w": 372
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 1022,
+    "h": 45,
+    "w": 222
+   },
+   {
+    "href": "https://wa.me/33743771999?text=Bonjour%20VF%20D%C3%A9pannage%2C%0AJ%E2%80%99ai%20besoin%20d%E2%80%99aide%20%3A%20Batterie%20%C3%A0%20plat%2C%20la%20voiture%20ne%20d%C3%A9marre%20plus.%0AO%C3%B9%20%3A%20%E2%80%A6.%0AV%C3%A9hicule%20%3A%20Voiture.",
+    "text": "Ouvrir dans WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 2260,
+    "h": 58,
+    "w": 324
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3044,
+    "h": 129,
+    "w": 186
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3370,
+    "h": 43,
+    "w": 289
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3431,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3699,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3699,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 871,
+    "h": 52,
+    "w": 184
+   }
+  ],
+  "forms": [
+   {
+    "action": null,
+    "fields": [
+     "nom",
+     "besoin",
+     "lieu",
+     "vehicule",
+     "details"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=1837818180.1797810387&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~124896446~125040403~125040411&tft=1797810387063&tfd=769&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=1837818180.1797810387&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938468~120385423~121049589~124896446~125040403~125040411&tft=1797810387063&tfd=769&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 587,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 587,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5368,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6561,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6676,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6977,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6977,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [
+   {
+    "action": "/depannage-94/",
+    "fields": [
+     "q"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=0&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=2077373515.1797810394&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~119404696~120385423~121049589~124411062~125040403~125040411&tft=1797810393969&tfd=872&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=0&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr&scrsrc=www.googletagmanager.com&rnd=2077373515.1797810394&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115938466~115938469~119404696~120385423~121049589~124411062~125040403~125040411&tft=1797810393969&tfd=872&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/depannage-orly/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 501,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 501,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3426,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4539,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4653,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4955,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4955,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=18&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=1223957165.1797810401&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938468~120385423~121049589~124411063~125040403~125040411&tft=1797810401133&tfd=1016&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=18&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-orly&scrsrc=www.googletagmanager.com&rnd=1223957165.1797810401&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938468~120385423~121049589~124411063~125040403~125040411&tft=1797810401133&tfd=1016&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/remorquage/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4243,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5356,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5471,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5772,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5772,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=659109993.1797810408&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938468~120385423~121049589~124896445~125040403~125040411&tft=1797810408058&tfd=996&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=11&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fremorquage&scrsrc=www.googletagmanager.com&rnd=659109993.1797810408&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938468~120385423~121049589~124896445~125040403~125040411&tft=1797810408058&tfd=996&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/panne-voiture/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4294,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5916,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6031,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6332,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 6332,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=1171333989.1797810415&navt=n&npa=1&_tu=CA&gtm=45He6ch0h2v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938468~120385423~121049589~125040403~125040411&tft=1797810415047&tfd=1097&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=12&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fpanne-voiture&scrsrc=www.googletagmanager.com&rnd=1171333989.1797810415&navt=n&npa=1&_tu=CA&gtm=45He6ch0h2v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616986~115938466~115938468~120385423~121049589~125040403~125040411&tft=1797810415047&tfd=1097&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/depannage-batterie/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 538,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 4295,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5408,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5523,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5824,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 5824,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=353371716.1797810422&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938468~120385423~121049589~124411062~125040403~125040411&tft=1797810422037&tfd=1100&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=7&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fdepannage-batterie&scrsrc=www.googletagmanager.com&rnd=353371716.1797810422&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938466~115938468~120385423~121049589~124411062~125040403~125040411&tft=1797810422037&tfd=1100&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ },
+ {
+  "profile": "desktop1280",
+  "path": "/contact/",
+  "status": 200,
+  "viewportH": 800,
+  "links": [
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 102
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": true,
+    "aboveFold": true,
+    "top": 16,
+    "h": 44,
+    "w": 111
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 754,
+    "h": 72,
+    "w": 1200
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "",
+    "visible": false,
+    "aboveFold": false,
+    "top": 846,
+    "h": 52,
+    "w": 1200
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler le 07 43 77 19 99",
+    "visible": true,
+    "aboveFold": true,
+    "top": 511,
+    "h": 58,
+    "w": 268
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Écrire sur WhatsApp",
+    "visible": true,
+    "aboveFold": true,
+    "top": 511,
+    "h": 58,
+    "w": 234
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler maintenant07 43 77 19 99",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Décrire la panne sur WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 799,
+    "h": 74,
+    "w": 363
+   },
+   {
+    "href": "https://wa.me/33743771999?text=Bonjour%20VF%20D%C3%A9pannage%2C%0AJ%E2%80%99ai%20besoin%20d%E2%80%99aide%20%3A%20Batterie%20%C3%A0%20plat%2C%20la%20voiture%20ne%20d%C3%A9marre%20plus.%0AO%C3%B9%20%3A%20%E2%80%A6.%0AV%C3%A9hicule%20%3A%20Voiture.",
+    "text": "Ouvrir dans WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 1575,
+    "h": 58,
+    "w": 487
+   },
+   {
+    "href": "tel:112",
+    "text": "112\nEn cas de danger immédiat.",
+    "visible": true,
+    "aboveFold": false,
+    "top": 2099,
+    "h": 188,
+    "w": 297
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 2671,
+    "h": 97,
+    "w": 647
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "Ou écrivez-nous sur WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 2786,
+    "h": 26,
+    "w": 263
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "07 43 77 19 99",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3087,
+    "h": 20,
+    "w": 104
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": true,
+    "aboveFold": false,
+    "top": 3087,
+    "h": 20,
+    "w": 74
+   },
+   {
+    "href": "tel:+33743771999",
+    "text": "Appeler",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   },
+   {
+    "href": "https://wa.me/33743771999",
+    "text": "WhatsApp",
+    "visible": false,
+    "aboveFold": false,
+    "top": 0,
+    "h": 0,
+    "w": 0
+   }
+  ],
+  "forms": [
+   {
+    "action": null,
+    "fields": [
+     "nom",
+     "besoin",
+     "lieu",
+     "vehicule",
+     "details"
+    ]
+   }
+  ],
+  "consoleErr": [
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED",
+   "Failed to load resource: net::ERR_TUNNEL_CONNECTION_FAILED"
+  ],
+  "pageErr": [],
+  "failed": [
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=1&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=80024064.1797810429&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938468~120385423~121049589~125040403~125040411&tft=1797810429127&tfd=1195&tids=AW-18586817423&fmt=8 net::ERR_TUNNEL_CONNECTION_FAILED",
+   "https://pagead2.googlesyndication.com/ccm/collect?rcb=1&frm=0&apvc=1&tid=AW-18586817423&en=page_view&dl=https%3A%2F%2Fvfdepannage.fr%2Fcontact&scrsrc=www.googletagmanager.com&rnd=80024064.1797810429&navt=n&npa=1&_tu=CA&gtm=45He6cg1v9288091939za208zd9288091939xecxf1&gcs=G100&gcd=13p3p3p3p5l1&dma_cps=-&dma=0&tag_exp=115616985~115938465~115938468~120385423~121049589~125040403~125040411&tft=1797810429127&tfd=1195&tids=AW-18586817423&fmt=3 net::ERR_TUNNEL_CONNECTION_FAILED"
+  ]
+ }
+]

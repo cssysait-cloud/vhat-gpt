@@ -1,0 +1,23 @@
+sitemap URL: 57 | lastmod: []
+HOST http://vfdepannage.fr/ 301 https://vfdepannage.fr/ 
+HOST https://www.vfdepannage.fr/ 301 https://vfdepannage.fr/ 
+HOST http://www.vfdepannage.fr/ 301 https://www.vfdepannage.fr/ 
+HOST https://vfdepannage.fr/index.html 301 https://vfdepannage.fr/ 
+HOST https://vfdepannage.fr/en/ 404  
+HOST https://vfdepannage.fr/ar/ 404  
+HOST https://vfdepannage.fr/nexiste-pas-claude3/ 404  
+HOST https://vfdepannage.fr/robots.txt 200  
+HOST https://vfdepannage.fr/sitemap.xml 200  
+HOST https://vfdepannage.fr/llms.txt 200  
+HOST https://vfdepannage.fr/depannage-orly 301 https://vfdepannage.fr/depannage-orly/ 
+HOST https://vfdepannage.fr/remorquage 301 https://vfdepannage.fr/remorquage/ 
+pages non conformes (statut/canonical/noindex): [('https://vfdepannage.fr/depannage-94/', 429, None, [])]
+tel distincts: ['tel:+33743771999', 'tel:112']
+wa distincts: ['https://wa.me/33743771999']
+pages sans numéro visible: ['https://vfdepannage.fr/depannage-94/']
+autres numéros: {}
+hreflang: ['[]']
+types JSON-LD: ['AutomotiveBusiness', 'BreadcrumbList', 'FAQPage', 'Service']
+JSON-LD avec adresse/horaires/note: [('AutomotiveBusiness', '{"@type": "PostalAddress", "addressLocality": "Ablon-sur-Seine", "postalCode": "94480", "addressRegion": "Île-de-France", "addressCountry": "FR"}', 'None', 'None')]
+liens en erreur: []
+liens internes redirigés: []
