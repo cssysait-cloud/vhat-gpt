@@ -89,7 +89,7 @@ Chaque lot a donc un dossier `retour/`, dans la même arborescence que `public_h
 
 | Pour annuler… | Renvoyer | Contenu de `retour/` |
 |---|---|---|
-| D seul | `lot-d-vf2-cta/retour/` | Pour 56 fichiers, la sortie de C (55 pages + `faq` déjà dans C). Pour `404.html`, `mentions-legales/` et `plan-du-site/`, la sortie de B, que C ne touche pas. Plus `site.css` et `site.js` de production (bb3284c1 et 7f16f522). **Si le lot A est en ligne**, prendre `lot-d-vf2-cta/retour-si-lot-A/site.css` (6ab49996, patché) à la place du `site.css` de `retour/`. |
+| D seul | `lot-d-vf2-cta/retour/` | Pour 55 pages, la sortie de C (les 55 HTML du lot C ; son 56ᵉ fichier, `llms.txt`, n’est pas touché par D). Pour `404.html`, `mentions-legales/` et `plan-du-site/`, la sortie de B, que C ne touche pas. Plus `site.css` et `site.js` de production (bb3284c1 et 7f16f522). **Si le lot A est en ligne**, prendre `lot-d-vf2-cta/retour-si-lot-A/site.css` (6ab49996, patché) à la place du `site.css` de `retour/`. |
 | C seul (D pas envoyé) | `lot-c-reserves-rv1/retour/` | la sortie de B |
 | B seul (C et D pas envoyés) | `lot-b-vf3-nap/retour/` | la production, avec la page Orly du lot 0 |
 | 0 | `lot-0-orly-pr1/retour/` | la page Orly servie le 21/12 (b6935ff0) |
