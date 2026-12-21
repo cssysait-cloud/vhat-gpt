@@ -12,9 +12,9 @@ Responsable de la préparation : VF-SEO (Claude3). **Rien n'a été envoyé.** L
 |---|---|---|---|---|
 | **0** | PR #1 Orly (validée avec réserves par RV-1) | 1 | `claude3/vf-resync-prod` 381b3a9 | — |
 | **A** | VF-2 : bandeau cookies compact en haut sur téléphone. Seul le `site.css` de production est corrigé, à la même URL `?v=41f09e53`. | 1 | production + `outils/patch_bandeau.py` | — (indépendant) |
-| **B** | VF-3 : NAP (adresse Orly dans le pied de page et le JSON-LD, zone Paris + Île-de-France, badge du héros, llms.txt, mentions légales) | 59 | `claude3/vf-3-nap` 69598a9 | 0 |
-| **C** | Réserves RV-1 3 et 4 (« seul un dépanneur agréé » retiré, FAQ autoroute reformulée et sourcée, « près de l’aéroport ») | 56 | `claude3/vf-1-reserves` 643eb06 | B |
-| **D** | VF-2 complet : héros raccourci (svh) et barre d'appel tant que le bouton du héros n'est pas visible. Nouveau `site.css` / `site.js` (`?v=3a38a2b9`), donc toutes les pages changent. | 60 | fusion de `claude3/vf-1-reserves` 643eb06 et `claude3/vf-2-cta-mobile` a9b9ca3 | C ; remplace A |
+| **B** | VF-3 : NAP (adresse Orly dans le pied de page et le JSON-LD, zone Paris + Île-de-France, badge du héros, llms.txt, mentions légales) et retrait de « selon disponibilité » sur /depannage-94/, /faq/ et /remorquage/. Preuve : `lot-b-vf3-nap/PREUVE.md` | 59 | `claude3/vf-3-nap` 8b6cab9 | 0 |
+| **C** | Réserves RV-1 3 et 4 (« seul un dépanneur agréé » retiré, FAQ autoroute reformulée et sourcée, « près de l’aéroport ») | 56 | `claude3/vf-1-reserves` 5893bae | B |
+| **D** | VF-2 complet : héros raccourci (svh) et barre d'appel tant que le bouton du héros n'est pas visible. Nouveau `site.css` / `site.js` (`?v=3a38a2b9`), donc toutes les pages changent. | 60 | fusion de `claude3/vf-1-reserves` 5893bae et `claude3/vf-2-cta-mobile` c347d01 | C ; remplace A |
 
 **Envoi minimal conseillé :**
 - **A tout de suite.** Le bandeau masque Appeler et WhatsApp en production. Un seul fichier, aucune page HTML touchée.
@@ -30,6 +30,19 @@ Chaque dossier `lot-*/` contient :
   - le SHA attendu avant ce lot ;
   - le SHA en production au 21/12 ;
   - le script curl de contrôle.
+
+## Verdicts RV-1 (vague 2, transmis par le pilote le 21/12 à 01h55)
+
+| Lot | Verdict | Suite donnée |
+|---|---|---|
+| 0 | Validé | — |
+| A | **Validé avec réserves**. Peut partir seul (`site.css` bb3284c1 → 6ab49996). | `__pycache__` retiré et ignoré (c347d01). Cache : voir ci-dessous. |
+| B | **Refusé** sur f6f8212 (ancienne base). | Reconstruit depuis 8b6cab9, rebasé sur la resync. Titres et H1 inchangés, prouvé dans `PREUVE.md` et `DIFF.md`. « selon disponibilité » retiré. **À soumettre de nouveau à RV-1.** |
+| C, D | En attente | — |
+
+**Cache du CSS.** `site.css` est servi avec un cache navigateur de 30 jours. Le lot A garde la même URL (`?v=41f09e53`) : après purge du CDN, les nouveaux visiteurs reçoivent le correctif, mais un visiteur déjà venu peut garder l’ancien CSS jusqu’à 30 jours. Ce visiteur a en général déjà fait son choix sur le bandeau, qui ne réapparaît donc pas. **Le lot D, qui change l’empreinte (`?v=3a38a2b9`), est nécessaire pour que tous les visiteurs aient le CSS à jour.**
+
+Chaque dossier de lot contient aussi `DIFF.md`, le diff texte fichier par fichier, avec l’état d’avant le lot comme référence.
 
 ## Avant d'envoyer
 
