@@ -169,6 +169,10 @@ Branche prévue : `claude3/vf-resync-prod`. Copie lecture seule des 57 URL et de
 
 Si le CDN bloque encore, **il faudra que le pilote fournisse les HTML de production.**
 
+## 5 ter. Accès Search Console via OpenSEO (signalé le 21/12 par la session VM-SEO)
+
+Selon ce message, un compte OpenSEO distinct relie la propriété `sc-domain:vfdepannage.fr` (projet « Default », réglé sur États-Unis/en). Vérifié depuis cette session : **le connecteur OpenSEO attaché ici est un autre compte**, qui ne voit que les projets « Scalys Pass » et « Volt Market ». Je ne peux donc pas lire la Search Console de VF par ce biais. Rien n'a été modifié, et le marché du projet n'a pas été changé : c'est au pilote ou au propriétaire de régler France/fr.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
