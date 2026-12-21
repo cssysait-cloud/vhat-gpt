@@ -147,4 +147,145 @@ LOCAL = {
     ("Forêt et rivière.",
      "La forêt Notre-Dame borde la commune au nord, et le Réveillon la traverse. Sur une route boisée, donnez le dernier panneau ou carrefour passé et votre sens de circulation."),
 ],
+
+# --- Ajout du 21/12/2026 (lot on-page 2) : 27 communes sans contenu local.
+# Source : articles Wikipédia FR des communes, texte brut consulté le 21/12/2026 (voir seo/claude3/SOURCES-COMMUNES-2.md). Aucun numéro de ligne de bus.
+'Vincennes': [
+    ("Deux entrées par l’avenue de Paris.",
+     "Depuis Paris, on entre à Vincennes par l’avenue de Paris, qui part de la porte de Vincennes et mène au centre-ville. En venant de l’A4, on traverse le bois puis l’avenue de Nogent avant de retrouver cette même avenue. Le terminus Château de Vincennes de la ligne 1 regroupe la plupart des bus de la ville, y compris ceux de nuit."),
+],
+'Saint-Mandé': [
+    ("Une croix d’avenues.",
+     "L’avenue du Général-de-Gaulle traverse la ville du nord au sud. L’avenue de Paris, la RN 34, la coupe d’ouest en est. La chaussée de l’Étang, elle, longe le bois de Vincennes à hauteur du lac : sur cette rue, précisez plutôt le numéro que le carrefour."),
+    ("Côté Paris.",
+     "La commune touche la capitale aux portes de Saint-Mandé et de Vincennes. Le tramway T3a passe à proximité, aux stations Porte Dorée, Alexandra David-Néel et Porte de Vincennes, situées côté Paris."),
+],
+'Charenton-le-Pont': [
+    ("Cinq quartiers.",
+     "La ville se découpe en cinq quartiers : Valmy, Bercy, Centre, Pasteur et Pont. L’avenue de Gravelle, en bordure du bois de Vincennes, traverse Valmy et le Centre."),
+    ("Entre l’A4 et les voies ferrées.",
+     "L’A4 longe la Seine à l’ouest, et le faisceau ferroviaire de la ligne Paris-Lyon traverse la commune. Deux sorties de l’A4 portent son nom : Charenton, dans le sens province vers Paris seulement, et Charenton-Gravelle. Si vous êtes arrêté sur l’autoroute, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Appelez-nous une fois sorti, en sécurité."),
+],
+'Fontenay-sous-Bois': [
+    ("Deux gares, deux côtés de la ville.",
+     "La gare de Fontenay-sous-Bois, sur le RER A, dessert l’ouest de la ville. Celle du Val de Fontenay, à l’est, est desservie par les RER A et E. Dites-nous de quel côté vous vous trouvez."),
+    ("Les routes principales.",
+     "La RD 86, l’ancienne RN 186, relie Fontenay à Rosny-sous-Bois et au Perreux. Cinq départementales, de la RD 40 à la RD 44, quadrillent la commune, où 80 % des voies sont en zone 30. L’A86 dessert l’est de la ville et sa zone de bureaux."),
+],
+'Nogent-sur-Marne': [
+    ("Le pont de Nogent.",
+     "L’A86 passe en tunnel sous l’est de la ville. Sa jonction avec l’A4 n’est que partielle, ce qui charge le pont de Nogent, qui franchit la Marne vers Champigny-sur-Marne : c’est un point de bouchons connu. En panne sur le pont ou dans le tunnel, restez derrière la glissière et appelez le 112 en cas de danger. Appelez-nous une fois en sécurité."),
+    ("Gares et port.",
+     "Nogent compte deux gares : Nogent-sur-Marne, sur le RER A, et Nogent – Le Perreux, sur le RER E. Le boulevard de Strasbourg (RD 86, ancienne RN 34) traverse la ville. Au bord de la Marne, le port de plaisance est le deuxième d’Île-de-France."),
+],
+'Saint-Maurice': [
+    ("L’A4 sans sortie dans la commune.",
+     "L’A4 traverse Saint-Maurice, construite en grande partie à l’emplacement de l’ancien canal. Sa jonction avec l’A86 occupe une large part du territoire. Pourtant, aucune des deux n’a d’accès direct à la commune : en venant de province, on sort à Joinville-le-Pont."),
+    ("Les gares les plus proches sont ailleurs.",
+     "La station de métro Charenton – Écoles (ligne 8) est à Charenton, près de l’ouest de la commune. La gare RER A de Joinville-le-Pont est près du quartier de Panoramis, au nord-est."),
+],
+'Alfortville': [
+    ("Ponts et départementales.",
+     "La RD 19, l’ancienne RN 19, relie Alfortville à Ivry-sur-Seine et à Maisons-Alfort. Le pont du Port-à-l’Anglais mène à Vitry-sur-Seine. La RD 38 longe la Seine depuis le pont d’Ivry jusqu’à Choisy-le-Roi."),
+    ("Autoroutes et gares.",
+     "Pour l’A4, la sortie est à Charenton-le-Pont, au nord. Pour l’A86, elle se trouve à Créteil ou à Vitry-sur-Seine, au sud. Deux gares du RER D sont sur la commune : Maisons-Alfort – Alfortville et Le Vert de Maisons. Le métro 8 à École vétérinaire, sur Maisons-Alfort, est proche des quartiers nord."),
+],
+'Arcueil': [
+    ("Six quartiers.",
+     "Arcueil compte six quartiers, chacun avec son conseil : Henri-Barbusse, Jean-Macé et la Cité-jardins, Joliot-Curie, Jules-Ferry, Laplace et le plateau Kergomard. Le nom du quartier nous aide autant que l’adresse."),
+    ("Par la route.",
+     "On arrive par l’A6b, à la sortie du carrefour des Quatre-Chemins, ou par la RD 920, l’ancienne nationale 20. Les départementales 126, 161 et 262 traversent aussi la ville."),
+],
+'Cachan': [
+    ("Le carrefour des Quatre-Chemins.",
+     "L’A6b a une sortie au carrefour des Quatre-Chemins, qui dessert aussi Arcueil. Cachan est également traversée par la RD 920, l’ancienne nationale 20. Si vous êtes près de ce carrefour, dites-le."),
+    ("Deux gares du RER B.",
+     "La gare d’Arcueil – Cachan est sur la commune. Celle de Bagneux est juste à côté. Toutes deux sont sur la ligne B du RER."),
+],
+'Gentilly': [
+    ("Entre le périphérique et deux autoroutes.",
+     "Gentilly est bordée au nord par le boulevard périphérique, à l’est par l’A6b, couverte entre 2010 et 2012, et en partie à l’ouest par l’A6a. En venant de Paris, on y entre par la sortie 1 de l’A6b, la porte d’Italie, la porte de Gentilly ou la poterne des Peupliers."),
+    ("Vers les communes voisines.",
+     "L’avenue Jean-Jaurès mène au Kremlin-Bicêtre, l’avenue Paul-Vaillant-Couturier à Montrouge et l’avenue de Stalingrad à Arcueil. Ces avenues sont de bons repères pour situer un véhicule."),
+],
+'Le Kremlin-Bicêtre': [
+    ("Sur l’ancienne nationale 7.",
+     "C’est la première commune traversée par l’ancienne RN 7, aujourd’hui la D7, en partant de la porte d’Italie. On y accède aussi par le boulevard périphérique et l’A6b. Côté transports, le tram T3a s’arrête à Porte d’Italie, dans le 13e arrondissement, et la gare RER B la plus proche est celle de Gentilly."),
+],
+'Villejuif': [
+    ("Quatre axes à connaître.",
+     "Du nord au sud, la RD 7 passe à l’est par le boulevard Maxime-Gorki et longe les trois stations de métro, Léo-Lagrange, Paul-Vaillant-Couturier et Louis-Aragon. À l’ouest, un axe suit le boulevard Chastenet-de-Géry puis les rues Marcel-Grosménil, de Verdun et de Chevilly. D’est en ouest, la RD 161 au nord et la RD 148 au sud complètent le tout, et l’A6 marque la limite avec Cachan."),
+    ("Des hôpitaux loin du métro.",
+     "Plusieurs hôpitaux sont éloignés des stations de métro, ce qui rend la circulation dense. Près d’un hôpital, indiquez l’entrée ou la rue exacte plutôt que le nom de l’établissement seul."),
+],
+'L’Haÿ-les-Roses': [
+    ("Deux routes depuis Paris.",
+     "À l’ouest, la RD 920, l’ancienne nationale 20, arrive de la porte d’Orléans. À l’est, l’A6 dessert la commune par ses deux branches : l’A6a depuis la porte d’Orléans et l’A6b depuis la porte d’Italie. Le tram T7 s’arrête à Domaine Chérioux, à une cinquantaine de mètres de la limite de la commune."),
+],
+'Fresnes': [
+    ("Nommez la résidence.",
+     "Fresnes compte plusieurs grands ensembles : le Clos La Garenne, le Val de Bièvre et Maurice Ténine au centre-ville ; les Thibaudes, Toit & Joie, la Sablonière, la Cerisaie et les Gémeaux au sud ; la Peupleraie et les Anémones à l’ouest. Si votre véhicule est dans l’une de ces résidences, donnez son nom et l’accès au parking."),
+],
+'Chevilly-Larue': [
+    ("Le TVM et le T7.",
+     "Le Trans-Val-de-Marne, un bus en site propre, longe la RN 186 d’est en ouest avec quatre arrêts : Le Delta, Mairie de Chevilly-Larue, Marché International de Rungis et Porte de Thiais. Le tram T7 dessert cinq stations dans la commune, de Domaine Chérioux à Chevilly-Larue. Le nom de l’arrêt le plus proche suffit souvent à vous situer."),
+    ("Entre l’A6 et la N7.",
+     "L’A6 passe à proximité et l’A86 n’est pas loin. La N7 forme la limite est de la commune. La gare RER la plus proche est Pont de Rungis – Aéroport d’Orly, sur le RER C."),
+],
+'Rungis': [
+    ("Échangeur et parcs d’activités.",
+     "L’A86 dessert Rungis par l’échangeur Rungis-Ville et la relie à l’A4 et à l’A6. Le tram T7 compte six arrêts sur la commune, dont La Belle Épine, Place de la Logistique, près de la plateforme Sogaris, et les arrêts Saarinen et Robert Schuman, dans le parc Silic. Pour un utilitaire dans un parc d’activités, l’arrêt de tram et le nom du bâtiment nous mènent au bon endroit."),
+    ("Une seule gare voyageurs.",
+     "La gare Rungis – La Fraternelle, sur le RER C, est entre la zone Silic et Wissous. La gare de Rungis MIN, elle, ne sert qu’au fret du marché : n’y donnez pas rendez-vous."),
+],
+'Thiais': [
+    ("Une ville bordée de deux départementales.",
+     "La RD 7, l’ancienne RN 7, marque la limite ouest de Thiais, et la RD 5, l’ancienne RN 305, la limite est. Au centre, la RD 86, l’ancienne RN 186, traverse la ville. L’A86 passe aussi sur la commune, et l’A6 est proche."),
+    ("Tram et RER.",
+     "Le tram T7 dessert cinq stations sur la commune ou à proximité, de Moulin Vert à La Belle Épine, en passant par Porte de Thiais – Marché International. La gare Pont de Rungis – Aéroport d’Orly, sur le RER C, est au sud-ouest. Celle de Choisy-le-Roi est à l’est."),
+],
+'Bonneuil-sur-Marne': [
+    ("Le RER passe, mais ne s’arrête pas.",
+     "Le RER A passe à quelques mètres du port de Bonneuil sans aucune gare dans la commune. Les plus proches sont Sucy – Bonneuil, Saint-Maur – Champigny et Boissy-Saint-Léger sur le RER A, ou Créteil-Pompadour sur le RER D. La station de métro la plus proche est Créteil-Préfecture, sur la ligne 8."),
+    ("Port et voie de marchandises.",
+     "La RN 19 dessert la commune. La Grande Ceinture, une ligne réservée aux marchandises, traverse aussi Bonneuil et rejoint le port. Dans le port, donnez le nom de l’entreprise et le quai : c’est la seule façon de vous trouver vite."),
+],
+'Sucy-en-Brie': [
+    ("Pas de grand axe dans la ville.",
+     "Aucune route nationale ne traverse Sucy. La N4 passe au nord-est, à La Queue-en-Brie, et la N19 au sud-ouest, à Boissy-Saint-Léger. On entre surtout par la départementale qui vient de Bonneuil-sur-Marne, traverse le bas de la ville et continue vers Ormesson-sur-Marne."),
+    ("Bas de la ville, plateau ou gare ?",
+     "D’autres départementales relient, sur le plateau, Boissy-Saint-Léger à Noiseau, ou le centre-ville à Ormesson. Une autre longe la voie ferrée jusqu’au quartier de la gare. Aux heures de pointe, la circulation y est difficile : précisez si vous êtes en bas de la ville, sur le plateau ou près de la gare."),
+],
+'Limeil-Brévannes': [
+    ("Deux nationales.",
+     "Limeil-Brévannes est traversée par les routes nationales 19 et 406, ainsi que par les départementales 101, 136, 204, 205 et 229. Il n’y a pas de gare dans la commune : les plus proches sont Boissy-Saint-Léger (RER A), Créteil-Pompadour et Villeneuve-Saint-Georges (RER D), et la station Pointe du Lac (métro 8)."),
+],
+'Valenton': [
+    ("A86, RN 6 et téléphérique.",
+     "La commune est desservie par l’A86 et par la RN 6, au carrefour Pompadour. Le téléphérique Câble 1, qui relie le métro 8 à Créteil Pointe du Lac et Villeneuve-Saint-Georges, s’arrête à la station Valenton Le Château. L’ancienne gare a été détruite, mais un triage ferroviaire existe toujours sur la commune."),
+],
+'Villecresnes': [
+    ("RN 19 et D253.",
+     "Villecresnes est traversée par la RN 19 et la D253, et se trouve près de la Francilienne (N104). La commune n’a pas de gare : les plus proches du centre-ville sont Boissy-Saint-Léger, Yerres et Brunoy."),
+],
+'Boissy-Saint-Léger': [
+    ("Au bout du RER A, sur la RN 19.",
+     "Boissy est sur la RN 19, et sa gare est le terminus de la branche du RER A. Comme repères, le château de Grosbois, le château du Piple, l’église Saint-Léger et le lycée Bernard-Palissy sont des repères simples à donner. La ville porte aussi le titre de « capitale des orchidées », grâce aux serres Vacherot et Lecoufle."),
+],
+'La Queue-en-Brie': [
+    ("Un village fait de hameaux.",
+     "La ville s’est construite en absorbant les hameaux autour du vieux village. Ses quartiers portent encore leurs noms : le Vieux-Village, la Pierre Lais, les Marnières, le centre-ville, les Bordes, le bois des Friches, les Ormoies, le Val Fleuri, les Violettes, le Chemin Vert. Au sud, la RD 4, l’ancienne nationale 4, est l’axe historique de la commune."),
+],
+'Le Plessis-Trévise': [
+    ("Trois accès selon d’où vous venez.",
+     "Par le nord, depuis l’A4, prenez l’accès Noisy-le-Grand, Villiers-sur-Marne, Le Plessis-Trévise. Par le sud, depuis la N4, suivez la direction Le Plessis-Trévise au centre commercial Pince-Vent. Par l’est, depuis la Francilienne (N104), prenez la sortie Pontault-Combault gare. Une partie du bois Saint-Martin est sur la commune."),
+],
+'Noiseau': [
+    ("Pas de train, un plateau.",
+     "Noiseau, sur le plateau briard, n’est desservie que par des bus. La gare la plus proche est Sucy – Bonneuil, sur le RER A. Le ru de la Fontaine de Villiers marque la limite avec Sucy-en-Brie."),
+],
+'Ormesson-sur-Marne': [
+    ("Le long du Morbras.",
+     "Ormesson est le chef-lieu de l’arrondissement de Nogent-sur-Marne. Le Morbras longe le sud-est de la commune. Le centre commercial Pince-Vent, sur la N4, près de la limite avec Le Plessis-Trévise, est un autre repère."),
+],
 }
