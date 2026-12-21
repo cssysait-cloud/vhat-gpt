@@ -31,14 +31,18 @@ Chaque dossier `lot-*/` contient :
   - le SHA en production au 21/12 ;
   - le script curl de contrôle.
 
-## Verdicts RV-1 (vague 2, transmis par le pilote le 21/12 à 01h55)
+## Verdicts RV-1 (état au 21/12, vagues 2 à 5)
 
-| Lot | Verdict | Suite donnée |
-|---|---|---|
-| 0 | **Validé avec réserves** | — |
-| A | **Validé avec réserves**. Peut partir seul (`site.css` bb3284c1 → 6ab49996). | `__pycache__` retiré et ignoré (c347d01). Cache : voir ci-dessous. |
-| B | **Refusé** sur f6f8212 (ancienne base). | Reconstruit depuis 8b6cab9, rebasé sur la resync. Titres et H1 inchangés, prouvé dans `PREUVE.md` et `DIFF.md`. « selon disponibilité » retiré. **À soumettre de nouveau à RV-1.** |
-| A, B, C, D | **Validés avec réserves** (vague 3, tête b59fc33). B, C et D à revérifier sur la tête actuelle. | Réserves de documentation corrigées : retour arrière par lot (`retour/`), note sur le SHA de `site.css` dans le manifeste D, 58 fichiers HTML. Lot D : Refuser et Accepter au même style, captures dans `seo/claude3/captures/vf-2-boutons/` (branche vf-2). |
+| Lot | Verdict actuel | Vérifié sur | Historique et suites données |
+|---|---|---|---|
+| 0 (Orly PR #1) | **Validé avec réserves** | vague 3 (b59fc33) | — |
+| A (bandeau, `site.css` seul) | **Validé avec réserves** | vagues 2 et 3 | Peut partir seul (bb3284c1 → 6ab49996). `__pycache__` retiré (c347d01). Cache de 30 jours : voir ci-dessous. |
+| B (NAP) | **Validé avec réserves** | vague 4 (035f1bc) | Refusé en vague 2 sur f6f8212 (ancienne base), puis reconstruit depuis 8b6cab9 sur la resync. Titre, H1, canonical et robots identiques à la production sur les 59 fichiers. SHA justes. |
+| C (réserves RV-1) | **Validé avec réserves** | vague 4 (035f1bc) | SHA justes. |
+| D (CTA + Refuser/Accepter au même style) | **Validé avec réserves** | vagues 4 et 5 (0db240a) | 60 SHA justes. Appeler et WhatsApp restent cliquables bandeau ouvert, à 320, 390 et 1280 px et sur iPhone 13. Consent Mode et GTM identiques à la production. |
+| Dossiers `retour/` (tous les lots, plus `retour-si-lot-A`) | **Validés**, 0 écart | vague 5 (0db240a) | — |
+
+**Réserve reportée (hors lots actuels).** Pour atteindre Refuser au clavier, il faut 51 tabulations sur mobile et 96 sur ordinateur, car le bandeau est en fin de HTML. C'était déjà le cas en production. Elle sera traitée dans un lot séparé, plus tard : voir `seo/claude3/TICKET-BANDEAU-CLAVIER.md` (branche `claude3/vf-preuves`).
 
 **Cache du CSS.** `site.css` est servi avec un cache navigateur de 30 jours. Le lot A garde la même URL (`?v=41f09e53`) : après purge du CDN, les nouveaux visiteurs reçoivent le correctif, mais un visiteur déjà venu peut garder l’ancien CSS jusqu’à 30 jours. Ce visiteur a en général déjà fait son choix sur le bandeau, qui ne réapparaît donc pas. **Le lot D, qui change l’empreinte (`?v=3a38a2b9`), est nécessaire pour que tous les visiteurs aient le CSS à jour.**
 
