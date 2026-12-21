@@ -6,7 +6,7 @@ Captures 390 px et 1280 px : `relecture-claude3/captures/` (script `relecture-cl
 | Lot | Verdict |
 |---|---|
 | 1. VF Dépannage — PR #1 `dot/vf-orly-assistance-parking` (/depannage-orly/) | **VALIDÉ AVEC RÉSERVES** |
-| 2. Volt Market — `claude3/vm-seo-technique` | **VALIDÉ AVEC RÉSERVES** |
+| 2. Volt Market — `claude3/vm-seo-technique` **jusqu'à b5ed931 seulement** | **VALIDÉ AVEC RÉSERVES** — les commits suivants (64fdef5 SMM noindex, sitemap 179 → 82, et 3 commits de rapport, jusqu'à 8f9955b) **ne sont pas relus** |
 | 3. Scalys Pass — `claude3/sp-1-promesses` | **VALIDÉ AVEC RÉSERVES** (une commande de retour arrière à corriger avant usage) |
 
 ---
@@ -100,3 +100,7 @@ Diff relu : `f70a304..6ce7382` (4 commits). Base = `main` f70a304. La sauvegarde
 - VF : `cd vf-depannage/site/src && python3 gen.py` → `57 pages · production` ; `diff -rq site/dist livraison/site` → vide ; `curl https://vfdepannage.fr/depannage-orly/` → 200, puis `sha256sum` (voir le § 1).
 - VM : `npx tsc --noEmit` → 0 ; `npm run build:cloudflare` → 0 ; `npm run verify:hosted` → OK ; `npm test` → 392/398, échecs rejoués sur un worktree de `main` ; `node ops/chantier/claude3-seo/audit-build.mjs` → `problems: []`.
 - SP : `npx tsc --noEmit` → 0 ; `npm run build:accueil` → aucun changement ; `npx vitest run` → 1 539 passés ; `npx next build` → 0.
+
+## Avertissement (21/12, 01 h 15)
+
+La branche `claude3/vm-seo-technique` a avancé après ma relecture : 4 commits, de b5ed931 à 8f9955b, dont **64fdef5** (`src/client/smm-seo.ts` : 97 pages /smm/ passent en `noindex, follow` et sortent du sitemap, qui passe de 179 à 82 URL). Mon verdict du lot 2 ne couvre que b5ed931. Ne pas déployer la tête de la branche avant une relecture de ces commits, ou déployer b5ed931.
