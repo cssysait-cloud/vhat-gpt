@@ -233,6 +233,12 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
 - Sauvegarde : branche `sauvegarde/vf-deploiement-20261221` (le push de tag est refusé par le proxy).
 - Rien n’est envoyé.
 
+**Décisions du pilote (21/12, 01h50), appliquées :**
+- **Ordre d’envoi validé :** A → 0 → B+C → D, D seulement après les captures d’aperçu.
+- **Verdict RV-1 :** chaque lot en attend un. Le lot 0 est déjà validé.
+- **FAQ autoroute :** reformulée et sourcée (commit 643eb06). Sources : DGCCRF (texte écrit le 16/01/2026), Justice.fr et service-public F11056, relevées dans les extraits du moteur de recherche. L’ouverture directe de ces sites est bloquée par le proxy de cette session : les ouvrir dans un navigateur avant d’envoyer le lot C.
+- **Lots C et D régénérés :** C passe à 56 fichiers (`/faq/` ajouté), D reste à 60.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
