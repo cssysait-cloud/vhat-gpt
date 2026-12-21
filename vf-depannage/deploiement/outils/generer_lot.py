@@ -1,0 +1,66 @@
+#!/usr/bin/env python3
+"""Prépare un lot de déploiement, fichier par fichier.
+
+Usage : generer_lot.py AVANT APRES PROD SORTIE [--titre "..."]
+  AVANT  : état servi avant ce lot (dossier type public_html)
+  APRES  : état voulu après ce lot (dossier type public_html)
+  PROD   : copie de la production (avec MANIFEST.txt : statut sha256 url)
+  SORTIE : dossier du lot ; reçoit fichiers/<chemin public_html> et MANIFEST.md
+
+Seuls les fichiers qui diffèrent entre AVANT et APRES sont retenus. Aucun envoi n'est fait.
+"""
+import hashlib, os, shutil, sys
+
+avant, apres, prod, sortie = sys.argv[1:5]
+titre = sys.argv[sys.argv.index('--titre') + 1] if '--titre' in sys.argv else os.path.basename(sortie)
+SITE = 'https://vfdepannage.fr'
+IGNORE = {'8d4f21fbd61411946e3d9e90173db8e5.txt'}
+
+def sha(p):
+    return hashlib.sha256(open(p, 'rb').read()).hexdigest() if os.path.isfile(p) else None
+
+prod_sha = {}
+if os.path.isfile(os.path.join(prod, 'MANIFEST.txt')):
+    for l in open(os.path.join(prod, 'MANIFEST.txt'), encoding='utf-8'):
+        st, h, u = l.split()[:3]
+        u = u.split('?')[0].lstrip('/')
+        prod_sha[(u + 'index.html') if (u == '' or u.endswith('/')) else u] = h
+
+def url_of(rel):
+    if rel == 'index.html':
+        return '/'
+    if rel.endswith('/index.html'):
+        return '/' + rel[:-len('index.html')]
+    return '/' + rel
+
+lignes = []
+for racine, _, fichiers in os.walk(apres):
+    for f in fichiers:
+        p = os.path.join(racine, f)
+        rel = os.path.relpath(p, apres).replace(os.sep, '/')
+        if rel in IGNORE:
+            continue
+        a, b = sha(os.path.join(avant, rel)), sha(p)
+        if a == b:
+            continue
+        cible = os.path.join(sortie, 'fichiers', rel)
+        os.makedirs(os.path.dirname(cible), exist_ok=True)
+        shutil.copyfile(p, cible)
+        lignes.append((rel, b, a, prod_sha.get(rel)))
+lignes.sort(key=lambda x: (x[0] != 'index.html', x[0]))
+
+with open(os.path.join(sortie, 'MANIFEST.md'), 'w', encoding='utf-8') as o:
+    o.write(f'# {titre}\n\n{len(lignes)} fichier(s). Source : `fichiers/` (même arborescence que `public_html/`).\n\n')
+    o.write('| # | public_html | URL | SHA-256 attendu après envoi | SHA avant ce lot | SHA production copié le 21/12 |\n|---|---|---|---|---|---|\n')
+    for i, (rel, b, a, pr) in enumerate(lignes, 1):
+        o.write(f'| {i} | `public_html/{rel}` | {url_of(rel)} | `{b}` | `{a or "absent"}` | `{pr or "non copié"}` |\n')
+    o.write('\n## Contrôle après envoi (SHA servi = SHA attendu)\n\n```bash\n')
+    o.write('ok=0; ko=0\nwhile read -r url attendu; do\n'
+            '  servi=$(curl -s -H "Cache-Control: no-cache" "' + SITE + '$url" | sha256sum | cut -d" " -f1)\n'
+            '  if [ "$servi" = "$attendu" ]; then ok=$((ok+1)); else ko=$((ko+1)); echo "ÉCART $url servi=$servi"; fi\n'
+            '  sleep 3   # la production renvoie 429 si on va trop vite\n'
+            'done <<\'LISTE\'\n')
+    for rel, b, a, pr in lignes:
+        o.write(f'{url_of(rel)} {b}\n')
+    o.write('LISTE\necho "conformes : $ok, écarts : $ko"\n```\n')
+print(f'{sortie} : {len(lignes)} fichier(s)')
