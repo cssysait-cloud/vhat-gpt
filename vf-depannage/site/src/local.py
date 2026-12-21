@@ -95,7 +95,7 @@ LOCAL = {
 # Source : articles Wikipédia FR des communes, texte brut consulté le 21/12/2026 (voir seo/claude3/SOURCES-COMMUNES.md).
 'Bry-sur-Marne': [
     ("Autoroute, RER et pont.",
-     "Bry est reliée à l’autoroute A4 et desservie par la gare RER A de Bry-sur-Marne, où s’arrête aussi le bus 220. Le pont de Bry franchit la Marne vers Le Perreux-sur-Marne et Nogent-sur-Marne. Si vous êtes près de l’un de ces repères, dites-le en premier."),
+     "Bry est reliée à l’autoroute A4 et desservie par la gare RER A de Bry-sur-Marne. Le pont de Bry franchit la Marne vers Le Perreux-sur-Marne et Nogent-sur-Marne. Si vous êtes près de l’un de ces repères, dites-le en premier."),
     ("Pour situer votre position.",
      "La Grande Rue, rue commerçante du centre, et la mairie sont les repères les plus simples. Sur l’A4, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de l’autoroute, appelez-nous."),
 ],
@@ -103,11 +103,11 @@ LOCAL = {
     ("L’A4 au nord et à l’ouest.",
      "L’autoroute A4 relie la commune à Paris et dessert le nord et l’ouest de la ville. Sur l’A4, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de l’autoroute, appelez-nous."),
     ("Repères en ville.",
-     "La gare de Villiers-sur-Marne – Le Plessis-Trévise, sur le RER E, place Pierre-Semard, et le centre commercial des Armoiries sont des repères simples à donner. Plusieurs lignes de bus des réseaux Bord de Marne et Marne et Brie desservent aussi la commune."),
+     "La gare de Villiers-sur-Marne – Le Plessis-Trévise, sur le RER E, place Pierre-Semard, et le centre commercial des Armoiries sont des repères simples à donner."),
 ],
 'Chennevières-sur-Marne': [
     ("Une commune sans gare.",
-     "La gare la plus proche est La Varenne – Chennevières, sur le RER A, située à Saint-Maur-des-Fossés. La commune est desservie par les bus RATP 208 et 308 et par les lignes 436, 437, 438, 446, 447 et 448 du réseau Marne et Seine : le nom de l’arrêt de bus le plus proche est un bon repère."),
+     "La gare la plus proche est La Varenne – Chennevières, sur le RER A, située à Saint-Maur-des-Fossés. Le nom de l’arrêt de bus le plus proche reste un bon repère à nous donner."),
     ("Côté Marne ou côté plateau ?",
      "Le pont de Chennevières franchit la Marne vers Saint-Maur-des-Fossés. Dites-nous si vous êtes en bas, près de la Marne et du pont, ou en haut, côté Bois-l’Abbé."),
 ],
@@ -115,7 +115,7 @@ LOCAL = {
     ("Le pont de Joinville.",
      "La RD 4, l’ancienne N4, traverse la ville d’est en ouest et franchit la Marne par le pont de Joinville, qui prend appui sur l’île Fanac. En cas de panne sur le pont, sortez du véhicule côté trottoir avant d’appeler."),
     ("Polangis, Palissy, centre.",
-     "À Joinville-le-Bas, l’avenue du Général-Gallieni sépare les quartiers de Polangis et de Palissy. Donnez le quartier et le côté du pont où vous êtes. La gare RER A de Joinville-le-Pont et les bus RATP 77, 281 et 317 sont d’autres repères."),
+     "À Joinville-le-Bas, l’avenue du Général-Gallieni sépare les quartiers de Polangis et de Palissy. Donnez le quartier et le côté du pont où vous êtes. La gare RER A de Joinville-le-Pont est un autre repère."),
 ],
 'Le Perreux-sur-Marne': [
     ("Les grands axes autour de la ville.",
@@ -132,8 +132,8 @@ LOCAL = {
 'Mandres-les-Roses': [
     ("Une commune encore rurale.",
      "Sur le plateau de Brie, Mandres-les-Roses est encore rurale aux deux tiers, entre Boissy-Saint-Léger et les plaines de Seine-et-Marne. Hors du village, donnez le nom du chemin ou un repère connu, comme la ferme des Tours Grises ou l’église Saint-Thibault."),
-    ("Si vous repartez en transports.",
-     "L’ancienne gare de Mandres, fermée en 1953, n’a plus de trains. La commune est desservie par la ligne 23 du réseau Pays Briard, depuis Créteil et Boissy-Saint-Léger, et par les lignes C, M et S du réseau Val d’Yerres Val de Seine, depuis Brunoy."),
+    ("Pas de gare sur place.",
+     "Mandres a eu sa gare, ouverte en 1876 et fermée en 1953 : il n’y a plus de train dans la commune. Si vous devez repartir en transports en commun, dites-le dès l’appel."),
 ],
 'Périgny': [
     ("Aux limites de trois départements.",
@@ -144,7 +144,7 @@ LOCAL = {
 'Santeny': [
     ("Sur la RN 19, près de la Francilienne.",
      "Santeny est traversée par la RN 19 et se trouve à deux kilomètres de la Francilienne (N104). Sur la Francilienne, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de la voie rapide, appelez-nous."),
-    ("Repères et transports.",
-     "La commune est bordée au nord par la forêt Notre-Dame et traversée par le Réveillon. Elle est desservie par la ligne 451 du réseau Marne et Seine, vers Créteil et Servon, et par la ligne 3121 du réseau Pays Briard, vers Boissy-Saint-Léger et Verneuil-l’Étang."),
+    ("Forêt et rivière.",
+     "La forêt Notre-Dame borde la commune au nord, et le Réveillon la traverse. Sur une route boisée, donnez le dernier panneau ou carrefour passé et votre sens de circulation."),
 ],
 }
