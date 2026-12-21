@@ -1,4 +1,4 @@
-# Lot D — VF-2 boutons visibles sans défilement (après lot C ; remplace le lot A) : diff fichier par fichier
+# Lot D — VF-2 boutons visibles sans défilement et Refuser/Accepter au même style (après lot C ; remplace le lot A) : diff fichier par fichier
 
 Pour chaque fichier : segments présents avant le lot et absents après (−), segments ajoutés (+). Texte visible, balises title/description/og, liens CSS et scripts (JSON-LD compris). Avant = état servi avant ce lot.
 

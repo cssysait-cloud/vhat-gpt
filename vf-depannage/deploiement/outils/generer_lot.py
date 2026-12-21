@@ -5,7 +5,8 @@ Usage : generer_lot.py AVANT APRES PROD SORTIE [--titre "..."]
   AVANT  : état servi avant ce lot (dossier type public_html)
   APRES  : état voulu après ce lot (dossier type public_html)
   PROD   : copie de la production (avec MANIFEST.txt : statut sha256 url)
-  SORTIE : dossier du lot ; reçoit fichiers/<chemin public_html> et MANIFEST.md
+  SORTIE : dossier du lot ; reçoit fichiers/<chemin public_html> (à envoyer),
+           retour/<chemin public_html> (état AVANT, pour annuler ce lot seul), MANIFEST.md et DIFF.md
 
 Seuls les fichiers qui diffèrent entre AVANT et APRES sont retenus. Aucun envoi n'est fait.
 """
@@ -46,6 +47,11 @@ for racine, _, fichiers in os.walk(apres):
         cible = os.path.join(sortie, 'fichiers', rel)
         os.makedirs(os.path.dirname(cible), exist_ok=True)
         shutil.copyfile(p, cible)
+        # retour arrière de CE lot seul : l'état AVANT de chaque fichier
+        if os.path.isfile(os.path.join(avant, rel)):
+            r = os.path.join(sortie, 'retour', rel)
+            os.makedirs(os.path.dirname(r), exist_ok=True)
+            shutil.copyfile(os.path.join(avant, rel), r)
         lignes.append((rel, b, a, prod_sha.get(rel)))
 lignes.sort(key=lambda x: (x[0] != 'index.html', x[0]))
 
