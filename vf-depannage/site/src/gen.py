@@ -93,7 +93,7 @@ TRACK_HEAD = (
 TRACK_BODY = ('<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=' + GTM + '" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>')
 COOKIES = '''<div class="cookies" role="dialog" aria-live="polite" aria-label="Cookies de mesure d’audience" data-cookies hidden>
 <p>On aimerait mesurer la fréquentation du site (Google Analytics) pour l’améliorer. Aucune publicité, aucune revente. <a href="/mentions-legales/#cookies">En savoir plus</a></p>
-<div><button type="button" class="btn btn--ghost-dark" data-consent="denied">Refuser</button><button type="button" class="btn btn--amber" data-consent="granted">Accepter</button></div>
+<div><button type="button" class="btn btn--ghost" data-consent="denied">Refuser</button><button type="button" class="btn btn--ghost" data-consent="granted">Accepter</button></div>
 </div>'''
 
 def head(path, title, desc, ld=None, og='/img/partage.jpg'):
