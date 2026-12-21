@@ -56,11 +56,28 @@ Le propriétaire confirme que la fiche est exacte. **Ne rien créer ; ne pas dup
 - [ ] Description : le texte de la fiche NAP, si la précédente modification n'est plus en attente (une seule modification à la fois, voir JOURNAL du 15/12).
 - [ ] Nom : aucune modification avant la décision du propriétaire. Une modification de nom peut relancer une validation.
 
-### 2.2 Apple Plans (Apple Business Connect)
+### 2.2 Apple Plans (Apple Business Connect) — brouillon, rien n'est soumis
 
-**Bloqué par consigne du pilote : ne pas rouvrir la récupération Apple.** Rien n'est préparé au-delà de la fiche NAP.
+Mise à jour du 21/12, après la demande du propriétaire relayée par la supervision : « des indexations sur Plan, Waze et autres plateformes annexes ».
 
-Quand le pilote lèvera le blocage, les champs à reprendre seront ceux de la fiche NAP, avec le site https://vfdepannage.fr/. Le propriétaire devra d'abord vérifier, par la recherche dans Plans, qu'aucune fiche n'existe déjà.
+**D'où vient la consigne « ne rouvre pas la récupération Apple ».** Elle vient du brief du pilote. Le brief ne nomme aucun problème précis : ni compte bloqué, ni litige, ni fiche refusée. Je n'en connais pas d'autre. Si le pilote avait une raison précise (par exemple une tentative de récupération déjà en cours ou un identifiant Apple perdu), il doit la dire avant que le propriétaire agisse. **Ce dossier n'est qu'un brouillon.**
+
+Démarche, faite par le propriétaire avec son identifiant Apple sur businessconnect.apple.com :
+1. **Chercher d'abord** dans Plans (iPhone ou Mac), par le nom puis par le 07 43 77 19 99, si un lieu existe déjà à Orly.
+   - S'il existe, choisir « Revendiquer ». **Ne pas en créer un second.**
+   - S'il n'existe pas, choisir « Ajouter un lieu » dans Business Connect.
+2. Remplir les champs avec la fiche NAP (§1) :
+   - nom : **selon la décision sur la graphie** ;
+   - adresse : 13 rue du 11 Novembre 1918, 94310 Orly ;
+   - téléphone : +33 7 43 77 19 99 ;
+   - site : https://vfdepannage.fr/ ;
+   - catégorie : dépannage ou remorquage, selon la liste d'Apple ;
+   - description courte : celle du §1.
+3. **Horaires.** Apple affiche des horaires d'ouverture. Ne saisir « 24 h/24 » que si le propriétaire confirme que c'est aussi vrai pour l'accueil. Sinon, laisser vide ou ne mettre que les horaires d'accueil réels (voir §1, accueil du public à confirmer).
+4. **Vérification de l'entreprise** : par appel ou par document, selon ce qu'Apple propose. Pièces possibles : SIRET ou Kbis [À FOURNIR].
+5. Photos : seulement de vraies photos [À FOURNIR]. Aucune note, aucun avis, aucun agrément.
+
+Pas d'abonnement : Apple Business Connect est gratuit. Toute option payante d'un tiers est hors périmètre.
 
 ### 2.3 Waze
 
@@ -68,7 +85,7 @@ Quand le pilote lèvera le blocage, les champs à reprendre seront ceux de la fi
 - Étape 2 : s'il n'existe pas, deux voies.
   - **Ajouter un lieu depuis l'application** (signalement communautaire). Champs : nom, catégorie (dépannage ou remorquage, selon la liste proposée), adresse, téléphone, site.
   - **Waze Ads**, payant : **hors périmètre** (interdit d'abonnement payant).
-- Ne pas importer automatiquement l'adresse dans Waze sans accord : consigne du journal du 15/12, levée seulement par la confirmation de l'adresse le 21/12. **[À CONFIRMER par le pilote]** avant d'agir.
+- Ne pas importer automatiquement l'adresse dans Waze sans accord. C'était la consigne du journal du 15/12. Le 21/12, le propriétaire a confirmé l'adresse et demandé une présence sur Waze (relayé par la supervision). **Le feu vert du pilote reste à confirmer** avant d'agir.
 
 ### 2.4 Bing Places for Business
 
@@ -80,12 +97,21 @@ Quand le pilote lèvera le blocage, les champs à reprendre seront ceux de la fi
 
 ### 2.5 PagesJaunes (fiche existante pros/65686013)
 
-**Ne pas créer de seconde fiche.** Correction depuis l'espace pro Solocal du propriétaire :
-- [ ] Site = https://vfdepannage.fr/. Remplacer vfdepannage.com s'il y figure (à contrôler, non visible d'ici).
-- [ ] Nom, adresse et téléphone = fiche NAP.
-- [ ] Activité : dépannage et remorquage.
-- [ ] Aucun horaire inventé. Si le formulaire impose des horaires, seulement ceux confirmés par le propriétaire.
-- Justificatifs éventuels : SIRET [À FOURNIR].
+**Lu en direct par la supervision le 21/12 :**
+- nom « VF Dépannage » ;
+- adresse : 13 rue du 11 Novembre 1918, 94310 Orly ;
+- téléphone : 07 43 77 19 99 ;
+- site : **vfdepannage.fr, lien déjà correct** ;
+- « 24h/24 » affiché.
+
+La fiche **n'est pas revendiquée**. Elle n'a aucun avis, aucune photo et aucune description.
+
+**Ne pas créer de seconde fiche.** À faire par le propriétaire, s'il le souhaite :
+- [ ] Revendiquer la fiche (gratuit) depuis la fiche elle-même ou l'espace pro Solocal. Refuser toute offre payante : elle est hors périmètre.
+- [x] Site = https://vfdepannage.fr/ : déjà correct, rien à changer.
+- [ ] Ajouter la description courte du §1 et de vraies photos [À FOURNIR].
+- [ ] « 24h/24 » : à garder seulement si PagesJaunes le présente comme disponibilité d'intervention. Si le champ veut dire horaires d'accueil, aligner sur la décision du §1.
+- Pas d'avis sollicités de façon artificielle. Justificatifs éventuels : SIRET [À FOURNIR].
 
 ### 2.6 Annexes
 
@@ -111,12 +137,13 @@ Recherche faite le 21/12 sur le web public (moteur de recherche : `"vfdepannage.
 Limites :
 - Un moteur de recherche n'indexe pas tout. Les fiches d'annuaires, en particulier PagesJaunes pros/65686013 et Google, ne sont pas lisibles d'ici. Le propriétaire doit les vérifier dans ses espaces (§2.1 et §2.5).
 - Aucun outil de backlinks payant n'a été utilisé.
+- **Backlinks du .com (supervision, 21/12) :** Ubersuggest voit 7 backlinks vers vfdepannage.com. Ils sont tous générés automatiquement (agrégateurs, sites d'analyse de domaines). **Il n'y a rien à récupérer ni à faire corriger.** La redirection 301 suffit pour le reste.
 
 | Page tierce | URL actuelle du lien | URL à mettre | Statut |
 |---|---|---|---|
 | — | — | — | Aucune trouvée |
 | Fiche Google « VFdepannage » | [à contrôler par le propriétaire] | https://vfdepannage.fr/ | Non vérifiable d'ici |
-| PagesJaunes pros/65686013 | [à contrôler par le propriétaire] | https://vfdepannage.fr/ | Non vérifiable d'ici |
+| PagesJaunes pros/65686013 | vfdepannage.fr | https://vfdepannage.fr/ | **Correct** (lu en direct par la supervision le 21/12) |
 
 Dès que le 301 du .com vers le .fr sera en place (côté Netlify), tout lien oublié vers le .com arrivera quand même sur le .fr. **Contrôle conseillé après la mise en place**, sans rien changer d'ici :
 
