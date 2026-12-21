@@ -271,12 +271,12 @@ def home():
 <div class="wrap hero__grid">
 <div class="hero__text">
 <p class="badge"><i></i><span class="dk">DÉPANNAGE · REMORQUAGE · </span>BASE ABLON-SUR-SEINE (94)</p>
-<h1 class="hero__title split" id="titre">Dépannage auto dans le <span class="nw"><span class="amber">Val‑de‑Marne</span>.</span> On s’en occupe.</h1>
-<p class="hero__lead lead">Batterie à plat, pneu crevé, panne ou remorquage&nbsp;: on fait le point avec vous, et la solution, le délai et le tarif sont annoncés avant toute intervention.</p>
+<h1 class="hero__title split" id="titre">Dépannage auto à Paris et en <span class="amber">Île-de-France</span></h1>
+<p class="hero__lead lead">Batterie à plat, pneu crevé ou véhicule immobilisé&nbsp;? Nous nous déplaçons dans tout Paris et toute l’Île-de-France, 24&nbsp;h/24 et 7&nbsp;j/7. La solution, le délai et le tarif sont annoncés avant toute intervention.</p>
 {ctas()}
 {call_block()}
 <nav class="tiles" aria-labelledby="t-sit"><p id="t-sit" class="eyebrow" style="margin-bottom:12px">QUEL EST LE PROBLÈME&nbsp;?</p><ul>{tiles}</ul></nav>
-<ul class="trust" aria-label="En bref"><li><b>Tarif</b><span>annoncé avant d’intervenir</span></li><li><b>3</b><span>voiture, utilitaire, moto</span></li><li><b>47</b><span>communes du 94</span></li></ul>
+<ul class="trust" aria-label="En bref"><li><b>Tarif</b><span>annoncé avant d’intervenir</span></li><li><b>3</b><span>voiture, utilitaire, moto</span></li><li><b>24/7</b><span>interventions sur route</span></li></ul>
 </div>
 <div class="hero__aside" aria-hidden="true">
 {seal()}
@@ -309,15 +309,15 @@ def home():
 <div class="wrap zone__grid">
 <div class="zone__txt">
 <p class="eyebrow">ZONE D’INTERVENTION</p>
-<h2 class="h2 split" id="t-zone">Dépannage dans les 47 communes du Val‑de‑Marne.</h2>
-<div class="counts"><div><b data-count="47">47</b><span>communes du Val-de-Marne</span></div><div><b data-count="8">8</b><span>départements d’Île-de-France, selon disponibilité</span></div></div>
+<h2 class="h2 split" id="t-zone">Notre zone : tout Paris et toute l’Île-de-France.</h2>
+<div class="counts"><div><b data-count="47">47</b><span>communes du Val-de-Marne</span></div><div><b data-count="8">8</b><span>départements d’Île-de-France</span></div></div>
 <form class="find" role="search" aria-label="Vérifier ma commune" data-find="{find}" action="/depannage-94/">
 <label for="commune">Votre commune ou code postal</label>
 <div class="find__row"><input id="commune" name="q" type="text" autocomplete="address-level2" placeholder="Ex. Vitry-sur-Seine"><button class="btn btn--amber" type="submit">Vérifier</button></div>
 <p class="find__msg" aria-live="polite"></p>
 </form>
 <p class="depts" aria-label="Départements couverts"><b>94</b><span>75</span><span>77</span><span>78</span><span>91</span><span>92</span><span>93</span><span>95</span></p>
-<p style="margin-top:28px"><a class="link" href="/depannage-94/">Toute la zone d’intervention {ARROW}</a></p>
+<p style="margin-top:28px"><a class="link" href="/depannage-94/">Voir les communes du Val-de-Marne {ARROW}</a></p>
 </div>
 <div class="zone__map" data-reveal><svg viewBox="0 0 240 120" role="img" aria-label="Carte schématique du Val-de-Marne, base à Ablon-sur-Seine">{dotmap()}</svg></div>
 </div>
@@ -325,9 +325,11 @@ def home():
 </section>
 {safety()}
 {faq_block(K.FAQ_HOME)}'''
-    page('/', 'Dépannage auto Val-de-Marne (94) | VF Dépannage',
-         'Dépannage et remorquage auto, utilitaire et moto dans les 47 communes du Val-de-Marne, depuis Ablon-sur-Seine. Délai et tarif annoncés avant d’intervenir.',
-         body, [ORG, ld_faq(K.FAQ_HOME)])
+    # Accueil Paris / Île-de-France en ligne depuis le 15/12 : zone servie propre à l'accueil.
+    org_home = dict(ORG, areaServed=[{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}])
+    page('/', 'Dépannage auto 24h/24 à Paris et en Île-de-France | VF',
+         'Dépannage et remorquage 24 h/24, 7 j/7 à Paris et dans toute l’Île-de-France. VF Dépannage se déplace sur le lieu de votre panne.',
+         body, [org_home, ld_faq(K.FAQ_HOME)])
 
 def inner_hero(cr, eyebrow, h1, lead, fig, extra=''):
     return f'''<section class="hero phero" aria-labelledby="titre">
@@ -376,7 +378,7 @@ def service_page(i):
 <section class="wrap sec" aria-labelledby="t-autres"><div class="head"><div><p class="eyebrow">AUTRES SITUATIONS</p><h2 class="h2 split" id="t-autres">Ce n’est pas ça&nbsp;?</h2></div></div>{services_grid(exclude=k)}</section>
 <section class="wrap sec light" aria-labelledby="t-ou"><p class="eyebrow">OÙ</p><h2 class="h2 split" id="t-ou" style="margin-bottom:24px">{S['ou']}</h2><ul class="chips" data-stagger>{chips}<li><a href="/depannage-94/" class="is-base">Les 47 communes →</a></li></ul></section>
 {safety()}
-{faq_block(S['faq'], hid='t-faq')}'''
+{K.INFOS_APPEL if k == 'panne' else ''}{faq_block(S['faq'], hid='t-faq')}'''
     page(u, S['title'], S['desc'], body, [ld_service(t, {"@type": "AdministrativeArea", "name": "Val-de-Marne"}, u), ld_crumbs(cr), ld_faq(S['faq'])], cur='services')
 
 def zone_page():

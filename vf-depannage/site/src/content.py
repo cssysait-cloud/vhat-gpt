@@ -44,6 +44,19 @@ Q = {
  "assurance": ("Mon assurance a une assistance, que faire&nbsp;?", "Votre contrat peut prévoir une assistance avec ses propres dépanneurs&nbsp;: vérifiez-le d’abord. Si vous préférez nous appeler directement, on vous annonce le tarif avant d’intervenir."),
 }
 FAQ_HOME = [Q[k] for k in ("types", "tarif", "autoroute", "devis", "vehicules")]
+# Accueil Paris / Île-de-France (en ligne depuis le 15/12)
+FAQ_HOME[0] = (Q["types"][0], Q["types"][1].replace("dans tout le Val-de-Marne.", "à Paris et dans toute l’Île-de-France."))
+
+# Bloc « Avant d’appeler » de /panne-voiture/ (en ligne, repris tel quel)
+INFOS_APPEL = """<section class="wrap sec sec--b" aria-labelledby="t-infos-appel">
+<p class="eyebrow">AVANT D’APPELER</p><h2 class="h2" id="t-infos-appel">Quelles informations donner pour être dépanné&nbsp;?</h2>
+<p class="lead">Une fois en sécurité, préparez ces informations pour expliquer votre panne au téléphone ou sur WhatsApp.</p>
+<ul><li><strong>Où vous êtes :</strong> commune et adresse, ou un repère facile à trouver. Dans un parking, précisez l’entrée, le niveau et la hauteur maximale affichée.</li>
+<li><strong>Votre véhicule :</strong> modèle, voiture ou utilitaire, et ce qui s’est passé : bruit, voyant, moteur qui ne démarre plus ou panne en roulant.</li>
+<li><strong>Votre assistance :</strong> si vous comptez sur votre assurance, contactez son service d’assistance pour vérifier les conditions avant d’engager des frais.</li></ul>
+<p>À Orly, consultez aussi notre page <a class="link" href="/depannage-orly/">dépannage auto à Orly</a> pour retrouver les options d’intervention.</p>
+</section>
+"""
 FAQ_ZONE = [Q[k] for k in ("zone", "tarif", "infos", "autoroute")]
 FAQ_ALL = [Q[k] for k in ("types", "tarif", "devis", "infos", "vehicules", "zone", "parking", "accident", "assurance", "autoroute")]
 
