@@ -254,6 +254,20 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
 - **Ouvert pour le propriétaire :** le nom (« VF Dépannage » / « VFdepannage ») et la phrase de llms.txt « Pas de garage ouvert au public ».
 - **Déploiement :** `claude3/vf-deploiement` 035f1bc.
 
+**RV-1, vague 3 (pilote, 21/12 à 02h35)** : lots 0, A, B, C et D « validés avec réserves » sur b59fc33. Suite donnée :
+- **Retour arrière par lot.** Chaque lot a un dossier `retour/` qui contient l’état AVANT le lot, et non la copie du 21/12.
+  - D : 55 pages issues de C (vérifiées par `cmp`) ; 404, mentions légales et plan du site issus de B ; `site.css` et `site.js` de production, ou `retour-si-lot-A/site.css` (6ab49996) si A est en ligne.
+  - C : la sortie de B.
+- **Manifeste D.** Une note précise que le SHA « avant » de `site.css` sera 6ab49996 si A est parti. Ce n’est pas une dérive. Le lot D compte 58 fichiers HTML (57 pages + 404).
+- **Décision UX (option b), intégrée au lot D uniquement.**
+  - Refuser et Accepter ont la même classe `btn--ghost` (3d7a0ea) : mêmes fond, texte, contour et taille (165×44 px à 390 px, 188×48 px à 1280 px).
+  - Textes, ordre, logique du Consent Mode et GTM sont inchangés.
+  - Vérifié aux deux tailles : Refuser au clavier enregistre `denied` et masque le bandeau ; Accepter enregistre `granted`.
+  - Captures avant/après 390×844 et 1280×800 dans `seo/claude3/captures/vf-2-boutons/` (91a5d84, branche vf-2).
+  - Le lot A reste tel que validé.
+  - **À signaler à RV-1.** Je ne peux pas le lui envoyer depuis cette session : ce rapport et le mini-rapport en tiennent lieu.
+- Déploiement : `claude3/vf-deploiement` 0db240a. Rien n’est envoyé.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
