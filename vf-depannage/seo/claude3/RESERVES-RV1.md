@@ -1,6 +1,6 @@
 # Lot réserves RV-1 (3 et 4) — branche `claude3/vf-1-reserves`
 
-Base : `origin/dot/vf-orly-assistance-parking`. Rien n'est publié. Source uniquement (gen.py, content.py, local.py, home.py).
+Base : `claude3/vf-3-nap` (lui-même sur `claude3/vf-resync-prod`), rebasé le 21/12. Avant le rebase : `origin/dot/vf-orly-assistance-parking`. Rien n'est publié. Source uniquement (gen.py, content.py, local.py, home.py).
 
 ## Réserve 3 — « seul un dépanneur agréé peut intervenir »
 
