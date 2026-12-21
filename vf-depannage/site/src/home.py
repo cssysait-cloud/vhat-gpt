@@ -205,7 +205,7 @@ def securite():
 <ol style="margin: 0; padding: 0; list-style: none; font-size: 17px; line-height: 1.5">
 {li("01","Allumez vos feux de détresse.")}
 {li("02","Mettez-vous à l’abri, si vous pouvez le faire sans danger.")}
-{li("03","Sur autoroute, utilisez une borne d’urgence&nbsp;: seul un dépanneur agréé peut y intervenir.", True)}
+{li("03","Sur autoroute, suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.", True)}
 </ol>
 </div>
 <a href="tel:112" style="color: {PAPIER}; text-decoration: none; display: flex; flex-direction: column; gap: 8px">
@@ -217,7 +217,7 @@ def securite():
 
 FAQ=[("Quels types de dépannage proposez-vous&nbsp;?","Dépannage sur place, remorquage, assistance batterie et démarrage, pneu crevé ou véhicule immobilisé. Pour les voitures, les utilitaires et les motos, dans tout le Val-de-Marne."),
 ("Le délai et le tarif sont-ils annoncés à l’avance&nbsp;?","Oui. Ils dépendent de votre commune et de la nature de la panne, et vous sont annoncés lors de la prise de contact, une fois la situation évaluée, avant toute intervention."),
-("Intervenez-vous sur l’autoroute&nbsp;?","Non. Sur autoroute, seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence ou contactez l’exploitant. En cas de danger immédiat, appelez le 112."),
+("Intervenez-vous sur l’autoroute&nbsp;?","Non. Sur autoroute et sur les voies rapides concédées, seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence ou contactez l’exploitant. En cas de danger immédiat, appelez le 112."),
 ("Comment demander un devis&nbsp;?","Appelez le 07 43 77 19 99, ou décrivez votre situation sur WhatsApp&nbsp;: vous vérifiez le message avant de l’envoyer, puis nous revenons vers vous avec la solution, le délai et le tarif."),
 ("Dépannez-vous les motos et les utilitaires&nbsp;?","Oui&nbsp;: voitures, utilitaires et motos, dépannés sur place ou remorqués selon la situation.")]
 

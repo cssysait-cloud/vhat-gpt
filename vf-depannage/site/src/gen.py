@@ -188,7 +188,7 @@ def services_grid(suffix='', exclude=None, heading=True, commune=None):
     return f'<ul class="svc" data-stagger>{"".join(li)}</ul>'
 
 def safety(orly=False):
-    route_advice = 'Suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.' if orly else 'Sur autoroute ou voie rapide, utilisez une borne d’urgence&nbsp;: seul un dépanneur agréé peut y intervenir.'
+    route_advice = 'Suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.' if orly else 'Sur autoroute ou voie rapide, suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.'
     return f'''<section class="wrap sec" aria-labelledby="t-secu"><div class="safety" data-reveal>
 <div>
 <p class="eyebrow eyebrow--amber">AVANT D’APPELER</p>
@@ -531,7 +531,7 @@ def llms_txt():
 - Adresse : 13 rue du 11 Novembre 1918, 94310 Orly (Val-de-Marne)
 - Interventions : Paris et toute l’Île-de-France, 24 h/24 et 7 j/7
 - Pas de garage ouvert au public : l’intervention se fait là où se trouve le véhicule.
-- Sur autoroute et voie rapide, seul un dépanneur agréé peut intervenir : utiliser une borne d’urgence.
+- Sur autoroute et voie rapide : se mettre à l’abri si c’est possible sans danger, suivre la signalisation et utiliser une borne d’urgence si elle est accessible sans risque. En cas de danger immédiat : 112.
 
 ## Services
 

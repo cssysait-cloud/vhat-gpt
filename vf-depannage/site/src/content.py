@@ -161,7 +161,13 @@ def _de(c):
 
 def commune_lead(c, d):
     cp, sec, vois, axes, tr, rep = d
-    r = f' Que vous soyez vers {rep[0]} ou ailleurs dans la commune,' if rep else ''
+    if rep and rep[0].startswith('la proximité d'):
+        lieu = 'près d' + rep[0][len('la proximité d'):]  # « près de l’aéroport », « près du MIN de Rungis »
+        if c == 'Orly':
+            lieu += ', hors de son enceinte,'
+        r = f' Que vous soyez {lieu} ou ailleurs dans la commune,'
+    else:
+        r = f' Que vous soyez vers {rep[0]} ou ailleurs dans la commune,' if rep else ''
     return f'Batterie à plat, pneu crevé, panne ou remorquage {_a(c)} ({cp}).{r} on fait le point avec vous, et la solution, le délai et le tarif sont annoncés avant toute intervention.'.replace(', on', ', on').replace('. on', '. On')
 
 def commune_statement(c, d):
@@ -179,7 +185,7 @@ def commune_local(c, d):
     if axes:
         fast = [a for a in axes if a.split()[0] in ('A4', 'A6', 'A86', 'A106', 'N104') or a.startswith('boulevard périphérique')]
         tags = ''.join(f'<li>{x}</li>' for x in axes)
-        rule = ('Sur les autoroutes et voies rapides (' + _list(sorted(set(a.split(' (')[0] for a in fast))) + '), seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence. Dès la sortie, on prend le relais.') if fast else 'Sur ces axes très circulés, arrêtez-vous dans une rue adjacente ou sur un parking si la voiture roule encore&nbsp;: le chargement est plus sûr.'
+        rule = ('Sur les autoroutes et voies rapides (' + _list(sorted(set(a.split(' (')[0] for a in fast))) + ')&nbsp;: suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de ces axes, appelez-nous.') if fast else 'Sur ces axes très circulés, arrêtez-vous dans une rue adjacente ou sur un parking si la voiture roule encore&nbsp;: le chargement est plus sûr.'
         if c == 'Orly':
             rule = 'Suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque.'
         cards.append(f'<div class="panel"><p class="eyebrow">AXES</p><h3 class="h3">Les grands axes.</h3><ul class="tags" style="margin:14px 0 16px">{tags}</ul><p class="muted">{rule}</p></div>')
@@ -214,7 +220,7 @@ def commune_faq(c, d):
     if c == 'Orly':
         items.append(('Je suis en panne sur l’A106 près d’Orly.', 'Mettez-vous à l’abri si vous pouvez le faire sans danger et suivez la signalisation. Utilisez une borne d’urgence si elle est accessible sans risque. Si vous êtes déjà arrêté en sécurité sur une voie locale hors de l’aéroport, vous pouvez appeler VF Dépannage.'))
     elif fast:
-        items.append((f'Je suis en panne sur l’{fast[0].split()[0]} près {_de(c)}.', f'Sur l’{fast[0].split()[0]}, seul un dépanneur agréé peut intervenir&nbsp;: utilisez une borne d’urgence ou le numéro d’urgence de l’exploitant. Si vous avez pu sortir et vous arrêter dans {c}, appelez-nous.'))
+        items.append((f'Je suis en panne sur l’{fast[0].split()[0]} près {_de(c)}.', f'Mettez-vous à l’abri si vous pouvez le faire sans danger, suivez la signalisation et utilisez une borne d’urgence si elle est accessible sans risque. Si vous avez pu sortir et vous arrêter en sécurité dans {c}, appelez-nous.'))
     if vois:
         items.append((f'Et dans les communes autour {_de(c)}&nbsp;?', f'Oui&nbsp;: {_list(vois)} font aussi partie de notre zone. Toutes les communes du Val-de-Marne sont couvertes.'))
     items.append((f'Pouvez-vous remorquer ma voiture vers un garage {_a(c)}&nbsp;?', f'Oui, vers le garage de votre choix {_a(c)} ou ailleurs en Île-de-France. Vérifiez qu’il pourra réceptionner le véhicule, et précisez l’adresse à l’appel.'))
