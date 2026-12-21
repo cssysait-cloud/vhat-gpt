@@ -18,9 +18,9 @@ Cibles écartées : annuaires génériques sans contrôle éditorial, échanges 
 
 ## 2. Ordre recommandé
 
-1. **Décision pilote d'abord** : quel lieu afficher (Orly, selon la fiche Google, ou Ablon, selon le site) et quel nom exact (« VF Dépannage » sur le site, « VFdepannage » sur Google). Tant que ce n'est pas tranché, toute nouvelle citation risque de créer une incohérence de plus.
+1. **Lieu tranché (21/12)** : le propriétaire confirme l'adresse de la fiche Google, 13 rue du 11 Novembre 1918, 94310 Orly. Le site est aligné par le lot VF-3, pas encore en ligne. **Reste ouvert : le nom exact** (« VF Dépannage » sur le site, « VFdepannage » sur Google). En attendant, les brouillons utilisent « VF Dépannage » (NAP figé).
 2. PagesJaunes (fiche existante) : vérifier le nom, le numéro et le lien vers le site, sans créer de seconde fiche.
-3. Annuaire municipal de la commune réellement retenue (Orly *ou* Ablon, pas les deux sans implantation réelle).
+3. Annuaire municipal d'Orly. Ablon est sans objet.
 4. Garages et carrossiers partenaires réels (le client doit fournir les noms).
 5. CCI du Val-de-Marne, si l'entreprise y est inscrite.
 6. Médias locaux seulement avec une actualité réelle (pas d'article promotionnel).
@@ -31,7 +31,7 @@ Les champs entre crochets sont à remplir par le client. Ne rien inventer : pas 
 
 ### 3.1 Annuaire municipal d'Orly (formulaire « proposition de contact »)
 
-> **Envoyer seulement si** le pilote confirme que l'adresse d'Orly est un établissement réel de l'entreprise.
+> Adresse confirmée par le propriétaire le 21/12 (celle de la fiche Google). **À envoyer par le client, après la mise en ligne du lot VF-3**, pour que le site affiche la même adresse. SIRET à fournir par le client. **Rien n'est envoyé d'ici.**
 
 Objet : Demande d'inscription à l'annuaire des entreprises d'Orly
 
@@ -41,7 +41,7 @@ Nous souhaitons faire figurer notre entreprise dans l'annuaire des professionnel
 
 - Nom : VF Dépannage
 - Activité : dépannage et remorquage de voitures, utilitaires et motos
-- Adresse : [adresse confirmée par le client]
+- Adresse : 13 rue du 11 Novembre 1918, 94310 Orly
 - Téléphone : 07 43 77 19 99
 - Site : https://vfdepannage.fr/
 - SIRET : [à fournir]
@@ -53,7 +53,7 @@ Cordialement,
 
 ### 3.2 Annuaire d'Ablon-sur-Seine (rubrique « activités de services »)
 
-> **Envoyer seulement si** l'entreprise est réellement implantée à Ablon. Même texte que 3.1, en remplaçant « Orly » par « Ablon-sur-Seine ».
+> **Sans objet** (décision du 21/12 : l'adresse est à Orly). Ne pas inscrire l'entreprise à Ablon : ce serait une citation sans implantation réelle.
 
 ### 3.3 PagesJaunes (fiche existante, depuis l'espace pro du client)
 
@@ -63,7 +63,8 @@ Liste à contrôler :
 - [ ] numéro 07 43 77 19 99 ;
 - [ ] lien vers https://vfdepannage.fr/ ;
 - [ ] aucun horaire d'ouverture inventé (si le formulaire l'exige, n'indiquer que des horaires confirmés par le client) ;
-- [ ] adresse = celle retenue par le pilote.
+- [ ] adresse = 13 rue du 11 Novembre 1918, 94310 Orly (confirmée le 21/12) ;
+- [ ] nom : en attente de la décision du propriétaire (« VF Dépannage » ou « VFdepannage »).
 
 ### 3.4 Garage ou carrossier partenaire (à adapter par partenaire réel)
 
@@ -71,7 +72,7 @@ Objet : Lien entre nos deux sites
 
 Bonjour [Prénom],
 
-Nous vous amenons régulièrement des véhicules remorqués à [commune] [à confirmer par le client]. Pour aider les automobilistes en panne autour de chez vous, accepteriez-vous d'ajouter un lien vers notre site sur votre page [contact / partenaires] ?
+**[À CONFIRMER par le client : ne garder cette phrase que si c'est vrai pour ce garage.]** Nous vous amenons régulièrement des véhicules remorqués à [commune]. Pour aider les automobilistes en panne autour de chez vous, accepteriez-vous d'ajouter un lien vers notre site sur votre page [contact / partenaires] ?
 
 VF Dépannage — dépannage et remorquage, 07 43 77 19 99 — https://vfdepannage.fr/
 
@@ -106,9 +107,12 @@ Cordialement,
 | Cible | Statut | Lien obtenu | Date | Note |
 |---|---|---|---|---|
 | PagesJaunes | À contrôler par le client | — | — | Fiche existante |
-| Annuaire Orly | Brouillon, en attente de décision | — | — | Selon le lieu retenu |
-| Annuaire Ablon | Brouillon, en attente de décision | — | — | Seulement si implantation réelle |
+| Annuaire Orly | Brouillon prêt, adresse confirmée | — | — | À envoyer par le client après mise en ligne de VF-3 ; SIRET à fournir |
+| Annuaire Ablon | Sans objet | — | — | Adresse à Orly (décision du 21/12) |
 | Garages partenaires | Noms à fournir par le client | — | — | — |
 | CCI 94 | Inscription à vérifier | — | — | — |
 
 Distinguer toujours : brouillon / envoyé / accepté / lien en ligne / lien suivi par Google.
+
+
+_Mis à jour le 21/12 après le verdict RV-1 « validé avec réserves » : 3.1 adresse renseignée, 3.2 sans objet, phrase 3.4 à confirmer. Rien n'est envoyé._
