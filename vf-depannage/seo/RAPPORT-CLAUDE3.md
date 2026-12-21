@@ -289,6 +289,15 @@ Pilote, 21/12 à 01h20 : PR #1 « validée avec réserves » par RV-1. Ce lot tr
 
 Corrections suivantes : verdict exact du lot 0 (« validé avec réserves ») dans le LISEZMOI.
 
+**SEO local (demande de la session de supervision, 21/12 vers 12 h 30, citant le propriétaire)** : branche `claude3/vf-local`, commit db09300, `seo/local/DOSSIER-LOCAL.md`. Document seul : aucun compte créé, rien envoyé.
+- Contenu :
+  - fiche NAP unique (nom en attente) ;
+  - dossiers Google (contrôle de la fiche existante), Bing, PagesJaunes (fiche existante), Waze, OSM, Mappy, HERE et TomTom. Apple est bloqué par la consigne du pilote ;
+  - relevé des citations de vfdepannage.com : **aucune trouvée** sur le web public. Google et PagesJaunes sont à contrôler par le propriétaire ;
+  - contrôle curl du futur 301 du .com ;
+  - suite du SEO local avec les 4 requêtes réelles de la Search Console, sans volume mesuré.
+- Le 301 du .com est géré côté Netlify par la supervision, pas par VF-SEO.
+
 ## 6. Décisions (état au 21/12)
 
 Décision 1 : **option (a) retenue par le pilote**. Décision 2 : **remontée au propriétaire**, gel des fiches et des citations.
