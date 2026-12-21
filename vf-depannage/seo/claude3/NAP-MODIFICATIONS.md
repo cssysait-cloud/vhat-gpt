@@ -51,3 +51,20 @@ Décision du propriétaire, transmise par le pilote le 21/12 : la fiche Google e
 
 
 **Rebasé le 21/12 sur `claude3/vf-resync-prod`.** Conflit sur l’accueil, résolu ainsi : le H1, le texte d’accroche, le titre et la description restent ceux de la production. Ce lot n’apporte à l’accueil que le badge, l’adresse et la zone servie dans le JSON-LD. « selon disponibilité » a disparu du compteur de l’accueil, car la production l’avait déjà retiré.
+## Ajout du 21/12 : harmonisation « selon disponibilité » (demandé par RV-1, vague 2)
+
+Ces pages annoncent « 24 h/24 et 7 j/7 ». La restriction « selon disponibilité » les contredisait.
+
+| Fichier | Pages | Avant | Après |
+|---|---|---|---|
+| content.py (FAQ « zone ») | /depannage-94/, /faq/ | Oui, dans les huit départements d’Île-de-France selon disponibilité. Appelez-nous : on vous dit tout de suite si l’on peut venir. | Oui. Nous intervenons à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé. Appelez-nous : le délai et le tarif sont annoncés avant d’intervenir. |
+| content.py (remorquage, « Ce qu’on fait ») | /remorquage/ | Transport dans le 94 et en Île-de-France selon disponibilité. | Transport dans le 94, à Paris et dans toute l’Île-de-France. |
+| content.py (remorquage, FAQ) | /remorquage/ | … dans le Val-de-Marne et en Île-de-France selon disponibilité. | … dans le Val-de-Marne, à Paris ou ailleurs en Île-de-France. |
+
+- L’accueil n’en contient plus : la production l’avait déjà retiré du compteur.
+- Plus aucune page générée ne contient « selon disponibilité ».
+- Il reste une occurrence dans `home.py`, ligne 184. Elle est dans un gabarit d’accueil que le générateur ne rend pas (seul `home.CARDS()` est utilisé). Non modifiée.
+
+**Questions ouvertes pour le propriétaire** (rien n’est changé ici) :
+1. Le nom : « VF Dépannage » sur le site, « VFdepannage » sur la fiche Google.
+2. La phrase de llms.txt « Pas de garage ouvert au public ».
