@@ -25,8 +25,8 @@ Contexte : message de la session de supervision du 21/12, vers 12 h 30, citant l
 | Disponibilité des interventions | 24 h/24, 7 j/7, jusqu'au véhicule immobilisé | Confirmée. **Ce ne sont pas des horaires d'accueil.** |
 | Accueil du public à l'adresse | **Non.** L'équipe se déplace, personne n'est reçu à Orly. | **Décidé par le propriétaire le 22/12.** Fiches en **zone de service** ; adresse **masquée** sur Google. llms.txt reste inchangé. |
 | Description courte (≤ 250 caractères) | VF Dépannage intervient à Paris et dans toute l'Île-de-France, 24 h/24 et 7 j/7, sur le lieu de votre panne : batterie, pneu crevé, panne mécanique, remorquage. Délai et tarif annoncés avant d'intervenir. | Reprend le texte validé le 15/12. Remplacer le nom si besoin. |
-| SIRET, forme juridique, date de création | [À FOURNIR] | Demandés par certains annuaires |
-| Photos | [À FOURNIR] : vraies photos du camion, du plateau, de l'équipe | Pas de photo générique ni d'image du site présentée comme réelle |
+| SIRET, forme juridique, date de création | **Inconnus à ce jour** (propriétaire, 22/12) | Laisser vides. Mentions légales inchangées. |
+| Photos | **Aucune pour l'instant** (propriétaire, 22/12) : fiches sans photo | Pas de photo générique ni d'image du site présentée comme réelle |
 | Avis, note, prix, délai chiffré, agrément | **Ne rien inscrire** | Interdits tant qu'ils ne sont pas prouvés |
 
 **Règle d'or :** une seule fiche par plateforme. Avant toute création, chercher par le téléphone et par le nom si une fiche existe déjà, et la reprendre (revendication) plutôt que d'en créer une deuxième.
@@ -109,14 +109,45 @@ Les intitulés d'écran peuvent différer légèrement de ceux indiqués ici, ca
 
 Pas d'abonnement : Apple Business Connect est gratuit. Refuser toute offre payante d'un tiers.
 
-### 2.3 Waze
+### 2.3 Waze : brouillon final et guide pas à pas pour le propriétaire
 
-- **Point d'attention (22/12) :** un lieu Waze guide les conducteurs jusqu'à l'adresse. Or personne n'est reçu à Orly. Un lieu Waze au 13 rue du 11 Novembre 1918 enverrait donc des clients devant une porte fermée. **Recommandation : ne pas créer de lieu Waze** tant qu'il n'y a pas d'accueil. À confirmer par le pilote, qui garde le feu vert Waze.
-- Si un lieu existe déjà (recherche par « VF Dépannage » et « VFdepannage »), demander sa correction : nom « VF Dépannage », téléphone, site.
-- Étape 2 : s'il n'existe pas, deux voies.
-  - **Ajouter un lieu depuis l'application** (signalement communautaire). Champs : nom, catégorie (dépannage ou remorquage, selon la liste proposée), adresse, téléphone, site.
-  - **Waze Ads**, payant : **hors périmètre** (interdit d'abonnement payant).
-- Ne pas importer automatiquement l'adresse dans Waze sans accord. C'était la consigne du journal du 15/12. Le 21/12, le propriétaire a confirmé l'adresse et demandé une présence sur Waze (relayé par la supervision). **Le feu vert du pilote reste à confirmer** avant d'agir.
+**Feu vert du propriétaire le 22/12** (relayé par la supervision) : « l'adresse, tu mets celle d'Orly, celle qui est sur la fiche Google My Business, et la zone de service, tu mets toute l'Île-de-France. »
+
+Le compte Waze et l'envoi sont faits **par le propriétaire**. Rien n'est créé ni envoyé par l'équipe SEO.
+
+Ensuite, dans l'ordre : **Google** (§2.1), **PagesJaunes** (§2.5), **Apple** (§2.2).
+
+**Fiche à saisir**
+
+| Champ | Valeur |
+|---|---|
+| Nom | VF Dépannage |
+| Catégorie | La plus proche de « dépannage » ou « remorquage » dans la liste Waze. Sans équivalent, choisir « Garage / service automobile » |
+| Adresse | 13 rue du 11 Novembre 1918, 94310 Orly (celle de la fiche Google) |
+| Zone de service | Toute l'Île-de-France. Si Waze n'a pas de champ dédié, l'écrire dans la description |
+| Téléphone | 07 43 77 19 99 (+33 7 43 77 19 99) |
+| Site web | https://vfdepannage.fr/ |
+| Horaires | 24 h/24, 7 j/7 (demandé par le propriétaire pour Waze) |
+| Description | Dépannage et remorquage auto, utilitaire et moto, 24 h/24 et 7 j/7, dans toute l'Île-de-France. L'équipe se déplace jusqu'au véhicule : pas d'accueil du public à l'adresse. |
+| Photo | **Aucune.** Le propriétaire n'a pas encore de photos (22/12). N'en ajouter aucune, et surtout pas une image du site ou une image générique |
+
+La phrase « pas d'accueil du public » reste dans la description. Le lieu Waze guide les conducteurs jusqu'à Orly : elle évite qu'un client s'y rende pour être reçu.
+
+**Pas à pas**
+
+La voie conseillée est l'éditeur de carte Waze, sur ordinateur. Il ne demande pas de photo, contrairement à l'ajout depuis l'application. Les intitulés d'écran peuvent varier légèrement.
+
+1. Sur un ordinateur, ouvrir **waze.com/editor** et se connecter avec le compte Waze du propriétaire. Le créer si besoin : gratuit, avec un compte Google ou une adresse e-mail.
+2. Dans la barre de recherche de l'éditeur, taper « 13 rue du 11 Novembre 1918, Orly » et zoomer sur le bâtiment.
+3. **Vérifier qu'aucun lieu n'existe déjà** :
+   - chercher aussi « VF Dépannage » et « VFdepannage » ;
+   - si un lieu existe, le sélectionner et corriger ses champs, sans en créer un second.
+4. Sinon, utiliser le menu d'ajout de **lieu** (« Place »), de type **point**, et poser le point sur le bâtiment, à l'adresse exacte.
+5. Remplir les champs du tableau ci-dessus : nom, catégorie, adresse, téléphone, site, horaires « 24 h/24 » tous les jours, description.
+6. **Enregistrer.** Le bouton se trouve en haut de l'éditeur. Pour un nouvel éditeur, la modification passe d'abord en **validation** par la communauté Waze : elle n'apparaît pas tout de suite dans l'application.
+7. Quelques jours plus tard, chercher « VF Dépannage » dans l'application Waze. Noter dans le journal la date et ce qui s'affiche, sans parler d'« indexé » ou de « visible » avant de l'avoir vu.
+
+**Hors périmètre** : Waze Ads, qui est payant.
 
 ### 2.4 Bing Places for Business
 
