@@ -228,7 +228,7 @@ def footer():
 <div class="wrap ftr__in">
 <div class="ftr__brand">
 <a class="brand" href="/">{mark(44, bg="#FFB21E", fg="#0B1626", beacon=None)}<span>VF Dépannage</span></a>
-<address>Dépannage et remorquage auto, utilitaire et moto.<br>13 rue du 11 Novembre 1918,&nbsp;94310 Orly.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
+<address>Dépannage et remorquage auto, utilitaire et moto, à Paris et dans toute l’Île-de-France.<br>Siège&nbsp;: 13 rue du 11 Novembre 1918,&nbsp;94310 Orly, sans accueil du public&nbsp;: l’équipe se déplace jusqu’au véhicule.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
 </div>
 <div class="ftr__col"><h2>Services</h2><ul>{svc}</ul></div>
 <div class="ftr__col"><h2>Infos</h2><ul>{info}</ul></div>
@@ -252,9 +252,9 @@ def page(path, title, desc, body, ld=None, cur=''):
 
 ORG = {"@context": "https://schema.org", "@type": "AutomotiveBusiness", "@id": SITE + "/#entreprise", "name": "VF Dépannage",
        "url": SITE + "/", "telephone": TEL, "image": SITE + "/img/partage.jpg", "logo": SITE + "/favicon.svg",
-       "description": "Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé.",
-       "address": {"@type": "PostalAddress", "streetAddress": "13 rue du 11 Novembre 1918", "addressLocality": "Orly", "postalCode": "94310", "addressRegion": "Île-de-France", "addressCountry": "FR"},
+       "description": "Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé. Pas d’accueil du public : l’équipe se déplace.",
        "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
+       "address": {"@type": "PostalAddress", "streetAddress": "13 rue du 11 Novembre 1918", "addressLocality": "Orly", "postalCode": "94310", "addressRegion": "Île-de-France", "addressCountry": "FR"},
        "sameAs": [WA]}
 def ld_service(name, area, path):
     return {"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Dépannage et remorquage automobile",
@@ -555,7 +555,7 @@ def legal_page():
     HOST = HOST_PREVIEW if PREVIEW else HOST_PROD
     body = f'''<section class="hero phero" aria-labelledby="titre"><div class="wrap phero__grid"><div class="phero__text">{crumbs(cr)}<h1 class="phero__title split" id="titre">Mentions légales.</h1></div></div></section>
 <section class="wrap sec sec--b legal">
-<h2>Éditeur du site</h2><p>VF Dépannage — forme juridique&nbsp;: {T}. SIRET&nbsp;: {T}. Adresse du siège&nbsp;: {T}. Adresse de l’établissement&nbsp;: 13&nbsp;rue du 11&nbsp;Novembre 1918, 94310&nbsp;Orly. Téléphone&nbsp;: {TEL_H}. Responsable de la publication&nbsp;: {T}.</p>
+<h2>Éditeur du site</h2><p>VF Dépannage — forme juridique&nbsp;: {T}. SIRET&nbsp;: {T}. Adresse du siège&nbsp;: 13&nbsp;rue du 11&nbsp;Novembre 1918, 94310&nbsp;Orly (sans accueil du public). Téléphone&nbsp;: {TEL_H}. Responsable de la publication&nbsp;: {T}.</p>
 <h2>Hébergement</h2><p>{HOST}</p>
 <h2>Données personnelles</h2><p>Ce site ne comporte aucun formulaire qui enregistre vos données et ne dépose aucun cookie publicitaire. Lorsque vous nous appelez ou nous écrivez sur WhatsApp, les informations que vous nous donnez (position, véhicule, description de la panne) servent uniquement à organiser l’intervention.</p><p>Vous pouvez demander l’accès, la rectification ou la suppression de ces informations en nous contactant au {TEL_H}. Vous pouvez aussi saisir la CNIL (cnil.fr).</p>
 <h2 id="cookies">Cookies et mesure d’audience</h2><p>Avec votre accord, le site utilise Google Tag Manager et Google Analytics pour mesurer sa fréquentation (pages vues, provenance des visites, clics sur «&nbsp;Appeler&nbsp;» et «&nbsp;WhatsApp&nbsp;»). Sans accord, aucun cookie de mesure n’est déposé. Votre choix est conservé sur votre appareil et peut être modifié à tout moment avec le lien «&nbsp;Cookies&nbsp;» en bas de page. Aucun cookie publicitaire n’est utilisé.</p>
