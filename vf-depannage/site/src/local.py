@@ -90,4 +90,61 @@ LOCAL = {
     ("Transports.",
      "Métro 8 (École vétérinaire de Maisons-Alfort, Maisons-Alfort – Stade, Maisons-Alfort – Les Juilliottes) et RER D (Maisons-Alfort–Alfortville, Le Vert de Maisons). L’École vétérinaire est le terminus de nombreuses lignes de bus, un repère pratique."),
 ],
+
+# --- Ajout du 21/12/2026 (lot on-page) : communes les moins uniques.
+# Source : articles Wikipédia FR des communes, texte brut consulté le 21/12/2026 (voir seo/claude3/SOURCES-COMMUNES.md).
+'Bry-sur-Marne': [
+    ("Autoroute, RER et pont.",
+     "Bry est reliée à l’autoroute A4 et desservie par la gare RER A de Bry-sur-Marne. Le pont de Bry franchit la Marne vers Le Perreux-sur-Marne et Nogent-sur-Marne. Si vous êtes près de l’un de ces repères, dites-le en premier."),
+    ("Pour situer votre position.",
+     "La Grande Rue, rue commerçante du centre, et la mairie sont les repères les plus simples. Sur l’A4, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de l’autoroute, appelez-nous."),
+],
+'Villiers-sur-Marne': [
+    ("L’A4 au nord et à l’ouest.",
+     "L’autoroute A4 relie la commune à Paris et dessert le nord et l’ouest de la ville. Sur l’A4, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de l’autoroute, appelez-nous."),
+    ("Repères en ville.",
+     "La gare de Villiers-sur-Marne – Le Plessis-Trévise, sur le RER E, place Pierre-Semard, et le centre commercial des Armoiries sont des repères simples à donner."),
+],
+'Chennevières-sur-Marne': [
+    ("Une commune sans gare.",
+     "La gare la plus proche est La Varenne – Chennevières, sur le RER A, située à Saint-Maur-des-Fossés. Le nom de l’arrêt de bus le plus proche reste un bon repère à nous donner."),
+    ("Côté Marne ou côté plateau ?",
+     "Le pont de Chennevières franchit la Marne vers Saint-Maur-des-Fossés. Dites-nous si vous êtes en bas, près de la Marne et du pont, ou en haut, côté Bois-l’Abbé."),
+],
+'Joinville-le-Pont': [
+    ("Le pont de Joinville.",
+     "La RD 4, l’ancienne N4, traverse la ville d’est en ouest et franchit la Marne par le pont de Joinville, qui prend appui sur l’île Fanac. En cas de panne sur le pont, sortez du véhicule côté trottoir avant d’appeler."),
+    ("Polangis, Palissy, centre.",
+     "À Joinville-le-Bas, l’avenue du Général-Gallieni sépare les quartiers de Polangis et de Palissy. Donnez le quartier et le côté du pont où vous êtes. La gare RER A de Joinville-le-Pont est un autre repère."),
+],
+'Le Perreux-sur-Marne': [
+    ("Les grands axes autour de la ville.",
+     "La RN 34 traverse le nord de la ville en 2×2 voies. L’A86 passe à l’ouest, en tunnel : on y accède à Fontenay-sous-Bois ou au pont de Nogent. L’A4 ne dessert pas directement la ville : ses échangeurs les plus proches sont au pont de Nogent et à la fourchette de Bry, à Champigny-sur-Marne."),
+    ("Trois gares à proximité.",
+     "La gare de Nogent – Le Perreux (RER E) est la principale. Celle de Neuilly-Plaisance est proche du quartier des Joncs-Marins, au nord-est, et celle de Val de Fontenay est proche des limites nord-ouest. Si vous êtes en limite de commune, dites-le."),
+],
+'Marolles-en-Brie': [
+    ("La RN 19 et la forêt.",
+     "La RN 19, qui relie Paris à Troyes, est la principale route de la commune. Le village est entouré d’espaces boisés : le domaine de Grosbois à l’ouest, la forêt Notre-Dame au nord et à l’est. Au sud, la vallée du Réveillon accueille un golf."),
+    ("Sur une route boisée.",
+     "Si vous êtes arrêté hors du village, donnez le dernier carrefour ou panneau que vous avez passé, et le sens dans lequel vous rouliez. Mettez-vous en sécurité derrière la glissière ou sur le bas-côté avant d’appeler."),
+],
+'Mandres-les-Roses': [
+    ("Une commune encore rurale.",
+     "Sur le plateau de Brie, Mandres-les-Roses est encore rurale aux deux tiers, entre Boissy-Saint-Léger et les plaines de Seine-et-Marne. Hors du village, donnez le nom du chemin ou un repère connu, comme la ferme des Tours Grises ou l’église Saint-Thibault."),
+    ("Pas de gare sur place.",
+     "Mandres a eu sa gare, ouverte en 1876 et fermée en 1953 : il n’y a plus de train dans la commune. Si vous devez repartir en transports en commun, dites-le dès l’appel."),
+],
+'Périgny': [
+    ("Aux limites de trois départements.",
+     "Périgny domine une boucle de l’Yerres et touche l’Essonne au sud et la Seine-et-Marne à l’est. Si vous êtes près de ces limites, donnez la rue exacte ou un repère : c’est ce qui permet de vous trouver sans détour."),
+    ("Le long de la Rigaude.",
+     "Petite commune d’environ 2 500 habitants, à une trentaine de kilomètres au sud-est de Paris, Périgny est arrosée par la Rigaude. Hors du village, dites-nous par quelle route vous êtes arrivé et le dernier croisement passé."),
+],
+'Santeny': [
+    ("Sur la RN 19, près de la Francilienne.",
+     "Santeny est traversée par la RN 19 et se trouve à deux kilomètres de la Francilienne (N104). Sur la Francilienne, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de la voie rapide, appelez-nous."),
+    ("Forêt et rivière.",
+     "La forêt Notre-Dame borde la commune au nord, et le Réveillon la traverse. Sur une route boisée, donnez le dernier panneau ou carrefour passé et votre sens de circulation."),
+],
 }

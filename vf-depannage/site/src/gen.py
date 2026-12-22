@@ -433,7 +433,7 @@ def commune_page(c):
 {safety(orly=c == 'Orly')}
 {faq_block(faq, f'Questions sur {c}.', 't-faq')}'''
     title = f'Dépannage auto {a_c(c)} ({cp}) | VF Dépannage'
-    if len(title) > 62: title = f'Dépannage {a_c(c)} ({cp}) | VF Dépannage'
+    if len(title) > 60: title = f'Dépannage {a_c(c)} ({cp}) | VF Dépannage'
     desc = f'Batterie, pneu crevé, panne ou remorquage {a_c(c)} ({cp})&nbsp;: on fait le point avec vous, délai et tarif annoncés avant d’intervenir.'.replace('&nbsp;', ' ')
     page(url(c), title, desc, body, [ld_service(f'Dépannage auto {a_c(c)}', {"@type": "City", "name": c, "postalCode": cp}, url(c)), ld_crumbs(cr), ld_faq(faq)])
 
