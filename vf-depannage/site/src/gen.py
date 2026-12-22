@@ -35,6 +35,23 @@ FN = {'camion': 'depanneuse-plateau-val-de-marne', 'arrimage': 'sangle-arrimage-
       'batterie': 'depannage-batterie-a-plat', 'pneu': 'pneu-creve-changement-roue',
       'panne': 'voiture-en-panne-depannage', 'remorquage': 'remorquage-voiture-plateau'}
 WIDTHS = (640, 960, 1280)
+
+def build_icons():
+    """Favicons PNG et ICO tirés du logo (img-src/logo-carre-512.png, rendu exact de favicon.svg sans arrondi)."""
+    from PIL import Image, ImageDraw
+    src = Image.open(os.path.join(VF, 'img-src', 'logo-carre-512.png')).convert('RGBA')
+    def arrondi(size):
+        big = 4 * size
+        im = src.resize((big, big), Image.LANCZOS)
+        m = Image.new('L', (big, big), 0)
+        ImageDraw.Draw(m).rounded_rectangle((0, 0, big - 1, big - 1), radius=round(big * 0.24), fill=255)
+        im.putalpha(m)
+        return im.resize((size, size), Image.LANCZOS)
+    arrondi(48).save(DIST + 'favicon-48.png', optimize=True)
+    # iOS applique son propre masque arrondi : icône pleine, sans transparence.
+    src.convert('RGB').resize((180, 180), Image.LANCZOS).save(DIST + 'apple-touch-icon.png', optimize=True)
+    arrondi(48).save(DIST + 'favicon.ico', sizes=[(16, 16), (32, 32), (48, 48)])
+
 def build_images():
     os.makedirs(DIST + 'img', exist_ok=True)
     for k, f in IMGS.items():
@@ -113,7 +130,10 @@ def head(path, title, desc, ld=None, og='/img/partage.jpg'):
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR"><meta property="og:site_name" content="VF Dépannage">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{SITE}{path}"><meta property="og:image" content="{SITE}{og}">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="/fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/funnel-sans.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/site.css?v={VER}">
@@ -595,6 +615,7 @@ def main():
          'geist-mono': 'fontsource-variable-geist-mono-5.3.1/package/files/geist-mono-latin-wght-normal.woff2'}
     for k, v in F.items(): shutil.copy(os.path.join(VF, 'fonts', f'{k}.woff2'), DIST + f'fonts/{k}.woff2')
     open(DIST + 'favicon.svg', 'w').write(mark(64, bg="#FFB21E", fg="#0B1626", beacon=None).replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1))
+    build_icons()
     build_images()
     home()
     for i in range(4): service_page(i)
