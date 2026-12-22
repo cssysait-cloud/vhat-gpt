@@ -145,7 +145,7 @@ LOCAL = {
     ("Sur la RN 19, près de la Francilienne.",
      "Santeny est traversée par la RN 19 et se trouve à deux kilomètres de la Francilienne (N104). Sur la Francilienne, suivez la signalisation et utilisez une borne d’appel d’urgence si elle est accessible sans risque. Une fois arrêté en sécurité hors de la voie rapide, appelez-nous."),
     ("Forêt et rivière.",
-     "La forêt Notre-Dame borde la commune au nord, et le Réveillon la traverse. Sur une route boisée, donnez le dernier panneau ou carrefour passé et votre sens de circulation."),
+     "La forêt Notre-Dame borde la commune au nord, et le Réveillon la traverse. Entre deux bois, le dernier panneau croisé et votre sens de circulation nous situent mieux qu’une adresse."),
 ],
 
 # --- Ajout du 21/12/2026 (lot on-page 2) : 27 communes sans contenu local.
@@ -223,8 +223,10 @@ LOCAL = {
      "À l’ouest, la RD 920, l’ancienne nationale 20, arrive de la porte d’Orléans. À l’est, l’A6 dessert la commune par ses deux branches : l’A6a depuis la porte d’Orléans et l’A6b depuis la porte d’Italie. Le tram T7 s’arrête à Domaine Chérioux, à une cinquantaine de mètres de la limite de la commune."),
 ],
 'Fresnes': [
-    ("Nommez la résidence.",
-     "Fresnes compte plusieurs grands ensembles : le Clos La Garenne, le Val de Bièvre et Maurice Ténine au centre-ville ; les Thibaudes, Toit & Joie, la Sablonière, la Cerisaie et les Gémeaux au sud ; la Peupleraie et les Anémones à l’ouest. Si votre véhicule est dans l’une de ces résidences, donnez son nom et l’accès au parking."),
+    ("A6, A86 et RN 186.",
+     "Fresnes est desservie par l’A6, avec son échangeur avec l’A10, et par la sortie Fresnes de l’A86. La RN 186 la traverse aussi. Depuis Paris, la N20 mène de la porte d’Orléans au carrefour de la Croix de Berny, d’où l’on rejoint le centre-ville."),
+    ("La Bièvre à l’air libre.",
+     "La Bièvre coule de nouveau à ciel ouvert depuis 2003, sur 200 mètres, dans le parc des Prés de la Bièvre. Le ru de Rungis traverse aussi la commune. Près du parc, donnez la rue la plus proche plutôt que le nom du parc."),
 ],
 'Chevilly-Larue': [
     ("Le TVM et le T7.",
@@ -269,15 +271,15 @@ LOCAL = {
      "Villecresnes est traversée par la RN 19 et la D253, et se trouve près de la Francilienne (N104). La commune n’a pas de gare : les plus proches du centre-ville sont Boissy-Saint-Léger, Yerres et Brunoy."),
 ],
 'Boissy-Saint-Léger': [
-    ("Au bout du RER A, sur la RN 19.",
-     "Boissy est sur la RN 19, et sa gare est le terminus de la branche du RER A. Comme repères, le château de Grosbois, le château du Piple, l’église Saint-Léger et le lycée Bernard-Palissy sont des repères simples à donner. La ville porte aussi le titre de « capitale des orchidées », grâce aux serres Vacherot et Lecoufle."),
+    ("Sur la RN 19, avec sa gare RER A.",
+     "Boissy est sur la RN 19 et dispose d’une gare sur la ligne A du RER. Comme repères, le château de Grosbois, le château du Piple, l’église Saint-Léger et le lycée Bernard-Palissy sont des repères simples à donner. La ville porte aussi le titre de « capitale des orchidées », grâce aux serres Vacherot et Lecoufle."),
 ],
 'La Queue-en-Brie': [
-    ("Un village fait de hameaux.",
-     "La ville s’est construite en absorbant les hameaux autour du vieux village. Ses quartiers portent encore leurs noms : le Vieux-Village, la Pierre Lais, les Marnières, le centre-ville, les Bordes, le bois des Friches, les Ormoies, le Val Fleuri, les Violettes, le Chemin Vert. Au sud, la RD 4, l’ancienne nationale 4, est l’axe historique de la commune."),
+    ("Un vieux village et ses écarts.",
+     "Comme beaucoup de villes d’origine médiévale, La Queue-en-Brie s’est développée en absorbant peu à peu les écarts voisins du vieux village. Ses quartiers portent encore leurs noms : le Vieux-Village, la Pierre Lais, les Marnières, le centre-ville, les Bordes, le bois des Friches, les Ormoies, le Val Fleuri, les Violettes, le Chemin Vert. Au sud, la RD 4, l’ancienne nationale 4, est l’axe historique de la commune."),
 ],
 'Le Plessis-Trévise': [
-    ("Trois accès selon d’où vous venez.",
+    ("Trois accès à la commune.",
      "Par le nord, depuis l’A4, prenez l’accès Noisy-le-Grand, Villiers-sur-Marne, Le Plessis-Trévise. Par le sud, depuis la N4, suivez la direction Le Plessis-Trévise au centre commercial Pince-Vent. Par l’est, depuis la Francilienne (N104), prenez la sortie Pontault-Combault gare. Une partie du bois Saint-Martin est sur la commune."),
 ],
 'Noiseau': [

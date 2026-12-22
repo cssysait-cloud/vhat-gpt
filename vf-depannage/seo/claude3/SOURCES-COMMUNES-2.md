@@ -85,3 +85,12 @@
 
 ## Retour arrière
 Le lot n'est pas en ligne. Pour l'abandonner : `git checkout 0a0c453 -- site/src/local.py`.
+
+## Corrections après RV-1 (22/12)
+1. **Fresnes.** La liste des résidences est retirée, car elle venait d'une section Wikipédia marquée « à sourcer ». Elle est remplacée par deux faits de l'article :
+   - les accès routiers : A6 et échangeur A10, sortie Fresnes de l'A86, RN 186, N20 par la Croix de Berny ;
+   - la Bièvre remise à l'air libre en 2003 sur 200 m dans le parc des Prés de la Bièvre, et le ru de Rungis.
+2. **Le Plessis-Trévise.** Le titre devient « Trois accès à la commune. »
+3. **Santeny.** La phrase « route boisée », qui reprenait celle de Marolles, est reformulée.
+4. **Boissy-Saint-Léger.** Le mot « terminus » est retiré, car l'article dit seulement que la commune a une gare sur la ligne A du RER. À noter : la fiche commune de `communes.py` contient encore « RER A (terminus Boissy-Saint-Léger) ». C'est un contenu antérieur, hors de ce lot.
+5. **La Queue-en-Brie.** « Hameaux » devient « écarts », le mot de la source : « s'est développée en absorbant au fil du temps les écarts avoisinants le vieux-village ».
