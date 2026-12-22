@@ -18,7 +18,7 @@ Cibles écartées : annuaires génériques sans contrôle éditorial, échanges 
 
 ## 2. Ordre recommandé
 
-1. **Lieu tranché (21/12)** : le propriétaire confirme l'adresse de la fiche Google, 13 rue du 11 Novembre 1918, 94310 Orly. Le site est aligné par le lot VF-3, pas encore en ligne. **Reste ouvert : le nom exact** (« VF Dépannage » sur le site, « VFdepannage » sur Google). En attendant, les brouillons utilisent « VF Dépannage » (NAP figé).
+1. **Lieu tranché (21/12)** : le propriétaire confirme l'adresse de la fiche Google, 13 rue du 11 Novembre 1918, 94310 Orly. Le site est aligné par le lot VF-3, pas encore en ligne. **Nom tranché (22/12)** : « VF Dépannage » partout. **Pas d'accueil du public** à Orly : l'équipe se déplace, les fiches sont en zone de service et l'adresse est masquée sur Google.
 2. PagesJaunes (fiche existante) : vérifier le nom, le numéro et le lien vers le site, sans créer de seconde fiche.
 3. Annuaire municipal d'Orly. Ablon est sans objet.
 4. Garages et carrossiers partenaires réels (le client doit fournir les noms).
@@ -63,8 +63,8 @@ Liste à contrôler :
 - [ ] numéro 07 43 77 19 99 ;
 - [ ] lien vers https://vfdepannage.fr/ ;
 - [ ] aucun horaire d'ouverture inventé (si le formulaire l'exige, n'indiquer que des horaires confirmés par le client) ;
-- [ ] adresse = 13 rue du 11 Novembre 1918, 94310 Orly (confirmée le 21/12) ;
-- [ ] nom : en attente de la décision du propriétaire (« VF Dépannage » ou « VFdepannage »).
+- [ ] adresse = 13 rue du 11 Novembre 1918, 94310 Orly (confirmée le 21/12). Personne n'y est reçu : si l'espace pro permet de la masquer ou d'indiquer « se déplace chez le client », l'activer ;
+- [x] nom « VF Dépannage » : décidé le 22/12, déjà affiché ainsi sur PagesJaunes.
 
 ### 3.4 Garage ou carrossier partenaire (à adapter par partenaire réel)
 
