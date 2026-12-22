@@ -228,7 +228,7 @@ def footer():
 <div class="wrap ftr__in">
 <div class="ftr__brand">
 <a class="brand" href="/">{mark(44, bg="#FFB21E", fg="#0B1626", beacon=None)}<span>VF Dépannage</span></a>
-<address>Dépannage et remorquage auto, utilitaire et moto.<br>13 rue du 11 Novembre 1918,&nbsp;94310 Orly.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
+<address>Dépannage et remorquage auto, utilitaire et moto, à Paris et dans toute l’Île-de-France.<br>Adresse&nbsp;: 13 rue du 11 Novembre 1918,&nbsp;94310 Orly, sans accueil du public&nbsp;: l’équipe se déplace jusqu’au véhicule.<br><a href="tel:{TEL}">{TEL_H}</a> · <a href="{WA}">WhatsApp</a></address>
 </div>
 <div class="ftr__col"><h2>Services</h2><ul>{svc}</ul></div>
 <div class="ftr__col"><h2>Infos</h2><ul>{info}</ul></div>
@@ -252,9 +252,9 @@ def page(path, title, desc, body, ld=None, cur=''):
 
 ORG = {"@context": "https://schema.org", "@type": "AutomotiveBusiness", "@id": SITE + "/#entreprise", "name": "VF Dépannage",
        "url": SITE + "/", "telephone": TEL, "image": SITE + "/img/partage.jpg", "logo": SITE + "/favicon.svg",
-       "description": "Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé.",
-       "address": {"@type": "PostalAddress", "streetAddress": "13 rue du 11 Novembre 1918", "addressLocality": "Orly", "postalCode": "94310", "addressRegion": "Île-de-France", "addressCountry": "FR"},
+       "description": "Dépannage et remorquage auto, utilitaire et moto à Paris et dans toute l’Île-de-France, 24 h/24 et 7 j/7, jusqu’au véhicule immobilisé. Pas d’accueil du public : l’équipe se déplace.",
        "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
+       "address": {"@type": "PostalAddress", "streetAddress": "13 rue du 11 Novembre 1918", "addressLocality": "Orly", "postalCode": "94310", "addressRegion": "Île-de-France", "addressCountry": "FR"},
        "sameAs": [WA]}
 def ld_service(name, area, path):
     return {"@context": "https://schema.org", "@type": "Service", "name": name, "serviceType": "Dépannage et remorquage automobile",
