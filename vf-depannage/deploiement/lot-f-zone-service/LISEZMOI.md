@@ -5,13 +5,15 @@
 
 ## Ce qui change (58 pages HTML, rien d'autre)
 
+**Mise à jour du 22/12.** Le propriétaire confirme en direct qu'Orly est le **siège**. Le pied de page dit donc « Siège : … ». Les mentions légales renseignent « Adresse du siège ».
+
 1. **Pied de page**, dans les 58 pages.
 
    Avant :
    > Dépannage et remorquage auto, utilitaire et moto.<br>13 rue du 11 Novembre 1918, 94310 Orly.
 
    Après :
-   > Dépannage et remorquage auto, utilitaire et moto, à Paris et dans toute l'Île-de-France.<br>Adresse : 13 rue du 11 Novembre 1918, 94310 Orly, sans accueil du public : l'équipe se déplace jusqu'au véhicule.
+   > Dépannage et remorquage auto, utilitaire et moto, à Paris et dans toute l'Île-de-France.<br>Siège : 13 rue du 11 Novembre 1918, 94310 Orly, sans accueil du public : l'équipe se déplace jusqu'au véhicule.
 
 2. **JSON-LD `AutomotiveBusiness`**, sur les 2 pages qui le portent (accueil et contact).
    - L'adresse est conservée, car elle est vraie.
@@ -26,7 +28,10 @@
    - robots.txt, sitemap.xml, llms.txt (sa phrase « Pas de garage ouvert au public » est jugée juste) ;
    - GTM et Consent Mode.
 
-**Mot « siège » non employé.** Le pilote proposait « adresse du siège ». Les mentions légales laissent l'adresse du siège à compléter et désignent Orly comme « adresse de l'établissement ». Écrire « siège » serait donc une affirmation juridique non confirmée. Le lot écrit seulement « Adresse ». Si le propriétaire confirme qu'Orly est le siège, il suffit de remplacer ce mot dans `gen.py` (fonction `footer`) et de régénérer le lot.
+4. **Mentions légales**, sur 1 page.
+   - « Adresse du siège : à compléter » devient « 13 rue du 11 Novembre 1918, 94310 Orly (sans accueil du public) ».
+   - La ligne « Adresse de l'établissement », devenue redondante, est retirée.
+   - La forme juridique et le SIRET restent « à compléter » : ils sont inconnus à ce jour.
 
 ## Envoi (par le pilote, après RV-1)
 - Envoyer `fichiers/` : 58 fichiers.
@@ -39,6 +44,14 @@
 
 ## Retour arrière
 Renvoyer `retour/` : les 58 pages dans l'état du lot D.
+
+## Ordre d'envoi décidé par le propriétaire (22/12)
+1. **F** (ce lot).
+2. **E** (favicon).
+3. **On-page 1**.
+4. **On-page 2**.
+
+Chaque lot suivant sera **régénéré** à partir de l'état servi juste avant lui.
 
 ## Empilement avec les autres lots en attente
 Ce lot, le lot E (favicon, `claude3/vf-favicon`) et les lots on-page 1 et 2 modifient tous les 58 pages HTML. Chaque lot a été préparé à partir de l'état du lot D.
