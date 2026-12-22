@@ -87,18 +87,14 @@ Les intitulés d'écran peuvent différer légèrement de ceux indiqués ici, ca
 | Site web | https://vfdepannage.fr/ | **Validé.** Jamais vfdepannage.com |
 | Catégorie | Dépannage ou remorquage, selon la liste proposée par Apple | Choisir l'intitulé le plus proche, sans en inventer |
 | Description | VF Dépannage intervient à Paris et dans toute l'Île-de-France, 24 h/24 et 7 j/7, sur le lieu de votre panne : batterie, pneu crevé, panne mécanique, remorquage. Délai et tarif annoncés avant d'intervenir. | Texte validé le 15/12. Il décrit les **interventions**, pas des horaires d'accueil |
-| Nom | **[EN ATTENTE]** voir plus bas | — |
+| Nom | **VF Dépannage** (avec espace et accent, sans ville ni mot-clé) | **Validé** le 22/12 (propriétaire, relayé par le pilote et la supervision) |
 | Horaires | **[EN ATTENTE]** voir plus bas | — |
 | Photos | Seulement de vraies photos : camion, plateau, équipe | **[EN ATTENTE]** Aucune image générique |
 | Avis, note, prix, délai chiffré, agrément | **Rien** | Interdit |
 
 **Champs en attente : ne pas les remplir au hasard**
-- **Nom exact.**
-  - La supervision a relayé le 22/12 « VF Dépannage » (avec espace et accent).
-  - Le propriétaire le **confirme au moment de la saisie**. Il écrit le nom exactement comme sur le site et sur PagesJaunes, sans ajout de ville ni de mots-clés.
-- **Accueil du public et adresse affichée.**
-  - La supervision a relayé le 22/12 qu'il n'y a pas d'accueil à Orly et que l'équipe se déplace.
-  - Si c'est bien le cas, chercher dans le formulaire l'option qui masque l'adresse ou déclare une zone de service.
+- **Adresse affichée.** Il n'y a pas d'accueil du public à Orly (décision du 22/12) : la fiche est **en zone de service**.
+  - Chercher l'option qui **masque l'adresse** ou qui déclare une zone de service : Paris et Île-de-France.
   - Si Apple n'en propose pas, **ne pas publier** la fiche et le signaler à la supervision : une adresse affichée ferait venir des clients devant une porte fermée.
 - **Horaires.**
   - **Ne pas saisir « 24 h/24 » comme horaires d'ouverture** sans la confirmation explicite du propriétaire. Le 24 h/24 concerne les interventions, pas un accueil.
