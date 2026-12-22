@@ -1,6 +1,6 @@
 # Lot F : adresse d'Orly présentée sans accueil du public (préparé le 22/12, **non exécuté**)
 
-- **Branche** : `claude3/vf-zone-service`, partie de `73216f4`. C'est l'état du lot D actuellement en production : SHA identiques vérifiés le 22/12 sur /, /depannage-orly/, /remorquage/ et /contact/.
+- **Branche** : `claude3/vf-zone-service`. Mise à jour du 22/12 : la branche est reconstruite sur **l'état en ligne après le lot on-page 1** (0a0c453, envoyé par le pilote vers 09 h 55 UTC). `retour/` est donc la production actuelle. Vérification : SHA identiques entre la construction de 0a0c453 et la production pour /depannage-santeny/ et /depannage-joinville-le-pont/. Les 10 pages communes du lot 1 gardent leur nouveau texte dans ce lot.
 - **Origine** : décision du propriétaire du 22/12, relayée par le pilote. Il n'y a pas d'accueil du public à Orly : l'entreprise intervient en zone de service.
 
 ## Ce qui change (58 pages HTML, rien d'autre)
