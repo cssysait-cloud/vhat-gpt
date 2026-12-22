@@ -1,3 +1,11 @@
+# ⛔ NE PAS ENVOYER
+
+Ce lot est **remplacé** :
+- le lot F est remplacé par le lot G (`claude3/vf-zone-service-2`, a4ef17d, en ligne depuis le 22/12) ;
+- le lot E est remplacé par le lot E2 (`claude3/vf-favicon-2`).
+
+Il a été construit sur un état antérieur. L'envoyer effacerait les textes des communes, ajoutés par les lots on-page 1 et 2.
+
 # Lot F : adresse d'Orly présentée sans accueil du public (préparé le 22/12, **non exécuté**)
 
 - **Branche** : `claude3/vf-zone-service`. Mise à jour du 22/12 : la branche est reconstruite sur **l'état en ligne après le lot on-page 1** (0a0c453, envoyé par le pilote vers 09 h 55 UTC). `retour/` est donc la production actuelle. Vérification : SHA identiques entre la construction de 0a0c453 et la production pour /depannage-santeny/ et /depannage-joinville-le-pont/. Les 10 pages communes du lot 1 gardent leur nouveau texte dans ce lot.
