@@ -57,26 +57,61 @@ Le propriétaire confirme que la fiche est exacte. **Ne rien créer ; ne pas dup
 - [ ] Description : le texte de la fiche NAP, si la précédente modification n'est plus en attente (une seule modification à la fois, voir JOURNAL du 15/12).
 - [ ] **Nom → « VF Dépannage »** (décision du 22/12). Une modification de nom peut relancer une validation par Google : la faire **seule**, quand aucune autre modification n'est en attente, et ne rien changer d'autre le même jour.
 
-### 2.2 Apple Plans (Apple Business Connect) — brouillon, rien n'est soumis
+### 2.2 Apple Plans (Apple Business Connect) : guide pas à pas pour le propriétaire
 
-Mise à jour du 22/12. Le propriétaire confirme qu'**il n'a ni compte Apple Business Connect, ni fiche Apple**. Il s'agit donc d'une **fiche neuve**. Le propriétaire crée lui-même le compte : rien n'est créé d'ici.
+Mise à jour du 22/12. Le propriétaire n'a **ni compte Apple Business Connect, ni fiche Apple Plans** pour VF Dépannage. Il crée la fiche **lui-même**, en suivant ce guide. **Rien n'est créé ni envoyé par l'équipe SEO.**
 
-Démarche, faite par le propriétaire avec son identifiant Apple sur businessconnect.apple.com :
-1. Créer le compte Apple Business Connect au nom de l'entreprise, avec l'identifiant Apple du propriétaire.
-   - Avant d'ajouter le lieu, refaire une recherche rapide dans Plans (par le nom et le 07 43 77 19 99). Si un lieu apparaît malgré tout, le revendiquer plutôt que d'en créer un second.
-   - Sinon, choisir « Ajouter un lieu ».
-2. Remplir les champs avec la fiche NAP (§1) :
-   - nom : **VF Dépannage** ;
-   - adresse : 13 rue du 11 Novembre 1918, 94310 Orly. **Personne n'y est reçu.** Si Apple propose de masquer l'adresse ou de déclarer une zone de service, l'utiliser. Sinon, ne pas publier et revenir vers la supervision : une adresse affichée inviterait des clients à venir sur place ;
-   - téléphone : +33 7 43 77 19 99 ;
-   - site : https://vfdepannage.fr/ ;
-   - catégorie : dépannage ou remorquage, selon la liste d'Apple ;
-   - description courte : celle du §1.
-3. **Horaires** : 24 h/24 et 7 j/7, au sens de disponibilité par téléphone et des déplacements de l'équipe. Si le formulaire parle d'« ouverture au public », le préciser dans la description plutôt que de laisser croire à un accueil.
-4. **Vérification de l'entreprise** : par appel ou par document, selon ce qu'Apple propose. Pièces possibles : SIRET ou Kbis [À FOURNIR].
-5. Photos : seulement de vraies photos [À FOURNIR]. Aucune note, aucun avis, aucun agrément.
+Les intitulés d'écran peuvent différer légèrement de ceux indiqués ici, car Apple fait évoluer l'interface. En cas de doute sur un champ, le laisser vide et demander à la supervision plutôt que d'inventer.
 
-Pas d'abonnement : Apple Business Connect est gratuit. Toute option payante d'un tiers est hors périmètre.
+**À avoir sous la main avant de commencer**
+- L'identifiant Apple (Apple ID) du propriétaire.
+- Le téléphone 07 43 77 19 99, à portée de main : Apple peut appeler ce numéro pour vérifier l'entreprise.
+- Le SIRET ou un Kbis. **[EN ATTENTE : à fournir par le propriétaire]**
+
+**Étape 1 : créer le compte**
+1. Aller sur **businessconnect.apple.com** et se connecter avec l'identifiant Apple.
+2. Choisir de créer un compte pour **une petite entreprise** (un seul établissement).
+3. Renseigner les informations de l'entreprise demandées (raison sociale, pays : France). Pour le SIRET, voir les champs en attente plus bas.
+
+**Étape 2 : vérifier qu'aucun lieu n'existe déjà**
+1. Dans l'outil, rechercher l'entreprise par son nom, puis par le **07 43 77 19 99**.
+2. Si un lieu apparaît, le **revendiquer**. Ne jamais en créer un second.
+3. Sinon, choisir **ajouter un nouveau lieu**.
+
+**Étape 3 : remplir la fiche (données déjà validées uniquement)**
+
+| Champ | À saisir | Statut |
+|---|---|---|
+| Adresse | 13 rue du 11 Novembre 1918, 94310 Orly, France | **Validée** |
+| Téléphone | +33 7 43 77 19 99 | **Validé** |
+| Site web | https://vfdepannage.fr/ | **Validé.** Jamais vfdepannage.com |
+| Catégorie | Dépannage ou remorquage, selon la liste proposée par Apple | Choisir l'intitulé le plus proche, sans en inventer |
+| Description | VF Dépannage intervient à Paris et dans toute l'Île-de-France, 24 h/24 et 7 j/7, sur le lieu de votre panne : batterie, pneu crevé, panne mécanique, remorquage. Délai et tarif annoncés avant d'intervenir. | Texte validé le 15/12. Il décrit les **interventions**, pas des horaires d'accueil |
+| Nom | **[EN ATTENTE]** voir plus bas | — |
+| Horaires | **[EN ATTENTE]** voir plus bas | — |
+| Photos | Seulement de vraies photos : camion, plateau, équipe | **[EN ATTENTE]** Aucune image générique |
+| Avis, note, prix, délai chiffré, agrément | **Rien** | Interdit |
+
+**Champs en attente : ne pas les remplir au hasard**
+- **Nom exact.**
+  - La supervision a relayé le 22/12 « VF Dépannage » (avec espace et accent).
+  - Le propriétaire le **confirme au moment de la saisie**. Il écrit le nom exactement comme sur le site et sur PagesJaunes, sans ajout de ville ni de mots-clés.
+- **Accueil du public et adresse affichée.**
+  - La supervision a relayé le 22/12 qu'il n'y a pas d'accueil à Orly et que l'équipe se déplace.
+  - Si c'est bien le cas, chercher dans le formulaire l'option qui masque l'adresse ou déclare une zone de service.
+  - Si Apple n'en propose pas, **ne pas publier** la fiche et le signaler à la supervision : une adresse affichée ferait venir des clients devant une porte fermée.
+- **Horaires.**
+  - **Ne pas saisir « 24 h/24 » comme horaires d'ouverture** sans la confirmation explicite du propriétaire. Le 24 h/24 concerne les interventions, pas un accueil.
+  - Si le champ est facultatif, le laisser vide. La disponibilité figure déjà dans la description.
+  - S'il est obligatoire, s'arrêter et demander à la supervision.
+- **SIRET ou Kbis.** À fournir par le propriétaire si Apple le demande pour la vérification.
+
+**Étape 4 : vérification et envoi (par le propriétaire)**
+1. Choisir le mode de vérification proposé par Apple, par appel au 07 43 77 19 99 ou par document.
+2. Relire la fiche, puis l'envoyer. Apple examine la fiche avant de la publier, ce qui peut prendre plusieurs jours.
+3. Une fois la fiche publiée, la chercher dans Plans sur iPhone et noter dans le journal la date et ce qui est affiché.
+
+Pas d'abonnement : Apple Business Connect est gratuit. Refuser toute offre payante d'un tiers.
 
 ### 2.3 Waze
 
