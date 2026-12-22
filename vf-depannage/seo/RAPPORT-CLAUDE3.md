@@ -349,3 +349,12 @@ Pas de nouvelle soumission Google ni IndexNow en masse. Au plus `python3 vf-depa
 - PagesJaunes : le lien vers le site est déjà correct. La fiche n'est pas revendiquée.
 - Backlinks du .com : 7 liens générés automatiquement, rien à récupérer.
 - Apple Business Connect : dossier rédigé en brouillon. Le brief ne nomme aucun problème précis derrière la consigne « ne rouvre pas la récupération Apple ».
+
+## 7. Décisions du propriétaire du 22/12 (relayées par la supervision)
+- **Nom.** « VF Dépannage » partout. Les brouillons sont alignés :
+  - Google, Apple, Waze, Bing, PagesJaunes, OSM, Mappy, HERE et TomTom dans `claude3/vf-local` (f610960) ;
+  - `BROUILLONS.md` dans `claude3/vf-5-backlinks` (c93508c).
+- **Orly.** Pas d'accueil du public. Les fiches passent en zone de service et l'adresse est masquée sur Google. llms.txt est inchangé. Il en découle une recommandation : pas de nouveau lieu Waze, OSM, HERE ou TomTom à Orly. Le feu vert Waze reste au pilote.
+- **Apple.** Le brouillon est finalisé en fiche neuve. Le propriétaire crée lui-même le compte. Pour l'adresse : la masquer, ou passer en zone de service, si Apple le permet ; sinon, ne pas publier.
+- **Tag `AW-18586817423`.** Il est conservé. La démarche de remplacement le jour du changement de compte est décrite dans `seo/claude3/NOTE-TAG-GOOGLE-ADS.md`. Rien n'a été modifié dans GTM.
+- **Relecture.** Les lots on-page 0a0c453 et 5adef0e ont été transmis au pilote pour RV-1. Rien n'est en ligne.
